@@ -60,6 +60,7 @@ def run():
     for d in sorted(db,key=lambda d: (int(d['i']) not in (1011,1015,1,1014,930,436,777,390,26,1018,750),int(d['i']))):
         i=int(d['i'])
         if selected and i not in selected:continue
+        if (source/'Models'/'LOD'/str(i).zfill(4)).is_dir():continue
         target=cards/f'{i}.js'
         if target.is_file() and 'FORCE_CARDS' not in os.environ:continue
         try:

@@ -19,7 +19,7 @@ exec(open(__file__.replace('playtest.py','check.py'),encoding='utf-8-sig').read(
   ready()
   press('c');waitfor('#library');assert p.input_value('#query')==''
   assert p.locator('.tile').count()==24 and p.locator('.tile').first.bounding_box()['height']>200
-  click('#next');assert p.inner_text('#pages')=='2 / 47'
+  click('#next');assert p.inner_text('#pages')=='2 / '+str((p.evaluate('window.inventory.length')+23)//24)
   p.select_option('#section','Partner editions')
   assert p.inner_text('#count')=='85 models'
   p.fill('#query','MSI 5090');assert p.inner_text('#count')=='1 model'

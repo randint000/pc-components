@@ -1,29 +1,33 @@
-CARDROOM  /  PC COMPONENTS 1.0
+CARDROOM
+Component workbench  /  Float and levels of detail
 
-Extract the whole ZIP. On 64-bit Windows, open Cardroom.exe with the Microsoft Edge WebView2 Runtime installed. You can also open Play.html in a recent version of Chrome or Edge with WebGL 2 enabled. Keep the cards and thumbs folders beside the app. Viewing works offline without Blender.
+Run Cardroom.exe on Windows x64. The game runs locally and uses Microsoft Edge WebView2 and WebGL 2. You can also open Play.html in Chrome or Edge. Extract the whole folder first and keep the cards and thumbs folders beside the game. Blender, a server and an internet connection are unnecessary for play.
 
-Pick a model
+Choose a component
+Press C to open the catalogue. Search by model, brand, family or number. Choose Partner editions in All collections to see the 85 additional designs. Use the stars to save favourites.
+Click a model and point at a spot on the mat. Use the wheel to turn it, then click to set it down. Enter places it in the centre. Esc cancels the swap. You can display one model at a time.
 
-Press C and search by name, brand, series or ID. Choose Partner editions to browse 85 additional designs, or Motherboards for the 11 ASUS boards. Use the stars to save favourites.
+Levels of detail
+In the catalogue, sort by full or light detail. Models with dedicated levels appear first, ordered by triangle count within each tier. The detail filter opens the chosen level. Change the menu under the model name to swap geometry in place. LOD 0 keeps the complete assembled geometry. LOD 1 shows the exterior. LOD 2 reduces fine geometry for a lighter view. Original models have one ungraded mesh. Your last desk model and detail level are saved together.
 
-Click a model and point at a spot on the mat. Turn the wheel to rotate it, then click to set it down. Enter places it in the centre. Esc cancels the swap. The desk holds one component at a time.
+Choose Motherboards to see both socket families. Motherboard dimensions refer to the PCB. Use Download .blend where available for editable files on GitHub. Only downloads need a connection. Models are visual approximations.
 
-Move it on the desk
+At the desk
+Left drag a model to slide it. Right drag on it to turn it. Drag the empty workspace to look around. Scroll to zoom, including out to a wider view of the room. Arrows move the model. Q and E turn it. R centres the model and camera. The box button clears the desk.
 
-Left drag a model to slide it. Right drag on it to turn it. Drag the empty desk to look around. Scroll to zoom. Arrows move the component, Q and E turn it, and R centres the component and camera. The box button clears the desk.
+In your hands
+Double-click the model or press Space. Left drag turns it in any direction, right drag pans, and scrolling zooms toward the pointer. On a touchscreen use one finger to rotate and two to pinch or pan. Try Front, Back, Ports and Edge. Arrows rotate and Q and E roll the model. Space or Esc returns it to its desk pose.
 
-Inspect it
+Float mode
+Click Float or press G at the desk or during inspection. The model hovers above a studio backdrop. Use the same rotation, pan and zoom controls as Inspect. T starts or stops auto rotation. Drag to take over. B pauses the gentle up-and-down motion. The hover settles while you drag or zoom in close, and starts paused if the system requests reduced motion.
+Drag the light slider or use A and D to move the key light and reflections. L changes the lighting and backdrop. R resets the view and light angle. G, Space or Set down returns the model to the position and orientation it had on the mat.
 
-Double-click the model or press Space. Left drag turns it in any direction, right drag pans and scrolling zooms towards the pointer. Try Front, Back, Ports and Edge. Arrows rotate and Q and E roll the model. Space or Esc returns it to its desk pose.
+The viewer can lower the rendering resolution during demanding movement, including spinning fans. It restores full detail at rest. For a still view, stop the fans and auto rotation, pause hover and press H to hide the controls.
 
-Click Download .blend to open the selected Blender file from GitHub in your browser. This step needs an internet connection. For the complete collection and source, visit https://github.com/randint000/pc-components
+F flips the model. S spins or stops the fans on models with separate rotors. L switches between day and evening. H hides or shows the controls. The question mark opens the controls guide. The icons at the top right control lighting, sound, fullscreen and help.
 
-F flips the model. S starts or stops the fans on models with separate rotors. L changes the lighting. H hides or shows the interface. The question mark opens the controls guide. The top right icons control lighting, sound, fullscreen and help.
+Favourites, the last model and its desk position, lighting and sound are saved locally where browser storage is available. Browser and Windows profiles are separate. Moving the game folder may change access to saved preferences.
 
-The viewer saves favourites, last model and position, lighting and sound locally when browser storage is available. Browser and Windows profiles are separate. Moving the folder may affect access to saved preferences.
+The 1,095 models come from your Silicon Archive Edition 02 Blender collection. They include visual approximations and share details across families. Surface finishes are adapted for real-time rendering. The dimensions are approximate and oversized assemblies scale down to fit the mat. A few entries are chips, mobile modules, rack devices or liquid-cooled assemblies. This game is for visual inspection. It does not simulate hardware performance or mounting clearances.
 
-About the models
-
-The 1,095 graphics models include cards, chips, mobile modules and compute hardware. The 11 motherboards show their PCB dimensions. Dimensions and surface finishes are approximate, some families share parts, and large assemblies scale down to fit the mat. Use these for visual inspection only. The viewer does not simulate performance or mounting clearances.
-
-See CREDITS.md, LICENSE, licenses/CC-BY-4.0.txt and the bundled dependency notices for terms and attribution.
+Third-party runtime notices are included next to the game.

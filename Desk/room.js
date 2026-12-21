@@ -1,6 +1,7 @@
 import * as T from 'three'
 import {RoundedBoxGeometry} from 'three/addons/geometries/RoundedBoxGeometry.js'
 import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js'
+import {mergeGeometries,mergeVertices} from 'three/addons/utils/BufferGeometryUtils.js'
 const V=(x,y,z)=>new T.Vector3(x,y,z),pi=Math.PI
 let seed=481201
 const rnd=()=>((seed=seed*16807%2147483647)/2147483647)
@@ -80,10 +81,40 @@ function landscape(night,poster=false){
   if(poster){c.font='bold 43px Arial';c.fillStyle='#1f393b';c.fillText('A L P I N E',58,81);c.font='21px Consolas';c.fillText('46° 36′ N   /   12° 02′ E',60,122)}
  })
 }
+// Combine opaque parts within each prop, so off-screen props still cull
+// independently. Transparent faces (including the clock) keep their draw order.
+function batchProps(parent){
+ const batches=new Map()
+ for(const part of parent.children){
+  if(part.isGroup)batchProps(part)
+  if(!part.isMesh||part.material.transparent)continue
+  const g=part.geometry
+  const key=[part.material.id,part.castShadow,part.receiveShadow,!!g.index,!!g.attributes.uv].join(':')
+  if(!batches.has(key))batches.set(key,[])
+  batches.get(key).push(part)
+ }
+ for(const parts of batches.values()){
+  if(parts.length<2)continue
+  const first=parts[0]
+  for(const part of parts)part.updateMatrix()
+  let mesh
+  if(parts.every(part=>part.geometry===first.geometry)){
+   mesh=new T.InstancedMesh(first.geometry,first.material,parts.length)
+   parts.forEach((part,i)=>mesh.setMatrixAt(i,part.matrix))
+  }else{
+   const geometry=mergeGeometries(parts.map(part=>new T.BufferGeometry().copy(part.geometry).applyMatrix4(part.matrix)))
+   if(!geometry)continue
+   mesh=new T.Mesh(geometry,first.material)
+  }
+  mesh.castShadow=first.castShadow;mesh.receiveShadow=first.receiveShadow
+  parent.remove(...parts)
+  parent.add(mesh)
+ }
+}
 function buildRoom(scene,renderer){
  const room=new T.Group();scene.add(room)
  const pm=new T.PMREMGenerator(renderer),set=new RoomEnvironment()
- const env=pm.fromScene(set,.04);scene.environment=env.texture
+ const env=pm.fromScene(set,.04,.1,100,{size:128});scene.environment=env.texture
  scene.environmentIntensity=.43;pm.dispose();set.dispose()
  const M=(color,roughness=.65,metalness=0,extra={})=>new T.MeshStandardMaterial({color,roughness,metalness,...extra})
  const basic=(color,map)=>new T.MeshBasicMaterial({color,map:map||null,toneMapped:false})
@@ -95,12 +126,15 @@ function buildRoom(scene,renderer){
  const group=(x=0,y=0,z=0,p=room)=>{let o=new T.Group();o.position.set(x,y,z);p.add(o);return o}
  function box(p,m,x,y,z,w,h,d,b=0){
   const key=[w,h,d,b].join(':')
-  if(!geo.has(key))geo.set(key,b?new RoundedBoxGeometry(w,h,d,2,b):new T.BoxGeometry(w,h,d))
+  // RoundedBoxGeometry expands every triangle. Index shared corners before
+  // batching, taking both normals and UV seams into account.
+  if(!geo.has(key))geo.set(key,b?mergeVertices(new RoundedBoxGeometry(w,h,d,2,b),1e-7):new T.BoxGeometry(w,h,d))
   return add(p,geo.get(key),m,x,y,z)
  }
  function cyl(p,m,x,y,z,r,h,rb=r,n=48){return add(p,new T.CylinderGeometry(r,rb,h,n),m,x,y,z)}
+ const sphere=new T.SphereGeometry(1,24,14)
  function sph(p,m,x,y,z,a,b=a,d=a){
-  const o=add(p,new T.SphereGeometry(1,24,14),m,x,y,z);o.scale.set(a,b,d);return o
+  const o=add(p,sphere,m,x,y,z);o.scale.set(a,b,d);return o
  }
  function between(p,m,a,b,r,rb=r){
   const u=V(...a),v=V(...b),center=u.clone().lerp(v,.5)
@@ -125,9 +159,10 @@ function buildRoom(scene,renderer){
  }
  box(room,wood,0,-.164,0,14,.32,7.85,.079)
  box(room,walnut,0,-.365,.02,13.85,.107,7.65,.04)
+ const legs=group()
  for(const x of [-6.1,6.1]){
-  box(room,coal,x,-3.93,0,.53,7.4,5.7,.06)
-  box(room,walnut,x*.9,-3.99,1.02,1.41,7.1,5.32,.051)
+  box(legs,coal,x,-3.93,0,.53,7.4,5.7,.06)
+  box(legs,walnut,x*.9,-3.99,1.02,1.41,7.1,5.32,.051)
  }
  const pad=fabric(),felt=M(0xffffff,.91,0,{map:pad,bumpMap:pad,bumpScale:.003})
  box(room,0x182625,0,.029,.52,8.7,.062,4.36,.03)
@@ -211,12 +246,13 @@ function buildRoom(scene,renderer){
   const g=group(x,y,z);g.rotation.y=angle
   box(g,wood,0,1.386,0,1.64,2.72,1.45,.099)
   box(g,coal,0,1.38,.682,1.54,2.61,.173,.08)
+  const screws=group(0,0,0,g)
   for(let [v,r] of [[.92,.63],[2.122,.397]]){
    for(const [rr,dep,m] of [[1,.77,rubber],[.91,.832,silver],[.88,.85,coal],[.76,.86,rubber],[.64,.875,coal]]){
     cyl(g,m,0,v,dep,r*rr,.045).rotation.x=pi/2
    }
    sph(g,0x121619,0,v,.881,r*.334,r*.334,r*.18)
-   for(let j=0;j<6;j++)sph(g,silver,r*.932*Math.cos(j*pi/3),v+r*.932*Math.sin(j*pi/3),.841,.025)
+   for(let j=0;j<6;j++)sph(screws,silver,r*.932*Math.cos(j*pi/3),v+r*.932*Math.sin(j*pi/3),.841,.025)
   }
   box(g,gold,0,.165,.78,.334,.06,.03,.011)
   blob(g,0,.004,0,2.85,2.53)
@@ -270,8 +306,9 @@ function buildRoom(scene,renderer){
  box(room,0x496562,0,2,-5.2,33,21,.28)
  box(room,0x314443,10.88,2,2,.24,21,16)
  box(room,walnut,0,-7.72,0,32,.25,30)
+ const slats=group()
  for(let j=0;j<27;j++){
-  box(room,walnut,3.13+j*.288,2,-4.91,.212,21,.175,.018)
+  box(slats,walnut,3.13+j*.288,2,-4.91,.212,21,.175,.018)
  }
  const frame=group(-.365,4.448,-4.859)
  box(frame,walnut,0,0,0,5.72,4.242,.22,.043)
@@ -284,29 +321,37 @@ function buildRoom(scene,renderer){
  for(const y of [.16,4.62,9.63])box(room,coal,-7.038,y,-4.78,7.445,.162,.359)
  box(room,oak,-7.09,.092,-4.63,7.61,.18,.871,.032)
  box(room,0x395558,-10.643,3,2,.324,22,16)
+ const bindings=group()
  for(let j=0;j<12;j++){
   const x=-5.7+j*.451
-  box(room,j%3===0?enamel:j%3===1?clay:coal,x,0.668,-4.38,.388,1.28+(.39*rnd()),.759,.027)
+  box(bindings,j%3===0?enamel:j%3===1?clay:coal,x,0.668,-4.38,.388,1.28+(.39*rnd()),.759,.027)
  }
  const sky=new T.HemisphereLight(0xe3f1ff,0xffdfbf,1.12);scene.add(sky)
  const sun=new T.DirectionalLight(0xffebcd,2.52)
  sun.position.set(-4,7.9,-3.7);sun.target.position.set(0,0,.5);sun.castShadow=true
- sun.shadow.mapSize.setScalar(2048)
+ sun.shadow.mapSize.setScalar(1536)
  Object.assign(sun.shadow.camera,{left:-7,right:7,top:6,bottom:-6,near:.1,far:23})
  sun.shadow.bias=-.00021;sun.shadow.normalBias=.011;sun.shadow.radius=3;sun.shadow.camera.updateProjectionMatrix()
  scene.add(sun,sun.target)
  const fill=new T.DirectionalLight(0xe6f1ff,1.03);fill.position.set(3.3,4.9,4.21);scene.add(fill)
  const rim=new T.PointLight(0xffbb78,8,6);rim.position.set(-.8,.49,-2.26);scene.add(rim)
+ const deskLight=new T.SpotLight(0xffe7c9,24,12,.78,.85,2)
+ deskLight.position.set(-1.5,3.6,2.9)
+ deskLight.target.position.set(0,.09,.52)
+ scene.add(deskLight,deskLight.target)
  const strip=basic(0xffdc95);box(shelf,strip,0,.699,.709,7.1,.029,.039)
  function mood(night){
-  sun.intensity=night?.48:2.48;sun.color.set(night?0x9cbeff:0xffebd4)
-  viewMat.map=night?dusk:day;sky.intensity=night?.47:1.27
-  fill.intensity=night?.73:1.06
-  scene.environmentIntensity=night?.28:.46
-  rim.intensity=night?11:4
-  light.intensity=night?55:28
+  sun.intensity=night?.62:2.32;sun.color.set(night?0x91b6ff:0xffe6cc)
+  viewMat.map=night?dusk:day;sky.intensity=night?.41:1.05
+  fill.color.set(night?0x91bdff:0xe6f1ff)
+  fill.intensity=night?.82:.87
+  scene.environmentIntensity=night?.23:.39
+  rim.intensity=night?9:2.5
+  deskLight.intensity=night?45:26
+  light.intensity=night?51:22
  }
  mood(false)
+ batchProps(room)
  return {mood,tick,room,blob}
 }
 export {buildRoom}

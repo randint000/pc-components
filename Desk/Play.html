@@ -1,14 +1,14 @@
 <!DOCTYPE html>
 <html lang="en">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width,user-scalable=no,initial-scale=1">
-<title>Cardroom · PC Components</title>
+<title>Cardroom · Component Workbench</title>
 <link rel="stylesheet" href="room.css">
 </head>
 <body>
 <canvas id="room" aria-label="3D component desk" tabindex="0"></canvas><div id="shade"></div>
 <div id="hud">
 <header>
-<button class="primary" id="browse" title="Browse models (C)"><i data-icon="grid"></i> Catalogue <kbd>C</kbd></button>
+<button class="primary" id="browse" title="Browse components (C)"><i data-icon="grid"></i> Catalogue <kbd>C</kbd></button>
 <button class="primary" id="back" hidden><i data-icon="left"></i> Back to desk <kbd>Esc</kbd></button>
 <div id="views" class="bar" hidden><button data-view="front">Front</button><button data-view="back">Back</button><button data-view="ports">Ports</button><button data-view="edge">Edge</button></div>
 <div class="bar" id="topButtons">
@@ -18,9 +18,15 @@
 <button id="guide" title="Controls (?)" aria-label="Show controls"><i data-icon="help"></i></button>
 </div></header>
 <div id="placement" hidden><b>Choose a spot on the mat</b><span>Click to place &nbsp; · &nbsp; Scroll to turn &nbsp; · &nbsp; Enter for centre &nbsp; · &nbsp; Esc to cancel</span></div>
+<div class="bar" id="studioTools" hidden>
+<button id="hover" title="Pause floating motion (B)" aria-pressed="true"><i data-icon="wave"></i> Hover</button>
+<button id="turntable" title="Auto rotate (T)" aria-pressed="false"><i data-icon="orbit"></i> Auto rotate</button>
+<label title="Move the studio light (A / D)"><i data-icon="sun"></i><input id="angle" type="range" min="-180" max="180" step="1" value="0" aria-label="Studio light angle"></label>
+</div>
 <div id="empty" hidden><h2>Clear desk.</h2><button class="primary" id="getCard">Pick a component <i data-icon="right"></i></button></div>
 <footer id="footer">
-<div id="identity"><div id="code"></div><h1 id="name"></h1><div id="spec"></div><a id="blendLink" target="_blank" rel="noopener noreferrer" title="Get this Blender model from GitHub">Download .blend &#8599;</a></div>
+<div id="identity"><div id="code"></div><h1 id="name"></h1><div id="spec"></div>
+<div id="details"><select id="lod" aria-label="Model detail level" hidden></select><a id="blendLink" target="_blank" rel="noopener noreferrer" hidden>Download .blend &#8599;</a></div></div>
 <div class="centerTools">
 <div id="tools" class="bar">
 <button id="star" aria-label="Favourite" title="Save favourite"><i data-icon="star"></i></button>
@@ -30,7 +36,8 @@
 <button id="remove" aria-label="Clear desk" title="Return model to catalogue"><i data-icon="box"></i></button>
 </div>
 </div>
-<div id="action"><button id="inspect" class="primary"><i data-icon="zoom"></i> Inspect <kbd>Space</kbd></button>
+<div id="action"><button id="float" class="primary" title="Float mode (G)" aria-pressed="false"><i data-icon="float"></i> Float <kbd>G</kbd></button>
+<button id="inspect" class="primary"><i data-icon="zoom"></i> Inspect <kbd>Space</kbd></button>
 <button id="putdown" class="primary" hidden><i data-icon="down"></i> Set down <kbd>Space</kbd></button></div>
 </footer>
 <div id="hint"></div>
@@ -43,7 +50,15 @@
 <select id="section" aria-label="Collection"><option value="">All collections</option></select>
 <button id="faves"><i data-icon="star"></i> Favourites</button>
 </div>
-<div class="sub"><strong id="count"></strong><button id="clear">Reset filters</button></div>
+<div class="sub"><strong id="count" aria-live="polite"></strong>
+<div class="levels">
+<select id="level" aria-label="Filter by LOD">
+<option value="">All detail levels</option><option value="0">LOD 0 · Full</option><option value="1">LOD 1 · Exterior</option><option value="2">LOD 2 · Light</option><option value="original">Original only</option>
+</select>
+<select id="sort" aria-label="Sort catalogue">
+<option value="">Featured</option><option value="full">LOD · Full first</option><option value="light">LOD · Light first</option><option value="name">Name · A to Z</option>
+</select></div>
+<button id="clear">Reset filters</button></div>
 <section id="results"></section>
 <div id="paging"><span>Choose a model to place it on the desk</span><div><button id="prev" aria-label="Previous page"><i data-icon="left"></i></button><span id="pages"></span><button id="next" aria-label="Next page"><i data-icon="right"></i></button></div></div>
 </dialog>
@@ -54,14 +69,19 @@
 <p><b>C</b> Open the catalogue</p><p><b>Click · Enter</b> Place a model at the pointer or in the centre</p>
 <p><b>Left drag</b> Slide the model on the mat</p><p><b>Right drag</b> Turn the model, or look around from the bare desk</p>
 <p><b>Wheel</b> Zoom in or pull back to see the room</p>
-<h3>In your hands</h3>
-<p><b>Space · Double-click</b> Pick up or set down</p><p><b>Left drag</b> Rotate freely</p><p><b>Right drag</b> Pan for a closer look</p>
-<p><b>Wheel · + / −</b> Zoom in and out</p>
+<h3>Inspect and Float</h3>
+<p><b>Space · Double-click</b> Pick up or set down</p><p><b>G</b> Float in the studio or return to the desk</p>
+<p><b>Left drag · Q / E</b> Rotate freely or roll the model</p><p><b>Right drag</b> Pan for a closer look</p>
+<p><b>Wheel · + / −</b> Zoom in and out. On touchscreens, pinch to zoom and drag with two fingers to pan.</p>
+<p><b>T · B</b> In Float, toggle auto rotation or the gentle hover. Drag to take over rotation.</p>
+<p><b>A / D · Light slider</b> Move the studio light around the model</p>
 <h3>Shortcuts</h3>
 <p><b>F · S</b> Flip the model or spin its fans</p><p><b>Arrows · Q / E</b> Move or rotate in small steps</p>
 <p><b>R · L · H</b> Reset view, change lighting or hide controls</p>
-<p><b>Esc</b> Cancel placement, close a panel or leave inspection</p>
-<div class="fine">PC Components includes 1,095 graphics models and 11 motherboards. Dimensions are approximate. The catalogue marks models with related or uncertain sources. Only one model is on the desk at a time.</div>
+<p><b>Esc</b> Cancel placement, close a panel or return to the desk</p>
+<h3>Level of detail</h3>
+<p>Filter by LOD or sort by full or light detail. Choosing a filtered model opens that level. Use the menu under its name to switch meshes in place. LOD 0 keeps full geometry, LOD 1 shows the exterior and LOD 2 is lighter. Original models have a single ungraded mesh.</p>
+<div class="fine">Visual reconstructions with approximate dimensions. Motherboard dimensions describe the PCB. Download links appear for published Blender scenes.</div>
 </div></dialog>
 <div id="toast" role="status" hidden></div>
 <div id="loading"><div class="emblem"><i></i><i></i><i></i><i></i></div><h2>Cardroom</h2><p id="loadingText">Opening the workbench…</p></div>

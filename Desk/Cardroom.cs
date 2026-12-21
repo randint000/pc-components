@@ -83,7 +83,7 @@ class Cardroom : Form {
             };
             var uri=new Uri(path).AbsoluteUri;
             browser.NavigationStarting+=(s,e)=>{if(!string.Equals(uri,e.Uri,StringComparison.OrdinalIgnoreCase))e.Cancel=true;};
-            if(test!=null)await browser.AddScriptToExecuteOnDocumentCreatedAsync(@"window.logs=[]; const trap=s=>logs.push(String(s));addEventListener('error',e=>trap(e.message));console.error=(...args)=>trap(args.join(' '));window.nframes=0;requestAnimationFrame(function tick(){nframes++;requestAnimationFrame(tick)})");
+            if(test!=null)await browser.AddScriptToExecuteOnDocumentCreatedAsync(@"localStorage.removeItem('cardroom-desk');window.logs=[]; const trap=s=>logs.push(String(s));addEventListener('error',e=>trap(e.message));console.error=(...args)=>trap(args.join(' '));window.nframes=0;requestAnimationFrame(function tick(){nframes++;requestAnimationFrame(tick)})");
             browser.Navigate(uri);
             view.Focus();
             if(test==null)return;
@@ -91,14 +91,19 @@ class Cardroom : Form {
             for(int i=0;i<90;i++){
                await Task.Delay(600);
                status=await browser.ExecuteScriptAsync("document.querySelector('#loading')?.hidden && document.querySelector('#name').textContent");
-               if(status.Contains("EVGA")){
+               if(status.Contains("5090 Founders Edition")){
                    await Task.Delay(3000);
                    status+=await browser.ExecuteScriptAsync(@"[nframes,logs,document.querySelector('canvas').getContext('webgl2').getParameter(37446)]");
                    using(var f=File.Create(Path.Combine(test,"windows2.jpg")))await browser.CapturePreviewAsync(CoreWebView2CapturePreviewImageFormat.Jpeg,f);
                    await browser.ExecuteScriptAsync("document.querySelector('#inspect').click()");
                    await Task.Delay(2600);
                    using(var f=File.Create(Path.Combine(test,"win-inspect.jpg")))await browser.CapturePreviewAsync(CoreWebView2CapturePreviewImageFormat.Jpeg,f);
-                   File.WriteAllText(Path.Combine(test,"smoke2.txt"),status+await browser.ExecuteScriptAsync("[nframes,logs]"));
+                   await browser.ExecuteScriptAsync("document.querySelector('#float').click()");
+                   await Task.Delay(2200);
+                   string floating=await browser.ExecuteScriptAsync("document.querySelector('#float').getAttribute('aria-pressed')==='true' && !document.querySelector('#studioTools').hidden");
+                   if(floating!="true")throw new Exception("Float mode failed to open.");
+                   using(var f=File.Create(Path.Combine(test,"win-float.jpg")))await browser.CapturePreviewAsync(CoreWebView2CapturePreviewImageFormat.Jpeg,f);
+                   File.WriteAllText(Path.Combine(test,"smoke2.txt"),status+await browser.ExecuteScriptAsync("[nframes,logs,'Float']"));
                    Close();return;
                }
             }

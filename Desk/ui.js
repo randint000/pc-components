@@ -1,5 +1,8 @@
 export const $=id=>document.getElementById(id)
 const paths={
+ float:'M4 7l8-4 8 4-8 4zM4 7v7l8 4 8-4V7M12 11v7M4 18l8 4 8-4',
+ wave:'M3 8c3-6 6-6 9 0s6 6 9 0M3 15c3-6 6-6 9 0s6 6 9 0',
+ orbit:'M18 7c2.5 1 4 2.7 4 5 0 3.5-4.5 6-10 6S2 15.5 2 12s4.5-6 10-6h2m-3-3 3 3-3 3M12 12v9',
  grid:'M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z',
  close:'M5 5l14 14M19 5 5 19',left:'M20 12H4m7-7-7 7 7 7',right:'M4 12h16m-7-7 7 7-7 7',
  sun:'M17 12a5 5 0 1 1-10 0 5 5 0 0 1 10 0M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5',
@@ -31,18 +34,39 @@ function toggle(id){
  if(favourites.has(id))favourites.delete(id);else favourites.add(id)
  save('favourites',[...favourites])
 }
+const levels=x=>Object.keys(x.lods||{}).map(Number)
+export function detail(x,selected){
+ const available=levels(x)
+ return available.includes(selected)?selected:available[0]??null
+}
+export function showDetail(x,selected,busy){
+ const menu=$('lod'),link=$('blendLink')
+ menu.hidden=!x.lods
+ menu.disabled=busy
+ if(x.lods){
+  const names=['Full','Exterior','Light']
+  if(menu.dataset.model!==String(x.id)){
+   menu.dataset.model=x.id
+   menu.replaceChildren(...levels(x).map(n=>new Option('LOD '+n+' · '+names[n]+' · '+x.lods[n].toLocaleString('en-US')+' tris',n)))
+  }
+  menu.value=String(selected)
+ }
+ const file=x.paths?.[selected]||x.path
+ link.hidden=!file
+ if(file)link.href='https://raw.githubusercontent.com/randint000/pc-components/main/'+file.split('/').map(encodeURIComponent).join('/')
+ else link.removeAttribute('href')
+}
 export function identify(x){
  if(!x)return
  $('name').textContent=shortName(x)
  $('name').title=x.name
- $('blendLink').href='https://raw.githubusercontent.com/randint000/pc-components/main/'+x.path.split('/').map(encodeURIComponent).join('/')
  $('code').textContent=String(x.id).padStart(4,'0')+'   /   '+info(x)
- $('spec').textContent=x.bus+'     ·     '+(x.group==='Motherboards'?'PCB ':'')+x.dims.map(n=>Math.round(n*10)/10).join(' × ')+' mm'
+ $('spec').textContent=(x.group==='Motherboards'?'PCB':x.bus)+'     ·     '+x.dims.map(n=>Math.round(n*10)/10).join(' × ')+' mm'
  setActive($('star'),favourites.has(x.id))
 }
 export function catalogue(choose,current,beep){
- const lib=$('library'),index=[1011,2007,1015,1,2009,1019,1018,930,750,35,1014,399,1016,436,1013,1026,184,777,1012,1021,26,1000]
- const list=index.map(i=>db.get(i)).concat(data.filter(x=>!index.includes(x.id)))
+ const lib=$('library'),index=[1,2036,1011,2044,1015,2055,2072,1019,1018,930,750,35,1014,399,1016,436,1013,1026,184,777,1012,1021,26,1000]
+ const list=index.map(i=>db.get(i)).filter(Boolean).concat(data.filter(x=>!index.includes(x.id)))
  const clean=t=>t.normalize('NFD').replace(/[^a-z0-9+]/gi,'').toLowerCase()
  for(const x of list)x.words=clean([x.name,x.variant,x.bus,x.family,x.group,x.style,String(x.id).padStart(4,'0')].join(' '))
  for(const group of [...new Set(data.map(x=>x.group))].sort((a,b)=>a==='Partner editions'?-1:b==='Partner editions'?1:a.localeCompare(b)))
@@ -51,7 +75,20 @@ export function catalogue(choose,current,beep){
  const len=24
  const draw=(reset=true,keep=false)=>{
   const terms=$('query').value.split(/\s+/).map(clean)
-  const sec=$('section').value,shown=list.filter(x=>(!sec||x.group===sec)&&(!only||favourites.has(x.id))&&terms.every(v=>x.words.includes(v)))
+  const sec=$('section').value,level=$('level').value,sort=$('sort').value
+  const shown=list.filter(x=>(!sec||x.group===sec)&&(!only||favourites.has(x.id))&&
+    (!level||(level==='original'?!x.lods:level in (x.lods||{})))&&terms.every(v=>x.words.includes(v)))
+  // Rank by the most detailed or lightest available tier. Break ties by
+  // triangle count within that tier, leaving ungraded models together last.
+  if(sort==='full'||sort==='light'){
+   const sign=sort==='full'?1:-1
+   const tier=x=>!x.lods?null:level!==''?Number(level):levels(x).at(sign===1?0:-1)
+   shown.sort((a,b)=>{
+    const l=tier(a),r=tier(b)
+    if(l===null||r===null)return Number(l===null)-Number(r===null)
+    return sign*(l-r||b.lods[r]-a.lods[l])
+   })
+  }else if(sort==='name')shown.sort((a,b)=>a.name.localeCompare(b.name,'en',{numeric:true}))
   const num=Math.max(1,Math.ceil(shown.length/len))
   page=reset?0:Math.min(num-1,page)
   $('count').textContent=shown.length.toLocaleString('en-US')+(shown.length===1?' model':' models')
@@ -63,21 +100,32 @@ export function catalogue(choose,current,beep){
   for(const x of shown.slice(page*len,page*len+len)){
    const e=document.createElement('div');e.className='tile'
    const num=String(x.id).padStart(4,'0')
-   e.innerHTML='<button class="pick"><img draggable="false" alt="" src="'+x.thumb+'"><strong></strong><span class="catInfo"></span></button><span class="num">'+num+'</span><button class="fav" aria-label="Toggle favourite">'+icon('star')+'</button>'
+   e.innerHTML='<button class="pick"><img draggable="false" alt="" src="thumbs/'+x.id+'.jpg"><strong></strong><span class="catInfo"></span></button><span class="num">'+num+'</span><button class="fav" aria-label="Toggle favourite">'+icon('star')+'</button>'
    e.querySelector('strong').textContent=shortName(x)
    const note=x.basis==='Original approximation'?' · Approximation':x.basis==='Related or uncertain'?' · Related reference':''
    e.querySelector('.catInfo').textContent=info(x)+note
+   if(x.lods){
+    const badge=document.createElement('span')
+    badge.className='lodBadge'
+    badge.textContent='LOD '+levels(x).join(' / ')
+    e.querySelector('.pick').append(badge)
+   }
    const b=e.querySelector('.pick');b.title=x.name+' • '+x.basis
-   b.onclick=()=>{lib.close();choose(x.id)}
+   b.onclick=()=>{
+    lib.close()
+    const preferred=level&&x.lods?Number(level):sort==='light'?levels(x).at(-1):undefined
+    choose(x.id,null,preferred)
+   }
    const f=e.querySelector('.fav');setActive(f,favourites.has(x.id))
    f.onclick=()=>{toggle(x.id);beep();identify(current());if(only)draw(false,true);else setActive(f,favourites.has(x.id))}
    wrap.append(e)
   }
   wrap.scrollTop=keep?scroll:0
  }
- $('query').oninput=()=>draw();$('section').onchange=()=>draw()
+ $('query').oninput=()=>draw()
+ for(const id of ['section','level','sort'])$(id).onchange=()=>draw()
  $('prev').onclick=()=>{page--;draw(false)};$('next').onclick=()=>{page++;draw(false)}
- $('clear').onclick=()=>{$('query').value='';$('section').value='';only=false;setActive($('faves'),false);draw()}
+ $('clear').onclick=()=>{$('query').value='';$('section').value=$('level').value=$('sort').value='';only=false;setActive($('faves'),false);draw()}
  $('faves').onclick=()=>{only=!only;setActive($('faves'),only);draw()}
  $('star').onclick=()=>{const x=current();if(x){toggle(x.id);identify(x);beep();toast(favourites.has(x.id)?'Saved to favourites':'Removed from favourites')}}
  $('closeCat').onclick=()=>lib.close()
