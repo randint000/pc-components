@@ -53,3 +53,13 @@ Check `Desk/tests/smoke2.txt` for startup and inspection logs. The model package
 Blender loaded 1,106 files. The viewer audit validated all 1,106 payloads and previews, totalling 69,639,451 triangles and 920 animated rotors across 707 models. Rebuilding IDs 1, 930, 1011 and 1015 produced byte-identical viewer payloads. Windows launch and inspection passed. Browser tests covered catalogue filters, favourites, placement, rotation, zoom, flipping, fans, inspection, cancellation, saved state, lighting, clearing the desk, a small window and the P5Q3 Deluxe Blender link.
 
 The source references include 216 related or uncertain entries and two original approximations. Checks verify structure and representative interactions. Visual accuracy has not been independently confirmed for every product. Contributions should identify the model ID, cite a specific reference and include a preview or screenshot of the change. See [CREDITS.md](CREDITS.md) for attribution.
+
+## RTX 5090 detail tiers
+
+The LOD files live under Models/LOD/0001. The base catalogue link and 1.0.0 viewer use the existing Cardroom model. The GLB is a standalone real-time asset. Blender reimport verified 13,331 triangles, three meshes and two independent fan pivots. See the [LOD standard](docs/LOD.md) for triangle counts and downloads.
+
+Generate the three tiers from the detailed Blender model with this command.
+
+    blender --background --factory-startup --python-exit-code 1 --python Desk/make_lods.py -- "Models/LOD/0001/0001 RTX 5090 Founders Edition - LOD0.blend" "outputs/RTX 5090 tiers"
+
+Check the generated files before copying changes into Models/LOD/0001 and regenerate SHA256SUMS.txt for the four model files.

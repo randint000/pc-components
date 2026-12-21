@@ -30,6 +30,18 @@ Open any `.blend` directly in Blender. The collection was checked in Blender 5.3
 
 These are visual reconstructions. Some models share geometry, and some entries represent chips, mobile modules or compute assemblies. Check the reference column before relying on a particular detail. Dimensions and finishes are approximate. Motherboard dimensions describe the PCB. Use manufacturer drawings for fit or clearance decisions.
 
+## Levels of detail
+
+The library uses three tiers for components with dedicated detail variants.
+
+| Tier | Intended use |
+| --- | --- |
+| LOD 0 | Maximum detail, including internals and tiny electronics |
+| LOD 1 | Detailed external geometry for close-up renders |
+| LOD 2 | Optimized geometry for games and real-time applications |
+
+The RTX 5090 Founders Edition is the first model available in all three tiers. The release ZIPs above are the 1.0.0 snapshots. Download the new files from the current catalogue. [LOD standard and downloads](docs/LOD.md)
+
 ## Reuse and contribute
 
 - [MIT](LICENSE) covers the original viewer code, tools and documentation.
