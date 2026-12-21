@@ -1,0 +1,14 @@
+/outputs/
+/work/
+/Desk/tests/
+node_modules/
+__pycache__/
+*.pyc
+*.err
+*.log
+*.zip
+*.blend*
+.env*
+Thumbs.db
+Desktop.ini
+!Models/**/*.blend

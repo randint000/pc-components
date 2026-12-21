@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.jpg binary
+*.ico binary
+*.blend binary -delta
+*.png binary

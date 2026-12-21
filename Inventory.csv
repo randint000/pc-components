@@ -1,0 +1,1107 @@
+i,name,variant,group,family,style,bus,l,h,t,basis,path,preview
+1,RTX 5090,NVIDIA Founders Edition,GeForce,RTX 50 Series,Blackwell,PCIe,304,137,40,Model cited,Models/01 GeForce/0001 RTX 5090.blend,Previews/01/1.jpg
+2,RTX 5090 D,Manli Starship OC,GeForce,RTX 50 Series,Partner cooler,PCIe,332,138,64,Model cited,Models/01 GeForce/0002 RTX 5090 D.blend,Previews/01/2.jpg
+3,RTX 5090 D V2,ASUS TUF Gaming,GeForce,RTX 50 Series,Partner cooler,PCIe,304,137,40,Model cited,Models/01 GeForce/0003 RTX 5090 D V2.blend,Previews/01/3.jpg
+4,RTX 5080,NVIDIA Founders Edition,GeForce,RTX 50 Series,Blackwell,PCIe,304,137,40,Model cited,Models/01 GeForce/0004 RTX 5080.blend,Previews/01/4.jpg
+5,RTX 5070 Ti,ASUS Prime,GeForce,RTX 50 Series,Partner cooler,PCIe,304,126,50,Model cited,Models/01 GeForce/0005 RTX 5070 Ti.blend,Previews/01/5.jpg
+6,RTX 5070,NVIDIA Founders Edition,GeForce,RTX 50 Series,Blackwell,PCIe,242,112,40,Model cited,Models/01 GeForce/0006 RTX 5070.blend,Previews/01/6.jpg
+7,RTX 5060 Ti 16GB,MSI,GeForce,RTX 50 Series,Partner cooler,PCIe,227,126,41,Model cited,Models/01 GeForce/0007 RTX 5060 Ti 16GB.blend,Previews/01/7.jpg
+8,RTX 5060 Ti 8GB,Gainward Ghost,GeForce,RTX 50 Series,Partner cooler,PCIe,262,126,40,Model cited,Models/01 GeForce/0008 RTX 5060 Ti 8GB.blend,Previews/01/8.jpg
+9,RTX 5060,ZOTAC Gaming AMP,GeForce,RTX 50 Series,Partner cooler,PCIe,221,120,42,Model cited,Models/01 GeForce/0009 RTX 5060.blend,Previews/01/9.jpg
+10,RTX 5050,ASUS Dual,GeForce,RTX 50 Series,Partner cooler,PCIe,203,120,40,Model cited,Models/01 GeForce/0010 RTX 5050.blend,Previews/01/10.jpg
+11,RTX 4090,NVIDIA Founders Edition,GeForce,RTX 40 Series,Ada,PCIe,304,137,61,Model cited,Models/01 GeForce/0011 RTX 4090.blend,Previews/01/11.jpg
+12,RTX 4090 D,ASUS ROG Strix,GeForce,RTX 40 Series,Partner cooler,PCIe,357.6,149.3,70.1,Model cited,Models/01 GeForce/0012 RTX 4090 D.blend,Previews/01/12.jpg
+13,RTX 4080 SUPER,NVIDIA Founders Edition,GeForce,RTX 40 Series,Ada,PCIe,304,137,61,Model cited,Models/01 GeForce/0013 RTX 4080 SUPER.blend,Previews/01/13.jpg
+14,RTX 4080,NVIDIA Founders Edition,GeForce,RTX 40 Series,Ada,PCIe,304,137,61,Model cited,Models/01 GeForce/0014 RTX 4080.blend,Previews/01/14.jpg
+15,RTX 4070 Ti SUPER,MSI,GeForce,RTX 40 Series,Partner cooler,PCIe,308,120,52,Model cited,Models/01 GeForce/0015 RTX 4070 Ti SUPER.blend,Previews/01/15.jpg
+16,RTX 4070 Ti,PNY VERTO,GeForce,RTX 40 Series,Partner cooler,PCIe,305,119,60,Model cited,Models/01 GeForce/0016 RTX 4070 Ti.blend,Previews/01/16.jpg
+17,RTX 4070 SUPER,NVIDIA Founders Edition,GeForce,RTX 40 Series,Ada,PCIe,242,112,40,Model cited,Models/01 GeForce/0017 RTX 4070 SUPER.blend,Previews/01/17.jpg
+18,RTX 4070,NVIDIA Founders Edition,GeForce,RTX 40 Series,Ada,PCIe,242,112,40,Model cited,Models/01 GeForce/0018 RTX 4070.blend,Previews/01/18.jpg
+19,RTX 4060 Ti 16GB,PNY VERTO,GeForce,RTX 40 Series,Partner cooler,PCIe,245,112,40,Model cited,Models/01 GeForce/0019 RTX 4060 Ti 16GB.blend,Previews/01/19.jpg
+20,RTX 4060 Ti 8GB,NVIDIA Founders Edition,GeForce,RTX 40 Series,Ada,PCIe,242,112,40,Model cited,Models/01 GeForce/0020 RTX 4060 Ti 8GB.blend,Previews/01/20.jpg
+21,RTX 4060,PNY VERTO,GeForce,RTX 40 Series,Partner cooler,PCIe,210,115,40,Model cited,Models/01 GeForce/0021 RTX 4060.blend,Previews/01/21.jpg
+22,RTX 3090 Ti,NVIDIA Founders Edition,GeForce,RTX 30 Series,Ampere,PCIe,313,138,61,Model cited,Models/01 GeForce/0022 RTX 3090 Ti.blend,Previews/01/22.jpg
+23,RTX 3090,NVIDIA Founders Edition,GeForce,RTX 30 Series,Ampere,PCIe,313,138,61,Model cited,Models/01 GeForce/0023 RTX 3090.blend,Previews/01/23.jpg
+24,RTX 3080 Ti,NVIDIA Founders Edition,GeForce,RTX 30 Series,Ampere,PCIe,285,112,40,Model cited,Models/01 GeForce/0024 RTX 3080 Ti.blend,Previews/01/24.jpg
+25,RTX 3080 12GB,EVGA FTW3,GeForce,RTX 30 Series,Partner cooler,PCIe,300,136.75,55,Model cited,Models/01 GeForce/0025 RTX 3080 12GB.blend,Previews/01/25.jpg
+26,RTX 3080 10GB,NVIDIA Founders Edition,GeForce,RTX 30 Series,Ampere,PCIe,285,112,40,Model cited,Models/01 GeForce/0026 RTX 3080 10GB.blend,Previews/01/26.jpg
+27,RTX 3070 Ti,NVIDIA Founders Edition,GeForce,RTX 30 Series,Ampere,PCIe,242,112,40,Model cited,Models/01 GeForce/0027 RTX 3070 Ti.blend,Previews/01/27.jpg
+28,RTX 3070,NVIDIA Founders Edition,GeForce,RTX 30 Series,Ampere,PCIe,242,112,40,Model cited,Models/01 GeForce/0028 RTX 3070.blend,Previews/01/28.jpg
+29,RTX 3060 Ti GDDR6X,MSI,GeForce,RTX 30 Series,Partner cooler,PCIe,242,111,39,Related or uncertain,Models/01 GeForce/0029 RTX 3060 Ti GDDR6X.blend,Previews/01/29.jpg
+30,RTX 3060 Ti,NVIDIA Founders Edition,GeForce,RTX 30 Series,Ampere,PCIe,242,112,40,Model cited,Models/01 GeForce/0030 RTX 3060 Ti.blend,Previews/01/30.jpg
+31,RTX 3060 12GB,EVGA XC,GeForce,RTX 30 Series,Partner cooler,PCIe,201.8,110,39,Model cited,Models/01 GeForce/0031 RTX 3060 12GB.blend,Previews/01/31.jpg
+32,RTX 3060 8GB,ASUS Dual,GeForce,RTX 30 Series,Partner cooler,PCIe,200,123,38,Model cited,Models/01 GeForce/0032 RTX 3060 8GB.blend,Previews/01/32.jpg
+33,RTX 3050 8GB,ASUS Dual,GeForce,RTX 30 Series,Partner cooler,PCIe,200,123,38,Model cited,Models/01 GeForce/0033 RTX 3050 8GB.blend,Previews/01/33.jpg
+34,RTX 3050 6GB,PNY VERTO,GeForce,RTX 30 Series,Partner cooler,PCIe,189,112,38,Model cited,Models/01 GeForce/0034 RTX 3050 6GB.blend,Previews/01/34.jpg
+35,RTX 2080 Ti,NVIDIA Founders Edition,GeForce,RTX 20 Series,Turing,PCIe,267,116,40,Model cited,Models/01 GeForce/0035 RTX 2080 Ti.blend,Previews/01/35.jpg
+36,RTX 2080 SUPER,NVIDIA Founders Edition,GeForce,RTX 20 Series,Turing,PCIe,267,116,40,Model cited,Models/01 GeForce/0036 RTX 2080 SUPER.blend,Previews/01/36.jpg
+37,RTX 2080,NVIDIA Founders Edition,GeForce,RTX 20 Series,Turing,PCIe,267,116,40,Model cited,Models/01 GeForce/0037 RTX 2080.blend,Previews/01/37.jpg
+38,RTX 2070 SUPER,Gigabyte GeForce RTX 2080 SUPER,GeForce,RTX 20 Series,Blower,PCIe,272,111,40,Museum photograph,Models/01 GeForce/0038 RTX 2070 SUPER.blend,Previews/01/38.jpg
+39,RTX 2070,NVIDIA Founders Edition,GeForce,RTX 20 Series,Turing,PCIe,229,113,40,Model cited,Models/01 GeForce/0039 RTX 2070.blend,Previews/01/39.jpg
+40,RTX 2060 SUPER,NVIDIA Founders Edition,GeForce,RTX 20 Series,Turing,PCIe,229,113,40,Model cited,Models/01 GeForce/0040 RTX 2060 SUPER.blend,Previews/01/40.jpg
+41,RTX 2060 12GB,,GeForce,RTX 20 Series,Turing,PCIe,229,113,40,Related or uncertain,Models/01 GeForce/0041 RTX 2060 12GB.blend,Previews/01/41.jpg
+42,RTX 2060 6GB,NVIDIA Founders Edition,GeForce,RTX 20 Series,Turing,PCIe,229,113,40,Model cited,Models/01 GeForce/0042 RTX 2060 6GB.blend,Previews/01/42.jpg
+43,GTX 1660 Ti,,GeForce,GTX 16 Series,Partner cooler,PCIe,211,111,39,Model cited,Models/01 GeForce/0043 GTX 1660 Ti.blend,Previews/01/43.jpg
+44,GTX 1660 SUPER,,GeForce,GTX 16 Series,Partner cooler,PCIe,211,111,39,Model cited,Models/01 GeForce/0044 GTX 1660 SUPER.blend,Previews/01/44.jpg
+45,GTX 1660,,GeForce,GTX 16 Series,Partner cooler,PCIe,211,111,39,Model cited,Models/01 GeForce/0045 GTX 1660.blend,Previews/01/45.jpg
+46,GTX 1650 SUPER,,GeForce,GTX 16 Series,Partner cooler,PCIe,211,111,39,Model cited,Models/01 GeForce/0046 GTX 1650 SUPER.blend,Previews/01/46.jpg
+47,GTX 1650 GDDR6,Palit,GeForce,GTX 16 Series,Partner cooler,PCIe,172,111,39,Related or uncertain,Models/01 GeForce/0047 GTX 1650 GDDR6.blend,Previews/01/47.jpg
+48,GTX 1650 GDDR5,Palit,GeForce,GTX 16 Series,Partner cooler,PCIe,172,111,39,Related or uncertain,Models/01 GeForce/0048 GTX 1650 GDDR5.blend,Previews/01/48.jpg
+49,GTX 1630,ASUS,GeForce,GTX 16 Series,Partner cooler,PCIe,172,111,39,Model cited,Models/01 GeForce/0049 GTX 1630.blend,Previews/01/49.jpg
+50,GTX 1080 Ti,NVIDIA Founders Edition,GeForce,GTX 10 Series,Pascal,PCIe,267,111,40,Model cited,Models/01 GeForce/0050 GTX 1080 Ti.blend,Previews/01/50.jpg
+51,GTX 1080,Gigabyte GeForce GTX 1080 (11 Gbps),GeForce,GTX 10 Series,Partner cooler,PCIe,293,142,55,Museum photograph,Models/01 GeForce/0051 GTX 1080.blend,Previews/01/51.jpg
+52,GTX 1070 Ti,NVIDIA Founders Edition,GeForce,GTX 10 Series,Pascal,PCIe,267,111,40,Model cited,Models/01 GeForce/0052 GTX 1070 Ti.blend,Previews/01/52.jpg
+53,GTX 1070,NVIDIA Founders Edition,GeForce,GTX 10 Series,Pascal,PCIe,267,111,40,Model cited,Models/01 GeForce/0053 GTX 1070.blend,Previews/01/53.jpg
+54,GTX 1060 6GB,,GeForce,GTX 10 Series,Blower,PCIe,250,111,40,Model cited,Models/01 GeForce/0054 GTX 1060 6GB.blend,Previews/01/54.jpg
+55,GTX 1060 5GB,,GeForce,GTX 10 Series,Partner cooler,PCIe,250,111,40,Model cited,Models/01 GeForce/0055 GTX 1060 5GB.blend,Previews/01/55.jpg
+56,GTX 1060 3GB,EVGA,GeForce,GTX 10 Series,Partner cooler,PCIe,250,111,40,Model cited,Models/01 GeForce/0056 GTX 1060 3GB.blend,Previews/01/56.jpg
+57,GTX 1050 Ti,Palit,GeForce,GTX 10 Series,Partner cooler,PCIe,158,111,36,Model cited,Models/01 GeForce/0057 GTX 1050 Ti.blend,Previews/01/57.jpg
+58,GTX 1050 3GB,,GeForce,GTX 10 Series,Partner cooler,PCIe,158,111,36,Related or uncertain,Models/01 GeForce/0058 GTX 1050 3GB.blend,Previews/01/58.jpg
+59,GTX 1050 2GB,,GeForce,GTX 10 Series,Partner cooler,PCIe,158,111,36,Related or uncertain,Models/01 GeForce/0059 GTX 1050 2GB.blend,Previews/01/59.jpg
+60,GT 1030 GDDR5,,GeForce,GTX 10 Series,Open,PCIe,153,65,17,Related or uncertain,Models/01 GeForce/0060 GT 1030 GDDR5.blend,Previews/01/60.jpg
+61,GT 1030 DDR4,,GeForce,GTX 10 Series,Open,PCIe,153,65,17,Model cited,Models/01 GeForce/0061 GT 1030 DDR4.blend,Previews/01/61.jpg
+62,GT 1010,,GeForce,GTX 10 Series,Open,PCIe,153,65,17,Model cited,Models/01 GeForce/0062 GT 1010.blend,Previews/01/62.jpg
+63,GTX 980 Ti,,GeForce,GTX 900 Series,Kepler,PCIe,267,111,40,Model cited,Models/01 GeForce/0063 GTX 980 Ti.blend,Previews/01/63.jpg
+64,GTX 980,,GeForce,GTX 900 Series,Kepler,PCIe,267,111,40,Model cited,Models/01 GeForce/0064 GTX 980.blend,Previews/01/64.jpg
+65,GTX 970,,GeForce,GTX 900 Series,Kepler,PCIe,267,111,40,Related or uncertain,Models/01 GeForce/0065 GTX 970.blend,Previews/01/65.jpg
+66,GTX 960,,GeForce,GTX 900 Series,Blower,PCIe,218,107,37,Model cited,Models/01 GeForce/0066 GTX 960.blend,Previews/01/66.jpg
+67,GTX 950,,GeForce,GTX 900 Series,Partner cooler,PCIe,218,107,37,Model cited,Models/01 GeForce/0067 GTX 950.blend,Previews/01/67.jpg
+68,GTX 780 Ti,Gigabyte GeForce GTX 780 Ti,GeForce,GTX 700 Series,Partner cooler,PCIe,267,111,40,Museum photograph,Models/01 GeForce/0068 GTX 780 Ti.blend,Previews/01/68.jpg
+69,GTX 780,EVGA GeForce GTX 780,GeForce,GTX 700 Series,Partner cooler,PCIe,267,111,40,Museum photograph,Models/01 GeForce/0069 GTX 780.blend,Previews/01/69.jpg
+70,GTX 770,MSI GeForce GTX 770 (4 GB),GeForce,GTX 700 Series,Partner cooler,PCIe,260,126,38,Museum photograph,Models/01 GeForce/0070 GTX 770.blend,Previews/01/70.jpg
+71,GTX 760 Ti,,GeForce,GTX 700 Series,Blower,PCIe,241,111,40,Model cited,Models/01 GeForce/0071 GTX 760 Ti.blend,Previews/01/71.jpg
+72,GTX 760,Gigabyte GeForce GTX 760,GeForce,GTX 700 Series,Partner cooler,PCIe,241,111,40,Museum photograph,Models/01 GeForce/0072 GTX 760.blend,Previews/01/72.jpg
+73,GTX 750 Ti,,GeForce,GTX 700 Series,Partner cooler,PCIe,171,107,37,Model cited,Models/01 GeForce/0073 GTX 750 Ti.blend,Previews/01/73.jpg
+74,GTX 750,Gigabyte GeForce GTX 750,GeForce,GTX 700 Series,Partner cooler,PCIe,175,119,38,Museum photograph,Models/01 GeForce/0074 GTX 750.blend,Previews/01/74.jpg
+75,GTX 745,,GeForce,GTX 700 Series,Open,PCIe,153,65,17,Model cited,Models/01 GeForce/0075 GTX 745.blend,Previews/01/75.jpg
+76,GT 740,,GeForce,GTX 700 Series,Partner cooler,PCIe,178,99,19,Model cited,Models/01 GeForce/0076 GT 740.blend,Previews/01/76.jpg
+77,GT 730,EVGA GeForce GT 730,GeForce,GTX 700 Series,Open,PCIe,145,69,35,Museum photograph,Models/01 GeForce/0077 GT 730.blend,Previews/01/77.jpg
+78,GT 720,,GeForce,GTX 700 Series,Open,PCIe,153,65,17,Model cited,Models/01 GeForce/0078 GT 720.blend,Previews/01/78.jpg
+79,GT 710,,GeForce,GTX 700 Series,Open,PCIe,153,65,17,Model cited,Models/01 GeForce/0079 GT 710.blend,Previews/01/79.jpg
+80,GT 705,,GeForce,GTX 700 Series,Open,PCIe,153,65,17,Model cited,Models/01 GeForce/0080 GT 705.blend,Previews/01/80.jpg
+81,GTX 690,Asus GeForce GTX 690,GeForce,GTX 600 Series,Centre,PCIe,304,111,40,Museum photograph,Models/01 GeForce/0081 GTX 690.blend,Previews/01/81.jpg
+82,GTX 680,EVGA,GeForce,GTX 600 Series,Partner cooler,PCIe,267,111,40,Model cited,Models/01 GeForce/0082 GTX 680.blend,Previews/01/82.jpg
+83,GTX 670,,GeForce,GTX 600 Series,Blower,PCIe,241,111,40,Model cited,Models/01 GeForce/0083 GTX 670.blend,Previews/01/83.jpg
+84,GTX 660 Ti,EVGA,GeForce,GTX 600 Series,Partner cooler,PCIe,241,111,40,Model cited,Models/01 GeForce/0084 GTX 660 Ti.blend,Previews/01/84.jpg
+85,GTX 660,Asus GeForce GTX 660 OEM (3 GB),GeForce,GTX 600 Series,Partner cooler,PCIe,241,111,40,Museum photograph,Models/01 GeForce/0085 GTX 660.blend,Previews/01/85.jpg
+86,GTX 650 Ti BOOST,EVGA,GeForce,GTX 600 Series,Partner cooler,PCIe,241,111,40,Model cited,Models/01 GeForce/0086 GTX 650 Ti BOOST.blend,Previews/01/86.jpg
+87,GTX 650 Ti,EVGA,GeForce,GTX 600 Series,Partner cooler,PCIe,171,107,37,Model cited,Models/01 GeForce/0087 GTX 650 Ti.blend,Previews/01/87.jpg
+88,GTX 650,EVGA,GeForce,GTX 600 Series,Partner cooler,PCIe,171,107,37,Model cited,Models/01 GeForce/0088 GTX 650.blend,Previews/01/88.jpg
+89,GTX 645,,GeForce,GTX 600 Series,Open,PCIe,153,65,17,Model cited,Models/01 GeForce/0089 GTX 645.blend,Previews/01/89.jpg
+90,GT 640,,GeForce,GTX 600 Series,Open,PCIe,178,99,19,Model cited,Models/01 GeForce/0090 GT 640.blend,Previews/01/90.jpg
+91,GT 630,EVGA,GeForce,GTX 600 Series,Open,PCIe,153,65,17,Model cited,Models/01 GeForce/0091 GT 630.blend,Previews/01/91.jpg
+92,GT 620,,GeForce,GTX 600 Series,Open,PCIe,153,65,17,Model cited,Models/01 GeForce/0092 GT 620.blend,Previews/01/92.jpg
+93,GT 610,Zotac GeForce GT 610 PCI,GeForce,GTX 600 Series,Open,PCI,156,67,19,Museum photograph,Models/01 GeForce/0093 GT 610.blend,Previews/01/93.jpg
+94,GeForce 605,,GeForce,GTX 600 Series,Open,PCIe,144,67,17,Related or uncertain,Models/01 GeForce/0094 GeForce 605.blend,Previews/01/94.jpg
+95,GTX 590,ASUS,GeForce,GTX 500 Series,Partner cooler,PCIe,279,111,40,Model cited,Models/01 GeForce/0095 GTX 590.blend,Previews/01/95.jpg
+96,GTX 580,Gigabyte GeForce GTX 580,GeForce,GTX 500 Series,Blower,PCIe,267,111,40,Museum photograph,Models/01 GeForce/0096 GTX 580.blend,Previews/01/96.jpg
+97,GTX 570,Gigabyte GeForce GTX 570 OC,GeForce,GTX 500 Series,Partner cooler,PCIe,267,111,40,Museum photograph,Models/01 GeForce/0097 GTX 570.blend,Previews/01/97.jpg
+98,GTX 560 Ti 448 Core,EVGA,GeForce,GTX 500 Series,Partner cooler,PCIe,241,111,40,Related or uncertain,Models/01 GeForce/0098 GTX 560 Ti 448 Core.blend,Previews/01/98.jpg
+99,GTX 560 Ti,Gigabyte GeForce GTX 560 Ti OC,GeForce,GTX 500 Series,Partner cooler,PCIe,241,111,40,Museum photograph,Models/01 GeForce/0099 GTX 560 Ti.blend,Previews/01/99.jpg
+100,GTX 560,EVGA,GeForce,GTX 500 Series,Partner cooler,PCIe,205,107,37,Model cited,Models/01 GeForce/0100 GTX 560.blend,Previews/01/100.jpg
+101,GTX 560 SE,,GeForce,GTX 500 Series,Partner cooler,PCIe,205,107,37,Related or uncertain,Models/01 GeForce/0101 GTX 560 SE.blend,Previews/01/101.jpg
+102,GTX 550 Ti,EVGA,GeForce,GTX 500 Series,Partner cooler,PCIe,205,107,37,Model cited,Models/01 GeForce/0102 GTX 550 Ti.blend,Previews/01/102.jpg
+103,GT 545,,GeForce,GTX 500 Series,Partner cooler,PCIe,178,99,19,Model cited,Models/01 GeForce/0103 GT 545.blend,Previews/01/103.jpg
+104,GT 530,,GeForce,GTX 500 Series,Open,PCIe,153,68,17,Model cited,Models/01 GeForce/0104 GT 530.blend,Previews/01/104.jpg
+105,GT 520,,GeForce,GTX 500 Series,Open,PCIe,153,68,17,Model cited,Models/01 GeForce/0105 GT 520.blend,Previews/01/105.jpg
+106,GeForce 510,,GeForce,GTX 500 Series,Open,PCIe,153,68,17,Model cited,Models/01 GeForce/0106 GeForce 510.blend,Previews/01/106.jpg
+107,GTX 480,Asus GeForce GTX 480,GeForce,GTX 400 Series,Fermi,PCIe,267,111,40,Museum photograph,Models/01 GeForce/0107 GTX 480.blend,Previews/01/107.jpg
+108,GTX 470,Gainward GeForce GTX 470,GeForce,GTX 400 Series,Partner cooler,PCIe,267,111,40,Museum photograph,Models/01 GeForce/0108 GTX 470.blend,Previews/01/108.jpg
+109,GTX 465,Asus GeForce GTX 465,GeForce,GTX 400 Series,Fermi,PCIe,267,111,40,Museum photograph,Models/01 GeForce/0109 GTX 465.blend,Previews/01/109.jpg
+110,GTX 460,Gigabyte GeForce GTX 460 OC,GeForce,GTX 400 Series,Partner cooler,PCIe,205,107,37,Museum photograph,Models/01 GeForce/0110 GTX 460.blend,Previews/01/110.jpg
+111,GTX 460 SE,,GeForce,GTX 400 Series,Partner cooler,PCIe,205,107,37,Related or uncertain,Models/01 GeForce/0111 GTX 460 SE.blend,Previews/01/111.jpg
+112,GTS 450,Gigabyte GeForce GTS 450,GeForce,GTX 400 Series,Partner cooler,PCIe,205,107,37,Museum photograph,Models/01 GeForce/0112 GTS 450.blend,Previews/01/112.jpg
+113,GT 440,,GeForce,GTX 400 Series,Partner cooler,PCIe,178,99,19,Model cited,Models/01 GeForce/0113 GT 440.blend,Previews/01/113.jpg
+114,GT 430,EVGA,GeForce,GTX 400 Series,Open,PCIe,153,68,17,Model cited,Models/01 GeForce/0114 GT 430.blend,Previews/01/114.jpg
+115,GT 420,ASUS,GeForce,GTX 400 Series,Open,PCIe,153,65,17,Model cited,Models/01 GeForce/0115 GT 420.blend,Previews/01/115.jpg
+116,GeForce 405,,GeForce,GTX 400 Series,Open,PCIe,153,68,17,Model cited,Models/01 GeForce/0116 GeForce 405.blend,Previews/01/116.jpg
+117,GT 340,ASUS,GeForce,GeForce 300 Series,Open,PCIe,178,99,19,Related or uncertain,Models/01 GeForce/0117 GT 340.blend,Previews/01/117.jpg
+118,GT 330,,GeForce,GeForce 300 Series,Open,PCIe,178,99,19,Model cited,Models/01 GeForce/0118 GT 330.blend,Previews/01/118.jpg
+119,GT 320,,GeForce,GeForce 300 Series,Blower,PCIe,168,111,19,Model cited,Models/01 GeForce/0119 GT 320.blend,Previews/01/119.jpg
+120,GeForce 315,,GeForce,GeForce 300 Series,Open,PCIe,153,65,17,Related or uncertain,Models/01 GeForce/0120 GeForce 315.blend,Previews/01/120.jpg
+121,GeForce 310,,GeForce,GeForce 300 Series,Open,PCIe,153,65,17,Model cited,Models/01 GeForce/0121 GeForce 310.blend,Previews/01/121.jpg
+122,GTX 295,Gigabyte GeForce GTX 295,GeForce,GeForce 200 Series,Partner cooler,PCIe,267,111,40,Museum photograph,Models/01 GeForce/0122 GTX 295.blend,Previews/01/122.jpg
+123,GTX 285,Gainward GeForce GTX 285,GeForce,GeForce 200 Series,Blower,PCIe,267,111,40,Museum photograph,Models/01 GeForce/0123 GTX 285.blend,Previews/01/123.jpg
+124,GTX 280,,GeForce,GeForce 200 Series,Blower,PCIe,267,111,40,Model cited,Models/01 GeForce/0124 GTX 280.blend,Previews/01/124.jpg
+125,GTX 275,Asus GeForce GTX 275,GeForce,GeForce 200 Series,Blower,PCIe,267,111,40,Museum photograph,Models/01 GeForce/0125 GTX 275.blend,Previews/01/125.jpg
+126,GTX 260,Asus GeForce GTX 260,GeForce,GeForce 200 Series,Blower,PCIe,267,111,40,Museum photograph,Models/01 GeForce/0126 GTX 260.blend,Previews/01/126.jpg
+127,GTS 250,Asus GeForce GTS 250,GeForce,GeForce 200 Series,Open,PCIe,217,99,19,Museum photograph,Models/01 GeForce/0127 GTS 250.blend,Previews/01/127.jpg
+128,GTS 240,,GeForce,GeForce 200 Series,Partner cooler,PCIe,217,99,19,Related or uncertain,Models/01 GeForce/0128 GTS 240.blend,Previews/01/128.jpg
+129,GT 240,MSI GeForce GT 240,GeForce,GeForce 200 Series,Open,PCIe,217,99,19,Museum photograph,Models/01 GeForce/0129 GT 240.blend,Previews/01/129.jpg
+130,GT 230,,GeForce,GeForce 200 Series,Open,PCIe,217,68,19,Model cited,Models/01 GeForce/0130 GT 230.blend,Previews/01/130.jpg
+131,GT 220,ASUS,GeForce,GeForce 200 Series,Open,PCIe,153,68,17,Model cited,Models/01 GeForce/0131 GT 220.blend,Previews/01/131.jpg
+132,GeForce 210,,GeForce,GeForce 200 Series,Open,PCIe,153,68,17,Model cited,Models/01 GeForce/0132 GeForce 210.blend,Previews/01/132.jpg
+133,GeForce 205,,GeForce,GeForce 200 Series,Open,PCIe,153,65,17,Related or uncertain,Models/01 GeForce/0133 GeForce 205.blend,Previews/01/133.jpg
+134,9800 GX2,,GeForce,GeForce 9 Series,Partner cooler,PCIe,267,111,40,Model cited,Models/01 GeForce/0134 9800 GX2.blend,Previews/01/134.jpg
+135,9800 GTX+,,GeForce,GeForce 9 Series,Blower,PCIe,267,111,40,Related or uncertain,Models/01 GeForce/0135 9800 GTX+.blend,Previews/01/135.jpg
+136,9800 GTX,Asus GeForce 9800 GTX,GeForce,GeForce 9 Series,Blower,PCIe,267,111,40,Museum photograph,Models/01 GeForce/0136 9800 GTX.blend,Previews/01/136.jpg
+137,9800 GT,,GeForce,GeForce 9 Series,Blower,PCIe,217,99,19,Related or uncertain,Models/01 GeForce/0137 9800 GT.blend,Previews/01/137.jpg
+138,9600 GT,Medion GeForce 9600 GT,GeForce,GeForce 9 Series,Open,PCIe,217,99,19,Museum photograph,Models/01 GeForce/0138 9600 GT.blend,Previews/01/138.jpg
+139,9600 GSO,ZOTAC,GeForce,GeForce 9 Series,Blower,PCIe,217,99,19,Related or uncertain,Models/01 GeForce/0139 9600 GSO.blend,Previews/01/139.jpg
+140,9500 GT,ASUS,GeForce,GeForce 9 Series,Open,PCIe,217,99,19,Model cited,Models/01 GeForce/0140 9500 GT.blend,Previews/01/140.jpg
+141,9400 GT,EVGA,GeForce,GeForce 9 Series,Open,PCIe,153,65,17,Model cited,Models/01 GeForce/0141 9400 GT.blend,Previews/01/141.jpg
+142,9300 GE,Acer GeForce 9300 GE,GeForce,GeForce 9 Series,Open,PCIe,153,65,17,Museum photograph,Models/01 GeForce/0142 9300 GE.blend,Previews/01/142.jpg
+143,8800 Ultra,XFX GeForce 8800 Ultra OC,GeForce,GeForce 8 Series,Blower,PCIe,267,111,40,Museum photograph,Models/01 GeForce/0143 8800 Ultra.blend,Previews/01/143.jpg
+144,8800 GTX,Asus GeForce 8800 GTX,GeForce,GeForce 8 Series,Blower,PCIe,267,111,40,Museum photograph,Models/01 GeForce/0144 8800 GTX.blend,Previews/01/144.jpg
+145,8800 GTS 512,Asus GeForce 8800 GTS 512 OC,GeForce,GeForce 8 Series,Blower,PCIe,267,111,40,Museum photograph,Models/01 GeForce/0145 8800 GTS 512.blend,Previews/01/145.jpg
+146,8800 GTS,Asus GeForce 8800 GTS 640,GeForce,GeForce 8 Series,Blower,PCIe,267,111,40,Museum photograph,Models/01 GeForce/0146 8800 GTS.blend,Previews/01/146.jpg
+147,8800 GT,Leadtek GeForce 8800 GT OC,GeForce,GeForce 8 Series,Blower,PCIe,217,99,19,Museum photograph,Models/01 GeForce/0147 8800 GT.blend,Previews/01/147.jpg
+148,8800 GS,,GeForce,GeForce 8 Series,Open,PCIe,217,99,19,Model cited,Models/01 GeForce/0148 8800 GS.blend,Previews/01/148.jpg
+149,8600 GTS,Asus GeForce 8600 GTS,GeForce,GeForce 8 Series,Open,PCIe,217,99,19,Museum photograph,Models/01 GeForce/0149 8600 GTS.blend,Previews/01/149.jpg
+150,8600 GT,MSI GeForce 8600 GT DDR2,GeForce,GeForce 8 Series,Open,PCIe,217,99,19,Museum photograph,Models/01 GeForce/0150 8600 GT.blend,Previews/01/150.jpg
+151,8500 GT,,GeForce,GeForce 8 Series,Open,PCIe,217,99,19,Model cited,Models/01 GeForce/0151 8500 GT.blend,Previews/01/151.jpg
+152,8400 GS,,GeForce,GeForce 8 Series,Open,PCIe,153,65,17,Model cited,Models/01 GeForce/0152 8400 GS.blend,Previews/01/152.jpg
+153,8300 GS,,GeForce,GeForce 8 Series,Open,PCIe,153,65,17,Model cited,Models/01 GeForce/0153 8300 GS.blend,Previews/01/153.jpg
+154,7950 GX2,Asus GeForce 7950 GX2,GeForce,GeForce 7 Series,Blower,PCIe,263,99,19,Museum photograph,Models/01 GeForce/0154 7950 GX2.blend,Previews/01/154.jpg
+155,7950 GT,Sparkle GeForce 7950 GT OC,GeForce,GeForce 7 Series,Blower,PCIe,226,99,19,Museum photograph,Models/01 GeForce/0155 7950 GT.blend,Previews/01/155.jpg
+156,7900 GTX,,GeForce,GeForce 7 Series,Partner cooler,PCIe,226,99,36,Model cited,Models/01 GeForce/0156 7900 GTX.blend,Previews/01/156.jpg
+157,7900 GTO,,GeForce,GeForce 7 Series,Partner cooler,PCIe,226,99,36,Model cited,Models/01 GeForce/0157 7900 GTO.blend,Previews/01/157.jpg
+158,7900 GT,,GeForce,GeForce 7 Series,Open,PCIe,226,99,19,Model cited,Models/01 GeForce/0158 7900 GT.blend,Previews/01/158.jpg
+159,7900 GS,Gainward GeForce 7900 GS,GeForce,GeForce 7 Series,Partner cooler,PCIe,226,99,19,Museum photograph,Models/01 GeForce/0159 7900 GS.blend,Previews/01/159.jpg
+160,7800 GTX,,GeForce,GeForce 7 Series,Partner cooler,PCIe,226,99,19,Model cited,Models/01 GeForce/0160 7800 GTX.blend,Previews/01/160.jpg
+161,7800 GT,Leadtek GeForce 7800 GT,GeForce,GeForce 7 Series,Blower,PCIe,226,99,19,Museum photograph,Models/01 GeForce/0161 7800 GT.blend,Previews/01/161.jpg
+162,7800 GS,Leadtek GeForce 7800 GS AGP,GeForce,GeForce 7 Series,Blower,AGP,226,99,19,Museum photograph,Models/01 GeForce/0162 7800 GS.blend,Previews/01/162.jpg
+163,7600 GT,Gigabyte GeForce 7600 GT (80nm),GeForce,GeForce 7 Series,Open,PCIe,173,99,18,Museum photograph,Models/01 GeForce/0163 7600 GT.blend,Previews/01/163.jpg
+164,7600 GS,Asus GeForce 7600 GS (80nm),GeForce,GeForce 7 Series,Open,PCIe,187,99,19,Museum photograph,Models/01 GeForce/0164 7600 GS.blend,Previews/01/164.jpg
+165,7300 GT,,GeForce,GeForce 7 Series,Open,PCIe,187,99,19,Model cited,Models/01 GeForce/0165 7300 GT.blend,Previews/01/165.jpg
+166,7300 GS,Asus GeForce 7300 GS,GeForce,GeForce 7 Series,Open,PCIe,187,99,19,Museum photograph,Models/01 GeForce/0166 7300 GS.blend,Previews/01/166.jpg
+167,7300 LE,,GeForce,GeForce 7 Series,Open,PCIe,187,99,19,Model cited,Models/01 GeForce/0167 7300 LE.blend,Previews/01/167.jpg
+168,7100 GS,,GeForce,GeForce 7 Series,Open,PCIe,187,99,19,Model cited,Models/01 GeForce/0168 7100 GS.blend,Previews/01/168.jpg
+169,6800 Ultra,MSI GeForce 6800 Ultra PCI-E,GeForce,GeForce 6 Series,Blower,PCIe,226,99,36,Museum photograph,Models/01 GeForce/0169 6800 Ultra.blend,Previews/01/169.jpg
+170,6800 GT,Gainward GeForce 6800 GT,GeForce,GeForce 6 Series,Partner cooler,PCIe,226,99,19,Museum photograph,Models/01 GeForce/0170 6800 GT.blend,Previews/01/170.jpg
+171,6800 GS,MSI GeForce 6800 GS,GeForce,GeForce 6 Series,Blower,PCIe,187,99,19,Museum photograph,Models/01 GeForce/0171 6800 GS.blend,Previews/01/171.jpg
+172,6800,Leadtek GeForce 6800,GeForce,GeForce 6 Series,Open,AGP,187,99,19,Museum photograph,Models/01 GeForce/0172 6800.blend,Previews/01/172.jpg
+173,6800 LE,,GeForce,GeForce 6 Series,Blower,AGP,187,99,19,Related or uncertain,Models/01 GeForce/0173 6800 LE.blend,Previews/01/173.jpg
+174,6600 GT,,GeForce,GeForce 6 Series,Open,PCIe,187,99,19,Model cited,Models/01 GeForce/0174 6600 GT.blend,Previews/01/174.jpg
+175,6600,MSI GeForce 6600 DDR2,GeForce,GeForce 6 Series,Open,PCIe,187,99,19,Museum photograph,Models/01 GeForce/0175 6600.blend,Previews/01/175.jpg
+176,6600 LE,Asus GeForce 6600 LE AGP,GeForce,GeForce 6 Series,Open,AGP,187,99,19,Museum photograph,Models/01 GeForce/0176 6600 LE.blend,Previews/01/176.jpg
+177,6500,PNY,GeForce,GeForce 6 Series,Open,PCIe,166,99,19,Related or uncertain,Models/01 GeForce/0177 6500.blend,Previews/01/177.jpg
+178,6200,Leadtek GeForce 6200 AGP,GeForce,GeForce 6 Series,Open,PCIe,187,99,19,Museum photograph,Models/01 GeForce/0178 6200.blend,Previews/01/178.jpg
+179,6200 TurboCache,,GeForce,GeForce 6 Series,Open,PCIe,187,99,19,Related or uncertain,Models/01 GeForce/0179 6200 TurboCache.blend,Previews/01/179.jpg
+180,FX 5950 Ultra,,GeForce,GeForce FX Series,Blower,AGP,226,99,36,Model cited,Models/01 GeForce/0180 FX 5950 Ultra.blend,Previews/01/180.jpg
+181,FX 5900 Ultra,,GeForce,GeForce FX Series,Open,AGP,226,99,19,Model cited,Models/01 GeForce/0181 FX 5900 Ultra.blend,Previews/01/181.jpg
+182,FX 5900 XT,,GeForce,GeForce FX Series,Open,AGP,187,99,19,Model cited,Models/01 GeForce/0182 FX 5900 XT.blend,Previews/01/182.jpg
+183,FX 5900,,GeForce,GeForce FX Series,Open,AGP,187,99,19,Related or uncertain,Models/01 GeForce/0183 FX 5900.blend,Previews/01/183.jpg
+184,FX 5800 Ultra,Asus GeForce FX 5800 Ultra,GeForce,GeForce FX Series,Blower,AGP,226,99,36,Museum photograph,Models/01 GeForce/0184 FX 5800 Ultra.blend,Previews/01/184.jpg
+185,FX 5800,,GeForce,GeForce FX Series,Blower,AGP,187,99,19,Model cited,Models/01 GeForce/0185 FX 5800.blend,Previews/01/185.jpg
+186,FX 5700 Ultra,,GeForce,GeForce FX Series,Open,AGP,187,99,19,Model cited,Models/01 GeForce/0186 FX 5700 Ultra.blend,Previews/01/186.jpg
+187,FX 5700,,GeForce,GeForce FX Series,Open,AGP,187,99,19,Model cited,Models/01 GeForce/0187 FX 5700.blend,Previews/01/187.jpg
+188,FX 5600 Ultra,,GeForce,GeForce FX Series,Open,AGP,187,99,19,Model cited,Models/01 GeForce/0188 FX 5600 Ultra.blend,Previews/01/188.jpg
+189,FX 5600,nVidia GeForce FX 5600,GeForce,GeForce FX Series,Open,AGP,187,99,19,Museum photograph,Models/01 GeForce/0189 FX 5600.blend,Previews/01/189.jpg
+190,FX 5500,Asus GeForce FX 5500,GeForce,GeForce FX Series,Open,AGP,187,99,19,Museum photograph,Models/01 GeForce/0190 FX 5500.blend,Previews/01/190.jpg
+191,FX 5200 Ultra,,GeForce,GeForce FX Series,Open,AGP,187,99,19,Model cited,Models/01 GeForce/0191 FX 5200 Ultra.blend,Previews/01/191.jpg
+192,FX 5200,,GeForce,GeForce FX Series,Open,AGP,187,99,19,Model cited,Models/01 GeForce/0192 FX 5200.blend,Previews/01/192.jpg
+193,FX 5100,,GeForce,GeForce FX Series,Open,AGP,187,99,19,Related or uncertain,Models/01 GeForce/0193 FX 5100.blend,Previews/01/193.jpg
+194,GeForce4 Ti 4800,,GeForce,GeForce 4 Series,Open,AGP,187,99,19,Related or uncertain,Models/01 GeForce/0194 GeForce4 Ti 4800.blend,Previews/01/194.jpg
+195,GeForce4 Ti 4800 SE,Gainward GeForce4 Ti 4800 SE,GeForce,GeForce 4 Series,Open,AGP,187,99,19,Museum photograph,Models/01 GeForce/0195 GeForce4 Ti 4800 SE.blend,Previews/01/195.jpg
+196,GeForce4 Ti 4600,nVidia GeForce4 Ti 4600 (original),GeForce,GeForce 4 Series,Open,AGP,187,99,19,Museum photograph,Models/01 GeForce/0196 GeForce4 Ti 4600.blend,Previews/01/196.jpg
+197,GeForce4 Ti 4400,MSI GeForce4 Ti 4400,GeForce,GeForce 4 Series,Open,AGP,187,99,19,Museum photograph,Models/01 GeForce/0197 GeForce4 Ti 4400.blend,Previews/01/197.jpg
+198,GeForce4 Ti 4200,MSI GeForce4 Ti 4200,GeForce,GeForce 4 Series,Open,AGP,187,99,19,Museum photograph,Models/01 GeForce/0198 GeForce4 Ti 4200.blend,Previews/01/198.jpg
+199,GeForce4 MX 460,Asus GeForce4 MX460 (DVI),GeForce,GeForce 4 Series,Open,AGP,187,99,19,Museum photograph,Models/01 GeForce/0199 GeForce4 MX 460.blend,Previews/01/199.jpg
+200,GeForce4 MX 440,,GeForce,GeForce 4 Series,Open,AGP,157,69,18,Model cited,Models/01 GeForce/0200 GeForce4 MX 440.blend,Previews/01/200.jpg
+201,GeForce4 MX 420,Abit GeForce4 MX420,GeForce,GeForce 4 Series,Open,AGP,187,99,19,Museum photograph,Models/01 GeForce/0201 GeForce4 MX 420.blend,Previews/01/201.jpg
+202,GeForce4 MX 4000,,GeForce,GeForce 4 Series,Open,AGP,187,99,19,Related or uncertain,Models/01 GeForce/0202 GeForce4 MX 4000.blend,Previews/01/202.jpg
+203,GeForce3 Ti 500,nVidia GeForce3 Ti 500,GeForce,GeForce 3 Series,Open,AGP,187,99,19,Museum photograph,Models/01 GeForce/0203 GeForce3 Ti 500.blend,Previews/01/203.jpg
+204,GeForce3 Ti 200,Medion GeForce3 Ti 200,GeForce,GeForce 3 Series,Open,AGP,187,99,19,Museum photograph,Models/01 GeForce/0204 GeForce3 Ti 200.blend,Previews/01/204.jpg
+205,GeForce3,Gainward GeForce3,GeForce,GeForce 3 Series,Open,AGP,187,99,19,Museum photograph,Models/01 GeForce/0205 GeForce3.blend,Previews/01/205.jpg
+206,GeForce2 Ultra,Creative GeForce2 Ultra,GeForce,GeForce 2 Series,Open,AGP,163,99,19,Museum photograph,Models/01 GeForce/0206 GeForce2 Ultra.blend,Previews/01/206.jpg
+207,GeForce2 Ti,Prolink GeForce2 Ti,GeForce,GeForce 2 Series,Open,AGP,163,99,19,Museum photograph,Models/01 GeForce/0207 GeForce2 Ti.blend,Previews/01/207.jpg
+208,GeForce2 Pro,,GeForce,GeForce 2 Series,Open,AGP,163,99,19,Model cited,Models/01 GeForce/0208 GeForce2 Pro.blend,Previews/01/208.jpg
+209,GeForce2 GTS,Asus GeForce2 GTS TV,GeForce,GeForce 2 Series,Open,AGP,163,99,19,Museum photograph,Models/01 GeForce/0209 GeForce2 GTS.blend,Previews/01/209.jpg
+210,GeForce2 MX 400,Asus GeForce2 MX400 64 MB,GeForce,GeForce 2 Series,Open,AGP,163,99,19,Museum photograph,Models/01 GeForce/0210 GeForce2 MX 400.blend,Previews/01/210.jpg
+211,GeForce2 MX 200,,GeForce,GeForce 2 Series,Open,AGP,158,67,19,Model cited,Models/01 GeForce/0211 GeForce2 MX 200.blend,Previews/01/211.jpg
+212,GeForce2 MX,Asus GeForce2 MX (DVI PCB),GeForce,GeForce 2 Series,Open,AGP,163,99,19,Museum photograph,Models/01 GeForce/0212 GeForce2 MX.blend,Previews/01/212.jpg
+213,GeForce 256 DDR,Asus GeForce 256 DDR,GeForce,Original GeForce and RIVA,Open,AGP,163,99,19,Museum photograph,Models/01 GeForce/0213 GeForce 256 DDR.blend,Previews/01/213.jpg
+214,GeForce 256 SDR,ELSA GeForce 256 SDR,GeForce,Original GeForce and RIVA,Open,AGP,163,99,19,Museum photograph,Models/01 GeForce/0214 GeForce 256 SDR.blend,Previews/01/214.jpg
+215,RIVA TNT2 Ultra,Diamond Riva TNT2 Ultra,GeForce,Original GeForce and RIVA,Open,AGP,163,99,19,Museum photograph,Models/01 GeForce/0215 RIVA TNT2 Ultra.blend,Previews/01/215.jpg
+216,RIVA TNT2 Pro,Compaq Riva TNT2 Pro (16 MB),GeForce,Original GeForce and RIVA,Open,AGP,163,99,19,Museum photograph,Models/01 GeForce/0216 RIVA TNT2 Pro.blend,Previews/01/216.jpg
+217,RIVA TNT2,ELSA Riva TNT2,GeForce,Original GeForce and RIVA,Open,AGP,163,99,19,Museum photograph,Models/01 GeForce/0217 RIVA TNT2.blend,Previews/01/217.jpg
+218,RIVA TNT2 M64,nVidia Riva TNT2 M64 Vanta,GeForce,Original GeForce and RIVA,Open,AGP,150,65,16,Museum photograph,Models/01 GeForce/0218 RIVA TNT2 M64.blend,Previews/01/218.jpg
+219,RIVA TNT2 Vanta,Gigabyte Riva TNT2 M64 Vanta LT,GeForce,Original GeForce and RIVA,Open,AGP,151,68,16,Museum photograph,Models/01 GeForce/0219 RIVA TNT2 Vanta.blend,Previews/01/219.jpg
+220,RIVA TNT,ELSA Riva TNT,GeForce,Original GeForce and RIVA,Open,AGP,163,99,19,Museum photograph,Models/01 GeForce/0220 RIVA TNT.blend,Previews/01/220.jpg
+221,RIVA 128 ZX,ELSA Riva 128ZX,GeForce,Original GeForce and RIVA,Open,AGP,163,99,19,Museum photograph,Models/01 GeForce/0221 RIVA 128 ZX.blend,Previews/01/221.jpg
+222,RIVA 128,Asus Riva 128,GeForce,Original GeForce and RIVA,Open,PCI,163,99,19,Museum photograph,Models/01 GeForce/0222 RIVA 128.blend,Previews/01/222.jpg
+223,NVIDIA NV1,Diamond NV1,GeForce,Original GeForce and RIVA,Open,PCI,163,99,19,Museum photograph,Models/01 GeForce/0223 NVIDIA NV1.blend,Previews/01/223.jpg
+224,TITAN RTX,,Titan,Titan,Turing,PCIe,267,116,40,Model cited,Models/02 Titan/0224 TITAN RTX.blend,Previews/02/224.jpg
+225,TITAN V CEO Edition,,Titan,Titan,Pascal,PCIe,267,111,40,Related or uncertain,Models/02 Titan/0225 TITAN V CEO Edition.blend,Previews/02/225.jpg
+226,TITAN V,,Titan,Titan,Pascal,PCIe,267,111,40,Model cited,Models/02 Titan/0226 TITAN V.blend,Previews/02/226.jpg
+227,TITAN Xp,,Titan,Titan,Pascal,PCIe,267,111,40,Model cited,Models/02 Titan/0227 TITAN Xp.blend,Previews/02/227.jpg
+228,TITAN X Pascal,,Titan,Titan,Pascal,PCIe,267,111,40,Model cited,Models/02 Titan/0228 TITAN X Pascal.blend,Previews/02/228.jpg
+229,GeForce GTX TITAN X,,Titan,Titan,Kepler,PCIe,267,111,40,Model cited,Models/02 Titan/0229 GeForce GTX TITAN X.blend,Previews/02/229.jpg
+230,GeForce GTX TITAN Z,,Titan,Titan,Centre,PCIe,304,111,56,Model cited,Models/02 Titan/0230 GeForce GTX TITAN Z.blend,Previews/02/230.jpg
+231,GeForce GTX TITAN Black,,Titan,Titan,Kepler,PCIe,267,111,40,Model cited,Models/02 Titan/0231 GeForce GTX TITAN Black.blend,Previews/02/231.jpg
+232,GeForce GTX TITAN,,Titan,Titan,Kepler,PCIe,267,111,40,Related or uncertain,Models/02 Titan/0232 GeForce GTX TITAN.blend,Previews/02/232.jpg
+233,RTX PRO 6000 Blackwell Workstation Edition 96GB,,NVIDIA Pro,RTX PRO Blackwell,Blackwell,PCIe,304,137,40,Model cited,Models/03 NVIDIA Pro/0233 RTX PRO 6000 Blackwell Workstation Edition 96GB.blend,Previews/03/233.jpg
+234,RTX PRO 6000 Blackwell Max-Q 96GB,,NVIDIA Pro,RTX PRO Blackwell,Studio,PCIe,267,111,40,Model cited,Models/03 NVIDIA Pro/0234 RTX PRO 6000 Blackwell Max-Q 96GB.blend,Previews/03/234.jpg
+235,RTX PRO 6000 Blackwell Server Edition 96GB,,NVIDIA Pro,RTX PRO Blackwell,Passive duct,PCIe,267,111,38,Related or uncertain,Models/03 NVIDIA Pro/0235 RTX PRO 6000 Blackwell Server Edition 96GB.blend,Previews/03/235.jpg
+236,RTX PRO 5500 Blackwell 84GB,,NVIDIA Pro,RTX PRO Blackwell,Studio,PCIe,267,111,40,Related or uncertain,Models/03 NVIDIA Pro/0236 RTX PRO 5500 Blackwell 84GB.blend,Previews/03/236.jpg
+237,RTX PRO 5000 Blackwell 72GB,,NVIDIA Pro,RTX PRO Blackwell,Studio,PCIe,267,111,40,Related or uncertain,Models/03 NVIDIA Pro/0237 RTX PRO 5000 Blackwell 72GB.blend,Previews/03/237.jpg
+238,RTX PRO 5000 Blackwell 48GB,,NVIDIA Pro,RTX PRO Blackwell,Studio,PCIe,267,111,40,Model cited,Models/03 NVIDIA Pro/0238 RTX PRO 5000 Blackwell 48GB.blend,Previews/03/238.jpg
+239,RTX PRO 4500 Blackwell 32GB,,NVIDIA Pro,RTX PRO Blackwell,Studio,PCIe,267,111,40,Model cited,Models/03 NVIDIA Pro/0239 RTX PRO 4500 Blackwell 32GB.blend,Previews/03/239.jpg
+240,RTX PRO 4000 Blackwell 24GB,,NVIDIA Pro,RTX PRO Blackwell,Studio,PCIe,241,111,19,Model cited,Models/03 NVIDIA Pro/0240 RTX PRO 4000 Blackwell 24GB.blend,Previews/03/240.jpg
+241,RTX PRO 4000 Blackwell SFF 24GB,,NVIDIA Pro,RTX PRO Blackwell,Studio,PCIe,168,69,36,Model cited,Models/03 NVIDIA Pro/0241 RTX PRO 4000 Blackwell SFF 24GB.blend,Previews/03/241.jpg
+242,RTX PRO 2000 Blackwell 16GB,,NVIDIA Pro,RTX PRO Blackwell,Studio,PCIe,168,69,36,Model cited,Models/03 NVIDIA Pro/0242 RTX PRO 2000 Blackwell 16GB.blend,Previews/03/242.jpg
+243,RTX 6000 Ada 48GB,,NVIDIA Pro,RTX Ada Generation,Studio,PCIe,267,111,40,Model cited,Models/03 NVIDIA Pro/0243 RTX 6000 Ada 48GB.blend,Previews/03/243.jpg
+244,RTX 5880 Ada 48GB,,NVIDIA Pro,RTX Ada Generation,Studio,PCIe,267,111,40,Model cited,Models/03 NVIDIA Pro/0244 RTX 5880 Ada 48GB.blend,Previews/03/244.jpg
+245,RTX 5000 Ada 32GB,,NVIDIA Pro,RTX Ada Generation,Studio,PCIe,267,111,40,Model cited,Models/03 NVIDIA Pro/0245 RTX 5000 Ada 32GB.blend,Previews/03/245.jpg
+246,RTX 4500 Ada 24GB,,NVIDIA Pro,RTX Ada Generation,Studio,PCIe,267,111,40,Model cited,Models/03 NVIDIA Pro/0246 RTX 4500 Ada 24GB.blend,Previews/03/246.jpg
+247,RTX 4000 Ada 20GB,,NVIDIA Pro,RTX Ada Generation,Studio,PCIe,241,111,19,Model cited,Models/03 NVIDIA Pro/0247 RTX 4000 Ada 20GB.blend,Previews/03/247.jpg
+248,RTX 4000 SFF Ada 20GB,,NVIDIA Pro,RTX Ada Generation,Studio,PCIe,168,69,36,Model cited,Models/03 NVIDIA Pro/0248 RTX 4000 SFF Ada 20GB.blend,Previews/03/248.jpg
+249,RTX 2000 Ada 16GB,,NVIDIA Pro,RTX Ada Generation,Studio,PCIe,168,69,36,Model cited,Models/03 NVIDIA Pro/0249 RTX 2000 Ada 16GB.blend,Previews/03/249.jpg
+250,RTX A6000 48GB,,NVIDIA Pro,RTX A-Series,Studio,PCIe,267,111,40,Model cited,Models/03 NVIDIA Pro/0250 RTX A6000 48GB.blend,Previews/03/250.jpg
+251,RTX A5500 24GB,,NVIDIA Pro,RTX A-Series,Studio,PCIe,267,111,40,Model cited,Models/03 NVIDIA Pro/0251 RTX A5500 24GB.blend,Previews/03/251.jpg
+252,RTX A5000 24GB,,NVIDIA Pro,RTX A-Series,Studio,PCIe,267,111,40,Model cited,Models/03 NVIDIA Pro/0252 RTX A5000 24GB.blend,Previews/03/252.jpg
+253,RTX A4500 20GB,,NVIDIA Pro,RTX A-Series,Studio,PCIe,267,111,40,Model cited,Models/03 NVIDIA Pro/0253 RTX A4500 20GB.blend,Previews/03/253.jpg
+254,RTX A4000 16GB,,NVIDIA Pro,RTX A-Series,Studio,PCIe,241,111,19,Model cited,Models/03 NVIDIA Pro/0254 RTX A4000 16GB.blend,Previews/03/254.jpg
+255,RTX A2000 12GB,,NVIDIA Pro,RTX A-Series,Studio,PCIe,168,69,36,Model cited,Models/03 NVIDIA Pro/0255 RTX A2000 12GB.blend,Previews/03/255.jpg
+256,RTX A2000 6GB,,NVIDIA Pro,RTX A-Series,Studio,PCIe,168,69,36,Model cited,Models/03 NVIDIA Pro/0256 RTX A2000 6GB.blend,Previews/03/256.jpg
+257,RTX A1000 8GB,,NVIDIA Pro,RTX A-Series,Blower,PCIe,156,68,17,Model cited,Models/03 NVIDIA Pro/0257 RTX A1000 8GB.blend,Previews/03/257.jpg
+258,RTX A400 4GB,,NVIDIA Pro,RTX A-Series,Blower,PCIe,156,68,17,Model cited,Models/03 NVIDIA Pro/0258 RTX A400 4GB.blend,Previews/03/258.jpg
+259,Quadro RTX 8000,,NVIDIA Pro,Quadro RTX,Blower,PCIe,267,111,40,Model cited,Models/03 NVIDIA Pro/0259 Quadro RTX 8000.blend,Previews/03/259.jpg
+260,Quadro RTX 6000,,NVIDIA Pro,Quadro RTX,Blower,PCIe,267,111,40,Model cited,Models/03 NVIDIA Pro/0260 Quadro RTX 6000.blend,Previews/03/260.jpg
+261,Quadro RTX 5000,,NVIDIA Pro,Quadro RTX,Blower,PCIe,267,111,40,Model cited,Models/03 NVIDIA Pro/0261 Quadro RTX 5000.blend,Previews/03/261.jpg
+262,Quadro RTX 4000,,NVIDIA Pro,Quadro RTX,Blower,PCIe,241,111,19,Model cited,Models/03 NVIDIA Pro/0262 Quadro RTX 4000.blend,Previews/03/262.jpg
+263,Quadro T2000,,NVIDIA Pro,Quadro RTX,Package,BGA,35,35,2.6,Related or uncertain,Models/03 NVIDIA Pro/0263 Quadro T2000.blend,Previews/03/263.jpg
+264,Quadro T1000,,NVIDIA Pro,Quadro RTX,Open,PCIe,156,69,18,Model cited,Models/03 NVIDIA Pro/0264 Quadro T1000.blend,Previews/03/264.jpg
+265,NVIDIA T1000 8GB,,NVIDIA Pro,Quadro RTX,Open,PCIe,156,68,17,Related or uncertain,Models/03 NVIDIA Pro/0265 NVIDIA T1000 8GB.blend,Previews/03/265.jpg
+266,NVIDIA T1000 4GB,,NVIDIA Pro,Quadro RTX,Open,PCIe,156,68,17,Related or uncertain,Models/03 NVIDIA Pro/0266 NVIDIA T1000 4GB.blend,Previews/03/266.jpg
+267,NVIDIA T600,,NVIDIA Pro,Quadro RTX,Open,PCIe,156,68,17,Model cited,Models/03 NVIDIA Pro/0267 NVIDIA T600.blend,Previews/03/267.jpg
+268,NVIDIA T400,,NVIDIA Pro,Quadro RTX,Open,PCIe,156,68,17,Model cited,Models/03 NVIDIA Pro/0268 NVIDIA T400.blend,Previews/03/268.jpg
+269,Quadro GV100,,NVIDIA Pro,Quadro Volta,Blower,PCIe,267,111,40,Model cited,Models/03 NVIDIA Pro/0269 Quadro GV100.blend,Previews/03/269.jpg
+270,Quadro GP100,,NVIDIA Pro,Quadro Pascal,Blower,PCIe,267,111,40,Model cited,Models/03 NVIDIA Pro/0270 Quadro GP100.blend,Previews/03/270.jpg
+271,Quadro P6000,,NVIDIA Pro,Quadro Pascal,Blower,PCIe,267,111,40,Model cited,Models/03 NVIDIA Pro/0271 Quadro P6000.blend,Previews/03/271.jpg
+272,Quadro P5000,,NVIDIA Pro,Quadro Pascal,Blower,PCIe,267,111,40,Model cited,Models/03 NVIDIA Pro/0272 Quadro P5000.blend,Previews/03/272.jpg
+273,Quadro P4000,,NVIDIA Pro,Quadro Pascal,Blower,PCIe,241,111,19,Model cited,Models/03 NVIDIA Pro/0273 Quadro P4000.blend,Previews/03/273.jpg
+274,Quadro P2200,,NVIDIA Pro,Quadro Pascal,Blower,PCIe,200,111,19,Model cited,Models/03 NVIDIA Pro/0274 Quadro P2200.blend,Previews/03/274.jpg
+275,Quadro P2000,,NVIDIA Pro,Quadro Pascal,Blower,PCIe,200,111,19,Model cited,Models/03 NVIDIA Pro/0275 Quadro P2000.blend,Previews/03/275.jpg
+276,Quadro P1000,,NVIDIA Pro,Quadro Pascal,Open,PCIe,156,68,17,Model cited,Models/03 NVIDIA Pro/0276 Quadro P1000.blend,Previews/03/276.jpg
+277,Quadro P620,,NVIDIA Pro,Quadro Pascal,Open,PCIe,156,68,17,Model cited,Models/03 NVIDIA Pro/0277 Quadro P620.blend,Previews/03/277.jpg
+278,Quadro P600,,NVIDIA Pro,Quadro Pascal,Open,PCIe,156,68,17,Model cited,Models/03 NVIDIA Pro/0278 Quadro P600.blend,Previews/03/278.jpg
+279,Quadro P400,,NVIDIA Pro,Quadro Pascal,Open,PCIe,156,68,17,Model cited,Models/03 NVIDIA Pro/0279 Quadro P400.blend,Previews/03/279.jpg
+280,Quadro M6000 24GB,,NVIDIA Pro,Quadro Maxwell,Blower,PCIe,267,111,40,Model cited,Models/03 NVIDIA Pro/0280 Quadro M6000 24GB.blend,Previews/03/280.jpg
+281,Quadro M6000 12GB,,NVIDIA Pro,Quadro Maxwell,Blower,PCIe,267,111,40,Model cited,Models/03 NVIDIA Pro/0281 Quadro M6000 12GB.blend,Previews/03/281.jpg
+282,Quadro M5000,,NVIDIA Pro,Quadro Maxwell,Blower,PCIe,267,111,40,Model cited,Models/03 NVIDIA Pro/0282 Quadro M5000.blend,Previews/03/282.jpg
+283,Quadro M4000,,NVIDIA Pro,Quadro Maxwell,Blower,PCIe,200,111,19,Model cited,Models/03 NVIDIA Pro/0283 Quadro M4000.blend,Previews/03/283.jpg
+284,Quadro M2000,,NVIDIA Pro,Quadro Maxwell,Blower,PCIe,200,111,19,Model cited,Models/03 NVIDIA Pro/0284 Quadro M2000.blend,Previews/03/284.jpg
+285,Quadro K2200,,NVIDIA Pro,Quadro Maxwell,Blower,PCIe,200,111,19,Model cited,Models/03 NVIDIA Pro/0285 Quadro K2200.blend,Previews/03/285.jpg
+286,Quadro K620,,NVIDIA Pro,Quadro Maxwell,Open,PCIe,156,68,17,Model cited,Models/03 NVIDIA Pro/0286 Quadro K620.blend,Previews/03/286.jpg
+287,Quadro K6000,,NVIDIA Pro,Quadro Kepler,Blower,PCIe,267,111,40,Model cited,Models/03 NVIDIA Pro/0287 Quadro K6000.blend,Previews/03/287.jpg
+288,Quadro K5200,,NVIDIA Pro,Quadro Kepler,Blower,PCIe,267,111,40,Model cited,Models/03 NVIDIA Pro/0288 Quadro K5200.blend,Previews/03/288.jpg
+289,Quadro K5000,,NVIDIA Pro,Quadro Kepler,Blower,PCIe,267,111,40,Model cited,Models/03 NVIDIA Pro/0289 Quadro K5000.blend,Previews/03/289.jpg
+290,Quadro K4200,,NVIDIA Pro,Quadro Kepler,Blower,PCIe,200,111,19,Model cited,Models/03 NVIDIA Pro/0290 Quadro K4200.blend,Previews/03/290.jpg
+291,Quadro K4000,,NVIDIA Pro,Quadro Kepler,Blower,PCIe,200,111,19,Model cited,Models/03 NVIDIA Pro/0291 Quadro K4000.blend,Previews/03/291.jpg
+292,Quadro K2000,,NVIDIA Pro,Quadro Kepler,Blower,PCIe,200,111,19,Model cited,Models/03 NVIDIA Pro/0292 Quadro K2000.blend,Previews/03/292.jpg
+293,Quadro K2000D,,NVIDIA Pro,Quadro Kepler,Blower,PCIe,200,111,19,Model cited,Models/03 NVIDIA Pro/0293 Quadro K2000D.blend,Previews/03/293.jpg
+294,Quadro K600,,NVIDIA Pro,Quadro Kepler,Blower,PCIe,156,68,17,Model cited,Models/03 NVIDIA Pro/0294 Quadro K600.blend,Previews/03/294.jpg
+295,Quadro K420,,NVIDIA Pro,Quadro Kepler,Blower,PCIe,156,68,17,Model cited,Models/03 NVIDIA Pro/0295 Quadro K420.blend,Previews/03/295.jpg
+296,Quadro K400,,NVIDIA Pro,Quadro Kepler,Open,PCIe,156,68,17,Related or uncertain,Models/03 NVIDIA Pro/0296 Quadro K400.blend,Previews/03/296.jpg
+297,Quadro 7000,,NVIDIA Pro,Older Quadro Cards,Blower,PCIe,267,111,40,Model cited,Models/03 NVIDIA Pro/0297 Quadro 7000.blend,Previews/03/297.jpg
+298,Quadro 6000,,NVIDIA Pro,Older Quadro Cards,Blower,PCIe,267,111,40,Model cited,Models/03 NVIDIA Pro/0298 Quadro 6000.blend,Previews/03/298.jpg
+299,Quadro 5000,nVidia Quadro 5000,NVIDIA Pro,Older Quadro Cards,Blower,PCIe,267,111,40,Museum photograph,Models/03 NVIDIA Pro/0299 Quadro 5000.blend,Previews/03/299.jpg
+300,Quadro 4000,nVidia Quadro 4000,NVIDIA Pro,Older Quadro Cards,Blower,PCIe,200,111,19,Museum photograph,Models/03 NVIDIA Pro/0300 Quadro 4000.blend,Previews/03/300.jpg
+301,Quadro 2000,,NVIDIA Pro,Older Quadro Cards,Blower,PCIe,200,111,19,Model cited,Models/03 NVIDIA Pro/0301 Quadro 2000.blend,Previews/03/301.jpg
+302,Quadro 2000D,,NVIDIA Pro,Older Quadro Cards,Blower,PCIe,200,111,19,Related or uncertain,Models/03 NVIDIA Pro/0302 Quadro 2000D.blend,Previews/03/302.jpg
+303,Quadro 600,,NVIDIA Pro,Older Quadro Cards,Open,PCIe,156,68,17,Model cited,Models/03 NVIDIA Pro/0303 Quadro 600.blend,Previews/03/303.jpg
+304,Quadro 410,,NVIDIA Pro,Older Quadro Cards,Blower,PCIe,156,68,17,Model cited,Models/03 NVIDIA Pro/0304 Quadro 410.blend,Previews/03/304.jpg
+305,Quadro 400,,NVIDIA Pro,Older Quadro Cards,Open,PCIe,156,68,17,Model cited,Models/03 NVIDIA Pro/0305 Quadro 400.blend,Previews/03/305.jpg
+306,Quadro FX 5800,,NVIDIA Pro,Older Quadro Cards,Blower,PCIe,267,111,40,Model cited,Models/03 NVIDIA Pro/0306 Quadro FX 5800.blend,Previews/03/306.jpg
+307,Quadro FX 5600,nVidia Quadro FX 5600,NVIDIA Pro,Older Quadro Cards,Blower,PCIe,267,111,40,Museum photograph,Models/03 NVIDIA Pro/0307 Quadro FX 5600.blend,Previews/03/307.jpg
+308,Quadro FX 5500,,NVIDIA Pro,Older Quadro Cards,Partner cooler,PCIe,267,111,40,Model cited,Models/03 NVIDIA Pro/0308 Quadro FX 5500.blend,Previews/03/308.jpg
+309,Quadro FX 4800,,NVIDIA Pro,Older Quadro Cards,Blower,PCIe,267,111,40,Model cited,Models/03 NVIDIA Pro/0309 Quadro FX 4800.blend,Previews/03/309.jpg
+310,Quadro FX 4700 X2,,NVIDIA Pro,Older Quadro Cards,Blower,PCIe,267,111,40,Model cited,Models/03 NVIDIA Pro/0310 Quadro FX 4700 X2.blend,Previews/03/310.jpg
+311,Quadro FX 4600,nVidia Quadro FX 4600,NVIDIA Pro,Older Quadro Cards,Blower,PCIe,267,111,40,Museum photograph,Models/03 NVIDIA Pro/0311 Quadro FX 4600.blend,Previews/03/311.jpg
+312,Quadro FX 4500,nVidia Quadro FX 4500,NVIDIA Pro,Older Quadro Cards,Partner cooler,PCIe,267,111,40,Museum photograph,Models/03 NVIDIA Pro/0312 Quadro FX 4500.blend,Previews/03/312.jpg
+313,Quadro FX 3800,,NVIDIA Pro,Older Quadro Cards,Blower,PCIe,200,111,19,Model cited,Models/03 NVIDIA Pro/0313 Quadro FX 3800.blend,Previews/03/313.jpg
+314,Quadro FX 3700,nVidia Quadro FX 3700,NVIDIA Pro,Older Quadro Cards,Blower,PCIe,200,111,19,Museum photograph,Models/03 NVIDIA Pro/0314 Quadro FX 3700.blend,Previews/03/314.jpg
+315,Quadro FX 3500,,NVIDIA Pro,Older Quadro Cards,Open,PCIe,200,111,19,Model cited,Models/03 NVIDIA Pro/0315 Quadro FX 3500.blend,Previews/03/315.jpg
+316,Quadro FX 3450,,NVIDIA Pro,Older Quadro Cards,Open,PCIe,200,111,19,Model cited,Models/03 NVIDIA Pro/0316 Quadro FX 3450.blend,Previews/03/316.jpg
+317,Quadro FX 3400,,NVIDIA Pro,Older Quadro Cards,Open,PCIe,200,111,19,Model cited,Models/03 NVIDIA Pro/0317 Quadro FX 3400.blend,Previews/03/317.jpg
+318,Quadro FX 1800,,NVIDIA Pro,Older Quadro Cards,Blower,PCIe,200,111,19,Related or uncertain,Models/03 NVIDIA Pro/0318 Quadro FX 1800.blend,Previews/03/318.jpg
+319,Quadro FX 1700,,NVIDIA Pro,Older Quadro Cards,Blower,PCIe,200,111,19,Model cited,Models/03 NVIDIA Pro/0319 Quadro FX 1700.blend,Previews/03/319.jpg
+320,Quadro FX 1500,,NVIDIA Pro,Older Quadro Cards,Open,PCIe,200,111,19,Model cited,Models/03 NVIDIA Pro/0320 Quadro FX 1500.blend,Previews/03/320.jpg
+321,Quadro FX 1400,,NVIDIA Pro,Older Quadro Cards,Open,PCIe,200,111,19,Model cited,Models/03 NVIDIA Pro/0321 Quadro FX 1400.blend,Previews/03/321.jpg
+322,Quadro FX 1300,Leadtek Quadro FX 1300,NVIDIA Pro,Older Quadro Cards,Open,PCIe,200,111,19,Museum photograph,Models/03 NVIDIA Pro/0322 Quadro FX 1300.blend,Previews/03/322.jpg
+323,Quadro FX 1100,nVidia Quadro FX 1100,NVIDIA Pro,Older Quadro Cards,Open,PCIe,200,111,19,Museum photograph,Models/03 NVIDIA Pro/0323 Quadro FX 1100.blend,Previews/03/323.jpg
+324,Quadro FX 1000,,NVIDIA Pro,Older Quadro Cards,Open,PCIe,200,111,19,Related or uncertain,Models/03 NVIDIA Pro/0324 Quadro FX 1000.blend,Previews/03/324.jpg
+325,Quadro FX 580,,NVIDIA Pro,Older Quadro Cards,Blower,PCIe,156,68,17,Model cited,Models/03 NVIDIA Pro/0325 Quadro FX 580.blend,Previews/03/325.jpg
+326,Quadro FX 570,,NVIDIA Pro,Older Quadro Cards,Blower,PCIe,156,68,17,Model cited,Models/03 NVIDIA Pro/0326 Quadro FX 570.blend,Previews/03/326.jpg
+327,Quadro FX 560,,NVIDIA Pro,Older Quadro Cards,Open,PCIe,156,68,17,Model cited,Models/03 NVIDIA Pro/0327 Quadro FX 560.blend,Previews/03/327.jpg
+328,Quadro FX 550,,NVIDIA Pro,Older Quadro Cards,Open,PCIe,156,68,17,Model cited,Models/03 NVIDIA Pro/0328 Quadro FX 550.blend,Previews/03/328.jpg
+329,Quadro FX 540,,NVIDIA Pro,Older Quadro Cards,Open,PCIe,156,68,17,Model cited,Models/03 NVIDIA Pro/0329 Quadro FX 540.blend,Previews/03/329.jpg
+330,Quadro FX 500,nVidia Quadro FX 500,NVIDIA Pro,Older Quadro Cards,Open,PCIe,156,68,17,Museum photograph,Models/03 NVIDIA Pro/0330 Quadro FX 500.blend,Previews/03/330.jpg
+331,Quadro FX 380,,NVIDIA Pro,Older Quadro Cards,Blower,PCIe,156,68,17,Model cited,Models/03 NVIDIA Pro/0331 Quadro FX 380.blend,Previews/03/331.jpg
+332,Quadro FX 370,,NVIDIA Pro,Older Quadro Cards,Blower,PCIe,156,68,17,Model cited,Models/03 NVIDIA Pro/0332 Quadro FX 370.blend,Previews/03/332.jpg
+333,Quadro NVS 510,,NVIDIA Pro,Older Quadro Cards,Blower,PCIe,156,68,17,Model cited,Models/03 NVIDIA Pro/0333 Quadro NVS 510.blend,Previews/03/333.jpg
+334,Quadro NVS 450,,NVIDIA Pro,Older Quadro Cards,Open,PCIe,168,111,19,Model cited,Models/03 NVIDIA Pro/0334 Quadro NVS 450.blend,Previews/03/334.jpg
+335,Quadro NVS 420,,NVIDIA Pro,Older Quadro Cards,Open,PCIe,156,68,17,Model cited,Models/03 NVIDIA Pro/0335 Quadro NVS 420.blend,Previews/03/335.jpg
+336,Quadro NVS 310,,NVIDIA Pro,Older Quadro Cards,Open,PCIe,156,68,17,Model cited,Models/03 NVIDIA Pro/0336 Quadro NVS 310.blend,Previews/03/336.jpg
+337,Quadro NVS 295,,NVIDIA Pro,Older Quadro Cards,Open,PCIe,156,68,17,Model cited,Models/03 NVIDIA Pro/0337 Quadro NVS 295.blend,Previews/03/337.jpg
+338,Quadro NVS 290,,NVIDIA Pro,Older Quadro Cards,Open,PCIe,156,68,17,Model cited,Models/03 NVIDIA Pro/0338 Quadro NVS 290.blend,Previews/03/338.jpg
+339,Quadro NVS 285,,NVIDIA Pro,Older Quadro Cards,Open,PCIe,156,68,17,Model cited,Models/03 NVIDIA Pro/0339 Quadro NVS 285.blend,Previews/03/339.jpg
+340,NVIDIA Rubin GPU,,NVIDIA Compute,"Rubin, Blackwell and Hopper",SXM,SXM,131,92,10,Related or uncertain,Models/04 NVIDIA Compute/0340 NVIDIA Rubin GPU.blend,Previews/04/340.jpg
+341,NVIDIA Rubin CPX,,NVIDIA Compute,"Rubin, Blackwell and Hopper",SXM,SXM,131,92,10,Related or uncertain,Models/04 NVIDIA Compute/0341 NVIDIA Rubin CPX.blend,Previews/04/341.jpg
+342,NVIDIA B300,,NVIDIA Compute,"Rubin, Blackwell and Hopper",SXM,SXM,131,92,10,Related or uncertain,Models/04 NVIDIA Compute/0342 NVIDIA B300.blend,Previews/04/342.jpg
+343,NVIDIA B200,,NVIDIA Compute,"Rubin, Blackwell and Hopper",SXM,SXM,131,92,10,Related or uncertain,Models/04 NVIDIA Compute/0343 NVIDIA B200.blend,Previews/04/343.jpg
+344,NVIDIA B100,,NVIDIA Compute,"Rubin, Blackwell and Hopper",SXM,SXM,131,92,10,Model cited,Models/04 NVIDIA Compute/0344 NVIDIA B100.blend,Previews/04/344.jpg
+345,NVIDIA H200,,NVIDIA Compute,"Rubin, Blackwell and Hopper",SXM,SXM,131,92,10,Model cited,Models/04 NVIDIA Compute/0345 NVIDIA H200.blend,Previews/04/345.jpg
+346,NVIDIA H100 SXM,,NVIDIA Compute,"Rubin, Blackwell and Hopper",SXM,SXM,131,92,10,Model cited,Models/04 NVIDIA Compute/0346 NVIDIA H100 SXM.blend,Previews/04/346.jpg
+347,NVIDIA H100 PCIe,,NVIDIA Compute,"Rubin, Blackwell and Hopper",Server,PCIe,267,111,38,Related or uncertain,Models/04 NVIDIA Compute/0347 NVIDIA H100 PCIe.blend,Previews/04/347.jpg
+348,NVIDIA H100 NVL,,NVIDIA Compute,"Rubin, Blackwell and Hopper",Server,PCIe,267,111,38,Model cited,Models/04 NVIDIA Compute/0348 NVIDIA H100 NVL.blend,Previews/04/348.jpg
+349,NVIDIA H800,,NVIDIA Compute,"Rubin, Blackwell and Hopper",SXM,SXM,131,92,10,Related or uncertain,Models/04 NVIDIA Compute/0349 NVIDIA H800.blend,Previews/04/349.jpg
+350,NVIDIA H20,,NVIDIA Compute,"Rubin, Blackwell and Hopper",Server,PCIe,267,111,38,Related or uncertain,Models/04 NVIDIA Compute/0350 NVIDIA H20.blend,Previews/04/350.jpg
+351,NVIDIA L40S,,NVIDIA Compute,"Rubin, Blackwell and Hopper",Server,PCIe,267,111,38,Model cited,Models/04 NVIDIA Compute/0351 NVIDIA L40S.blend,Previews/04/351.jpg
+352,NVIDIA L40,,NVIDIA Compute,"Rubin, Blackwell and Hopper",Server,PCIe,267,111,38,Model cited,Models/04 NVIDIA Compute/0352 NVIDIA L40.blend,Previews/04/352.jpg
+353,NVIDIA L20,,NVIDIA Compute,"Rubin, Blackwell and Hopper",Server,PCIe,267,111,38,Model cited,Models/04 NVIDIA Compute/0353 NVIDIA L20.blend,Previews/04/353.jpg
+354,NVIDIA L4,,NVIDIA Compute,"Rubin, Blackwell and Hopper",Server,PCIe,168,69,18,Model cited,Models/04 NVIDIA Compute/0354 NVIDIA L4.blend,Previews/04/354.jpg
+355,NVIDIA L2,,NVIDIA Compute,"Rubin, Blackwell and Hopper",Server,PCIe,168,69,18,Model cited,Models/04 NVIDIA Compute/0355 NVIDIA L2.blend,Previews/04/355.jpg
+356,NVIDIA A100 80GB,,NVIDIA Compute,Ampere,Server,PCIe,267,111,38,Model cited,Models/04 NVIDIA Compute/0356 NVIDIA A100 80GB.blend,Previews/04/356.jpg
+357,NVIDIA A100 40GB,,NVIDIA Compute,Ampere,Server,PCIe,267,111,38,Related or uncertain,Models/04 NVIDIA Compute/0357 NVIDIA A100 40GB.blend,Previews/04/357.jpg
+358,NVIDIA A800,,NVIDIA Compute,Ampere,Studio,PCIe,267,111,38,Model cited,Models/04 NVIDIA Compute/0358 NVIDIA A800.blend,Previews/04/358.jpg
+359,NVIDIA A40,,NVIDIA Compute,Ampere,Server,PCIe,267,111,38,Model cited,Models/04 NVIDIA Compute/0359 NVIDIA A40.blend,Previews/04/359.jpg
+360,NVIDIA A30,,NVIDIA Compute,Ampere,Server,PCIe,267,111,38,Model cited,Models/04 NVIDIA Compute/0360 NVIDIA A30.blend,Previews/04/360.jpg
+361,NVIDIA A16,,NVIDIA Compute,Ampere,Server,PCIe,267,111,38,Model cited,Models/04 NVIDIA Compute/0361 NVIDIA A16.blend,Previews/04/361.jpg
+362,NVIDIA A10,,NVIDIA Compute,Ampere,Server,PCIe,267,111,18,Model cited,Models/04 NVIDIA Compute/0362 NVIDIA A10.blend,Previews/04/362.jpg
+363,NVIDIA A10G,,NVIDIA Compute,Ampere,Server,PCIe,267,111,18,Related or uncertain,Models/04 NVIDIA Compute/0363 NVIDIA A10G.blend,Previews/04/363.jpg
+364,NVIDIA A2,,NVIDIA Compute,Ampere,Server,PCIe,168,69,18,Model cited,Models/04 NVIDIA Compute/0364 NVIDIA A2.blend,Previews/04/364.jpg
+365,Tesla V100 32GB,,NVIDIA Compute,Tesla,Passive duct,PCIe,267,111,38,Model cited,Models/04 NVIDIA Compute/0365 Tesla V100 32GB.blend,Previews/04/365.jpg
+366,Tesla V100 16GB,,NVIDIA Compute,Tesla,Passive duct,PCIe,267,111,38,Model cited,Models/04 NVIDIA Compute/0366 Tesla V100 16GB.blend,Previews/04/366.jpg
+367,Tesla V100S,,NVIDIA Compute,Tesla,Passive duct,PCIe,267,111,38,Model cited,Models/04 NVIDIA Compute/0367 Tesla V100S.blend,Previews/04/367.jpg
+368,Tesla T4,,NVIDIA Compute,Tesla,Passive duct,PCIe,168,69,18,Model cited,Models/04 NVIDIA Compute/0368 Tesla T4.blend,Previews/04/368.jpg
+369,Tesla P100,,NVIDIA Compute,Tesla,Passive duct,PCIe,267,111,38,Model cited,Models/04 NVIDIA Compute/0369 Tesla P100.blend,Previews/04/369.jpg
+370,Tesla P40,,NVIDIA Compute,Tesla,Passive duct,PCIe,267,111,38,Model cited,Models/04 NVIDIA Compute/0370 Tesla P40.blend,Previews/04/370.jpg
+371,Tesla P6,,NVIDIA Compute,Tesla,MXM,MXM,105,82,6,Model cited,Models/04 NVIDIA Compute/0371 Tesla P6.blend,Previews/04/371.jpg
+372,Tesla P4,,NVIDIA Compute,Tesla,Passive duct,PCIe,168,69,18,Model cited,Models/04 NVIDIA Compute/0372 Tesla P4.blend,Previews/04/372.jpg
+373,Tesla M60,,NVIDIA Compute,Tesla,Passive duct,PCIe,267,111,38,Model cited,Models/04 NVIDIA Compute/0373 Tesla M60.blend,Previews/04/373.jpg
+374,Tesla M40,,NVIDIA Compute,Tesla,Passive duct,PCIe,267,111,38,Model cited,Models/04 NVIDIA Compute/0374 Tesla M40.blend,Previews/04/374.jpg
+375,Tesla M10,,NVIDIA Compute,Tesla,Passive duct,PCIe,267,111,38,Model cited,Models/04 NVIDIA Compute/0375 Tesla M10.blend,Previews/04/375.jpg
+376,Tesla M6,,NVIDIA Compute,Tesla,MXM,MXM,105,82,6,Model cited,Models/04 NVIDIA Compute/0376 Tesla M6.blend,Previews/04/376.jpg
+377,Tesla M4,,NVIDIA Compute,Tesla,Passive duct,PCIe,168,69,18,Model cited,Models/04 NVIDIA Compute/0377 Tesla M4.blend,Previews/04/377.jpg
+378,Tesla K80,,NVIDIA Compute,Tesla,Passive duct,PCIe,267,111,38,Model cited,Models/04 NVIDIA Compute/0378 Tesla K80.blend,Previews/04/378.jpg
+379,Tesla K40,,NVIDIA Compute,Tesla,Passive duct,PCIe,267,111,38,Model cited,Models/04 NVIDIA Compute/0379 Tesla K40.blend,Previews/04/379.jpg
+380,Tesla K20X,,NVIDIA Compute,Tesla,Passive duct,PCIe,267,111,38,Related or uncertain,Models/04 NVIDIA Compute/0380 Tesla K20X.blend,Previews/04/380.jpg
+381,Tesla K20,,NVIDIA Compute,Tesla,Passive duct,PCIe,267,111,38,Model cited,Models/04 NVIDIA Compute/0381 Tesla K20.blend,Previews/04/381.jpg
+382,Tesla K10,,NVIDIA Compute,Tesla,Passive duct,PCIe,267,111,38,Model cited,Models/04 NVIDIA Compute/0382 Tesla K10.blend,Previews/04/382.jpg
+383,Tesla C2075,nVidia Tesla C2075,NVIDIA Compute,Tesla,Blower,PCIe,267,111,40,Museum photograph,Models/04 NVIDIA Compute/0383 Tesla C2075.blend,Previews/04/383.jpg
+384,Tesla C2070,,NVIDIA Compute,Tesla,Blower,PCIe,267,111,40,Model cited,Models/04 NVIDIA Compute/0384 Tesla C2070.blend,Previews/04/384.jpg
+385,Tesla C2050,,NVIDIA Compute,Tesla,Blower,PCIe,267,111,40,Model cited,Models/04 NVIDIA Compute/0385 Tesla C2050.blend,Previews/04/385.jpg
+386,Tesla M2090,,NVIDIA Compute,Tesla,Passive duct,PCIe,267,111,38,Model cited,Models/04 NVIDIA Compute/0386 Tesla M2090.blend,Previews/04/386.jpg
+387,Tesla M2070,,NVIDIA Compute,Tesla,Blower,PCIe,267,111,38,Related or uncertain,Models/04 NVIDIA Compute/0387 Tesla M2070.blend,Previews/04/387.jpg
+388,Tesla M2050,,NVIDIA Compute,Tesla,Blower,PCIe,267,111,38,Related or uncertain,Models/04 NVIDIA Compute/0388 Tesla M2050.blend,Previews/04/388.jpg
+389,Tesla C1060,,NVIDIA Compute,Tesla,Blower,PCIe,267,111,40,Model cited,Models/04 NVIDIA Compute/0389 Tesla C1060.blend,Previews/04/389.jpg
+390,Tesla S1070,,NVIDIA Compute,Tesla,Rack,1U,444,724,44,Model cited,Models/04 NVIDIA Compute/0390 Tesla S1070.blend,Previews/04/390.jpg
+391,Tesla C870,,NVIDIA Compute,Tesla,Blower,PCIe,267,111,40,Model cited,Models/04 NVIDIA Compute/0391 Tesla C870.blend,Previews/04/391.jpg
+392,Radeon RX 9070 XT,,Radeon,RX 9000 Series,Partner cooler,PCIe,320,124,55,Model cited,Models/05 Radeon/0392 Radeon RX 9070 XT.blend,Previews/05/392.jpg
+393,Radeon RX 9070,,Radeon,RX 9000 Series,Partner cooler,PCIe,320,124,55,Model cited,Models/05 Radeon/0393 Radeon RX 9070.blend,Previews/05/393.jpg
+394,Radeon RX 9070 GRE,,Radeon,RX 9000 Series,Partner cooler,PCIe,288,124,55,Model cited,Models/05 Radeon/0394 Radeon RX 9070 GRE.blend,Previews/05/394.jpg
+395,Radeon RX 9060 XT 16GB,,Radeon,RX 9000 Series,Partner cooler,PCIe,234,124,41,Related or uncertain,Models/05 Radeon/0395 Radeon RX 9060 XT 16GB.blend,Previews/05/395.jpg
+396,Radeon RX 9060 XT 8GB,,Radeon,RX 9000 Series,Partner cooler,PCIe,234,124,41,Model cited,Models/05 Radeon/0396 Radeon RX 9060 XT 8GB.blend,Previews/05/396.jpg
+397,Radeon RX 9060,,Radeon,RX 9000 Series,Partner cooler,PCIe,234,124,41,Model cited,Models/05 Radeon/0397 Radeon RX 9060.blend,Previews/05/397.jpg
+398,Radeon RX 9050,ASRock,Radeon,RX 9000 Series,Partner cooler,PCIe,234,124,41,Related or uncertain,Models/05 Radeon/0398 Radeon RX 9050.blend,Previews/05/398.jpg
+399,Radeon RX 7900 XTX,,Radeon,RX 7000 Series,Partner cooler,PCIe,287,123,51,Model cited,Models/05 Radeon/0399 Radeon RX 7900 XTX.blend,Previews/05/399.jpg
+400,Radeon RX 7900 XT,,Radeon,RX 7000 Series,Partner cooler,PCIe,276,123,51,Related or uncertain,Models/05 Radeon/0400 Radeon RX 7900 XT.blend,Previews/05/400.jpg
+401,Radeon RX 7900 GRE,,Radeon,RX 7000 Series,Partner cooler,PCIe,276,123,40,Model cited,Models/05 Radeon/0401 Radeon RX 7900 GRE.blend,Previews/05/401.jpg
+402,Radeon RX 7800 XT,,Radeon,RX 7000 Series,Partner cooler,PCIe,267,111,40,Model cited,Models/05 Radeon/0402 Radeon RX 7800 XT.blend,Previews/05/402.jpg
+403,Radeon RX 7700 XT,,Radeon,RX 7000 Series,Partner cooler,PCIe,267,111,40,Model cited,Models/05 Radeon/0403 Radeon RX 7700 XT.blend,Previews/05/403.jpg
+404,Radeon RX 7650 GRE,,Radeon,RX 7000 Series,Partner cooler,PCIe,204,111,40,Model cited,Models/05 Radeon/0404 Radeon RX 7650 GRE.blend,Previews/05/404.jpg
+405,Radeon RX 7600 XT,,Radeon,RX 7000 Series,Partner cooler,PCIe,241,111,40,Model cited,Models/05 Radeon/0405 Radeon RX 7600 XT.blend,Previews/05/405.jpg
+406,Radeon RX 7600,,Radeon,RX 7000 Series,Partner cooler,PCIe,204,111,40,Model cited,Models/05 Radeon/0406 Radeon RX 7600.blend,Previews/05/406.jpg
+407,Radeon RX 6950 XT,,Radeon,RX 6000 Series,Partner cooler,PCIe,267,111,51,Model cited,Models/05 Radeon/0407 Radeon RX 6950 XT.blend,Previews/05/407.jpg
+408,Radeon RX 6900 XT,,Radeon,RX 6000 Series,Partner cooler,PCIe,267,111,51,Model cited,Models/05 Radeon/0408 Radeon RX 6900 XT.blend,Previews/05/408.jpg
+409,Radeon RX 6800 XT,,Radeon,RX 6000 Series,Partner cooler,PCIe,267,120,50,Model cited,Models/05 Radeon/0409 Radeon RX 6800 XT.blend,Previews/05/409.jpg
+410,Radeon RX 6800,,Radeon,RX 6000 Series,Partner cooler,PCIe,267,111,40,Related or uncertain,Models/05 Radeon/0410 Radeon RX 6800.blend,Previews/05/410.jpg
+411,Radeon RX 6750 XT,,Radeon,RX 6000 Series,Partner cooler,PCIe,267,111,40,Model cited,Models/05 Radeon/0411 Radeon RX 6750 XT.blend,Previews/05/411.jpg
+412,Radeon RX 6750 GRE 12GB,,Radeon,RX 6000 Series,Partner cooler,PCIe,267,111,40,Related or uncertain,Models/05 Radeon/0412 Radeon RX 6750 GRE 12GB.blend,Previews/05/412.jpg
+413,Radeon RX 6750 GRE 10GB,,Radeon,RX 6000 Series,Partner cooler,PCIe,267,111,40,Model cited,Models/05 Radeon/0413 Radeon RX 6750 GRE 10GB.blend,Previews/05/413.jpg
+414,Radeon RX 6700 XT,,Radeon,RX 6000 Series,Partner cooler,PCIe,267,111,40,Model cited,Models/05 Radeon/0414 Radeon RX 6700 XT.blend,Previews/05/414.jpg
+415,Radeon RX 6700,Sapphire Pulse,Radeon,RX 6000 Series,Partner cooler,PCIe,238,111,40,Model cited,Models/05 Radeon/0415 Radeon RX 6700.blend,Previews/05/415.jpg
+416,Radeon RX 6650 XT,,Radeon,RX 6000 Series,Partner cooler,PCIe,238,111,40,Model cited,Models/05 Radeon/0416 Radeon RX 6650 XT.blend,Previews/05/416.jpg
+417,Radeon RX 6600 XT,,Radeon,RX 6000 Series,Partner cooler,PCIe,238,111,40,Model cited,Models/05 Radeon/0417 Radeon RX 6600 XT.blend,Previews/05/417.jpg
+418,Radeon RX 6600,,Radeon,RX 6000 Series,Partner cooler,PCIe,238,111,40,Model cited,Models/05 Radeon/0418 Radeon RX 6600.blend,Previews/05/418.jpg
+419,Radeon RX 6500 XT,,Radeon,RX 6000 Series,Partner cooler,PCIe,172,111,40,Model cited,Models/05 Radeon/0419 Radeon RX 6500 XT.blend,Previews/05/419.jpg
+420,Radeon RX 6400,,Radeon,RX 6000 Series,Partner cooler,PCIe,170,100,37,Model cited,Models/05 Radeon/0420 Radeon RX 6400.blend,Previews/05/420.jpg
+421,Radeon RX 6300,,Radeon,RX 6000 Series,Partner cooler,PCIe,170,99,37,Related or uncertain,Models/05 Radeon/0421 Radeon RX 6300.blend,Previews/05/421.jpg
+422,Radeon RX 5700 XT 50th Anniversary,,Radeon,RX 5000 Series,Blower,PCIe,272,111,40,Model cited,Models/05 Radeon/0422 Radeon RX 5700 XT 50th Anniversary.blend,Previews/05/422.jpg
+423,Radeon RX 5700 XT,,Radeon,RX 5000 Series,Blower,PCIe,272,111,40,Model cited,Models/05 Radeon/0423 Radeon RX 5700 XT.blend,Previews/05/423.jpg
+424,Radeon RX 5700,,Radeon,RX 5000 Series,Blower,PCIe,272,111,40,Model cited,Models/05 Radeon/0424 Radeon RX 5700.blend,Previews/05/424.jpg
+425,Radeon RX 5600 XT,Sapphire Pulse,Radeon,RX 5000 Series,Partner cooler,PCIe,254,135,46,Model cited,Models/05 Radeon/0425 Radeon RX 5600 XT.blend,Previews/05/425.jpg
+426,Radeon RX 5600,,Radeon,RX 5000 Series,Partner cooler,PCIe,231,114,40,Related or uncertain,Models/05 Radeon/0426 Radeon RX 5600.blend,Previews/05/426.jpg
+427,Radeon RX 5500 XT 8GB,,Radeon,RX 5000 Series,Partner cooler,PCIe,231,114,40,Model cited,Models/05 Radeon/0427 Radeon RX 5500 XT 8GB.blend,Previews/05/427.jpg
+428,Radeon RX 5500 XT 4GB,,Radeon,RX 5000 Series,Partner cooler,PCIe,231,114,40,Model cited,Models/05 Radeon/0428 Radeon RX 5500 XT 4GB.blend,Previews/05/428.jpg
+429,Radeon RX 5500,,Radeon,RX 5000 Series,Partner cooler,PCIe,172,107,37,Model cited,Models/05 Radeon/0429 Radeon RX 5500.blend,Previews/05/429.jpg
+430,Radeon RX 5300,,Radeon,RX 5000 Series,Partner cooler,PCIe,172,107,37,Model cited,Models/05 Radeon/0430 Radeon RX 5300.blend,Previews/05/430.jpg
+431,Radeon VII,,Radeon,Radeon Vega,Partner cooler,PCIe,267,111,40,Model cited,Models/05 Radeon/0431 Radeon VII.blend,Previews/05/431.jpg
+432,Radeon RX Vega 64 Liquid,,Radeon,Radeon Vega,Liquid,PCIe,267,111,40,Related or uncertain,Models/05 Radeon/0432 Radeon RX Vega 64 Liquid.blend,Previews/05/432.jpg
+433,Radeon RX Vega 64,,Radeon,Radeon Vega,Blower,PCIe,272,111,40,Model cited,Models/05 Radeon/0433 Radeon RX Vega 64.blend,Previews/05/433.jpg
+434,Radeon RX Vega 56,Sapphire Radeon RX Vega 56,Radeon,Radeon Vega,Partner cooler,PCIe,272,111,40,Museum photograph,Models/05 Radeon/0434 Radeon RX Vega 56.blend,Previews/05/434.jpg
+435,Radeon Vega Frontier Edition,,Radeon,Radeon Vega,Blower,PCIe,272,111,40,Model cited,Models/05 Radeon/0435 Radeon Vega Frontier Edition.blend,Previews/05/435.jpg
+436,Radeon Vega Frontier Edition Liquid,,Radeon,Radeon Vega,Liquid,PCIe,267,111,40,Model cited,Models/05 Radeon/0436 Radeon Vega Frontier Edition Liquid.blend,Previews/05/436.jpg
+437,Radeon RX 590,ASUS,Radeon,RX 500 Series,Partner cooler,PCIe,231,114,40,Model cited,Models/05 Radeon/0437 Radeon RX 590.blend,Previews/05/437.jpg
+438,Radeon RX 590 GME,,Radeon,RX 500 Series,Partner cooler,PCIe,231,114,40,Model cited,Models/05 Radeon/0438 Radeon RX 590 GME.blend,Previews/05/438.jpg
+439,Radeon RX 580 8GB,Sapphire,Radeon,RX 500 Series,Partner cooler,PCIe,231,114,40,Model cited,Models/05 Radeon/0439 Radeon RX 580 8GB.blend,Previews/05/439.jpg
+440,Radeon RX 580 4GB,ASUS,Radeon,RX 500 Series,Partner cooler,PCIe,231,114,40,Model cited,Models/05 Radeon/0440 Radeon RX 580 4GB.blend,Previews/05/440.jpg
+441,Radeon RX 580 2048SP,,Radeon,RX 500 Series,Partner cooler,PCIe,231,114,40,Model cited,Models/05 Radeon/0441 Radeon RX 580 2048SP.blend,Previews/05/441.jpg
+442,Radeon RX 570,,Radeon,RX 500 Series,Partner cooler,PCIe,231,114,40,Model cited,Models/05 Radeon/0442 Radeon RX 570.blend,Previews/05/442.jpg
+443,Radeon RX 560,MSI AERO ITX,Radeon,RX 500 Series,Partner cooler,PCIe,155,113,39,Model cited,Models/05 Radeon/0443 Radeon RX 560.blend,Previews/05/443.jpg
+444,Radeon RX 550,Sapphire Radeon RX 550,Radeon,RX 500 Series,Partner cooler,PCIe,172,107,37,Museum photograph,Models/05 Radeon/0444 Radeon RX 550.blend,Previews/05/444.jpg
+445,Radeon RX 540,,Radeon,RX 500 Series,Open,PCIe,172,107,26,Model cited,Models/05 Radeon/0445 Radeon RX 540.blend,Previews/05/445.jpg
+446,Radeon RX 480 8GB,,Radeon,RX 400 Series,Blower,PCIe,240,111,40,Model cited,Models/05 Radeon/0446 Radeon RX 480 8GB.blend,Previews/05/446.jpg
+447,Radeon RX 480 4GB,,Radeon,RX 400 Series,Blower,PCIe,240,111,40,Model cited,Models/05 Radeon/0447 Radeon RX 480 4GB.blend,Previews/05/447.jpg
+448,Radeon RX 470,,Radeon,RX 400 Series,Blower,PCIe,240,111,40,Model cited,Models/05 Radeon/0448 Radeon RX 470.blend,Previews/05/448.jpg
+449,Radeon RX 460,,Radeon,RX 400 Series,Partner cooler,PCIe,172,107,37,Model cited,Models/05 Radeon/0449 Radeon RX 460.blend,Previews/05/449.jpg
+450,Radeon R9 Fury X,,Radeon,Radeon Fury Series,Liquid,PCIe,195,111,40,Model cited,Models/05 Radeon/0450 Radeon R9 Fury X.blend,Previews/05/450.jpg
+451,Radeon R9 Fury,,Radeon,Radeon Fury Series,Partner cooler,PCIe,295,114,40,Model cited,Models/05 Radeon/0451 Radeon R9 Fury.blend,Previews/05/451.jpg
+452,Radeon R9 Nano,,Radeon,Radeon Fury Series,Partner cooler,PCIe,152,107,37,Model cited,Models/05 Radeon/0452 Radeon R9 Nano.blend,Previews/05/452.jpg
+453,Radeon Pro Duo Fiji,,Radeon,Radeon Fury Series,Liquid,PCIe,307,111,40,Related or uncertain,Models/05 Radeon/0453 Radeon Pro Duo Fiji.blend,Previews/05/453.jpg
+454,Radeon R9 390X,,Radeon,Radeon 300 Series,Partner cooler,PCIe,295,114,40,Model cited,Models/05 Radeon/0454 Radeon R9 390X.blend,Previews/05/454.jpg
+455,Radeon R9 390,,Radeon,Radeon 300 Series,Partner cooler,PCIe,295,114,40,Model cited,Models/05 Radeon/0455 Radeon R9 390.blend,Previews/05/455.jpg
+456,Radeon R9 380X,Gigabyte Radeon R9 380X,Radeon,Radeon 300 Series,Partner cooler,PCIe,231,114,40,Museum photograph,Models/05 Radeon/0456 Radeon R9 380X.blend,Previews/05/456.jpg
+457,Radeon R9 380,MSI,Radeon,Radeon 300 Series,Partner cooler,PCIe,231,114,40,Model cited,Models/05 Radeon/0457 Radeon R9 380.blend,Previews/05/457.jpg
+458,Radeon R9 370,,Radeon,Radeon 300 Series,Partner cooler,PCIe,231,114,40,Model cited,Models/05 Radeon/0458 Radeon R9 370.blend,Previews/05/458.jpg
+459,Radeon R7 370,,Radeon,Radeon 300 Series,Partner cooler,PCIe,231,114,40,Model cited,Models/05 Radeon/0459 Radeon R7 370.blend,Previews/05/459.jpg
+460,Radeon R7 360,MSI,Radeon,Radeon 300 Series,Partner cooler,PCIe,172,107,37,Model cited,Models/05 Radeon/0460 Radeon R7 360.blend,Previews/05/460.jpg
+461,Radeon R7 350,,Radeon,Radeon 300 Series,Partner cooler,PCIe,172,107,37,Model cited,Models/05 Radeon/0461 Radeon R7 350.blend,Previews/05/461.jpg
+462,Radeon R7 340,,Radeon,Radeon 300 Series,Open,PCIe,153,65,17,Related or uncertain,Models/05 Radeon/0462 Radeon R7 340.blend,Previews/05/462.jpg
+463,Radeon R5 340,,Radeon,Radeon 300 Series,Open,PCIe,153,65,17,Model cited,Models/05 Radeon/0463 Radeon R5 340.blend,Previews/05/463.jpg
+464,Radeon R5 330,,Radeon,Radeon 300 Series,Open,PCIe,153,65,17,Related or uncertain,Models/05 Radeon/0464 Radeon R5 330.blend,Previews/05/464.jpg
+465,Radeon R9 295X2,,Radeon,Radeon 200 Series,Partner cooler,PCIe,307,111,40,Model cited,Models/05 Radeon/0465 Radeon R9 295X2.blend,Previews/05/465.jpg
+466,Radeon R9 290X,Sapphire Radeon R9 290X,Radeon,Radeon 200 Series,Blower,PCIe,275,111,40,Museum photograph,Models/05 Radeon/0466 Radeon R9 290X.blend,Previews/05/466.jpg
+467,Radeon R9 290,,Radeon,Radeon 200 Series,Blower,PCIe,275,111,40,Model cited,Models/05 Radeon/0467 Radeon R9 290.blend,Previews/05/467.jpg
+468,Radeon R9 285,MSI,Radeon,Radeon 200 Series,Partner cooler,PCIe,295,114,40,Model cited,Models/05 Radeon/0468 Radeon R9 285.blend,Previews/05/468.jpg
+469,Radeon R9 280X,Gigabyte Radeon R9 280X OC,Radeon,Radeon 200 Series,Partner cooler,PCIe,295,114,40,Museum photograph,Models/05 Radeon/0469 Radeon R9 280X.blend,Previews/05/469.jpg
+470,Radeon R9 280,MSI,Radeon,Radeon 200 Series,Partner cooler,PCIe,295,114,40,Model cited,Models/05 Radeon/0470 Radeon R9 280.blend,Previews/05/470.jpg
+471,Radeon R9 270X,Asus Radeon R9 270X,Radeon,Radeon 200 Series,Partner cooler,PCIe,231,114,40,Museum photograph,Models/05 Radeon/0471 Radeon R9 270X.blend,Previews/05/471.jpg
+472,Radeon R9 270,,Radeon,Radeon 200 Series,Partner cooler,PCIe,231,114,40,Model cited,Models/05 Radeon/0472 Radeon R9 270.blend,Previews/05/472.jpg
+473,Radeon R7 265,,Radeon,Radeon 200 Series,Partner cooler,PCIe,231,114,40,Model cited,Models/05 Radeon/0473 Radeon R7 265.blend,Previews/05/473.jpg
+474,Radeon R7 260X,,Radeon,Radeon 200 Series,Partner cooler,PCIe,172,107,37,Model cited,Models/05 Radeon/0474 Radeon R7 260X.blend,Previews/05/474.jpg
+475,Radeon R7 260,,Radeon,Radeon 200 Series,Partner cooler,PCIe,172,107,37,Model cited,Models/05 Radeon/0475 Radeon R7 260.blend,Previews/05/475.jpg
+476,Radeon R7 250X,,Radeon,Radeon 200 Series,Partner cooler,PCIe,172,107,37,Model cited,Models/05 Radeon/0476 Radeon R7 250X.blend,Previews/05/476.jpg
+477,Radeon R7 250,,Radeon,Radeon 200 Series,Partner cooler,PCIe,153,65,17,Model cited,Models/05 Radeon/0477 Radeon R7 250.blend,Previews/05/477.jpg
+478,Radeon R7 240,,Radeon,Radeon 200 Series,Partner cooler,PCIe,153,65,17,Model cited,Models/05 Radeon/0478 Radeon R7 240.blend,Previews/05/478.jpg
+479,Radeon R5 230,,Radeon,Radeon 200 Series,Open,PCIe,153,65,17,Model cited,Models/05 Radeon/0479 Radeon R5 230.blend,Previews/05/479.jpg
+480,Radeon R5 220,,Radeon,Radeon 200 Series,Open,PCIe,153,65,17,Model cited,Models/05 Radeon/0480 Radeon R5 220.blend,Previews/05/480.jpg
+481,Radeon HD 8970,,Radeon,Radeon HD 8000 Series,Blower,PCIe,295,114,40,Related or uncertain,Models/05 Radeon/0481 Radeon HD 8970.blend,Previews/05/481.jpg
+482,Radeon HD 8950,,Radeon,Radeon HD 8000 Series,Blower,PCIe,231,114,40,Model cited,Models/05 Radeon/0482 Radeon HD 8950.blend,Previews/05/482.jpg
+483,Radeon HD 8870,,Radeon,Radeon HD 8000 Series,Blower,PCIe,231,114,40,Model cited,Models/05 Radeon/0483 Radeon HD 8870.blend,Previews/05/483.jpg
+484,Radeon HD 8850,,Radeon,Radeon HD 8000 Series,Racing,PCIe,231,114,40,Original approximation,Models/05 Radeon/0484 Radeon HD 8850.blend,Previews/05/484.jpg
+485,Radeon HD 8760,,Radeon,Radeon HD 8000 Series,Open,PCIe,231,114,26,Related or uncertain,Models/05 Radeon/0485 Radeon HD 8760.blend,Previews/05/485.jpg
+486,Radeon HD 8740,,Radeon,Radeon HD 8000 Series,Open,PCIe,172,107,26,Related or uncertain,Models/05 Radeon/0486 Radeon HD 8740.blend,Previews/05/486.jpg
+487,Radeon HD 8670,,Radeon,Radeon HD 8000 Series,Open,PCIe,152,68,18,Related or uncertain,Models/05 Radeon/0487 Radeon HD 8670.blend,Previews/05/487.jpg
+488,Radeon HD 8570,,Radeon,Radeon HD 8000 Series,Open,PCIe,172,107,26,Model cited,Models/05 Radeon/0488 Radeon HD 8570.blend,Previews/05/488.jpg
+489,Radeon HD 8470,,Radeon,Radeon HD 8000 Series,Open,PCIe,153,65,17,Model cited,Models/05 Radeon/0489 Radeon HD 8470.blend,Previews/05/489.jpg
+490,Radeon HD 8350,,Radeon,Radeon HD 8000 Series,Open,PCIe,153,65,17,Model cited,Models/05 Radeon/0490 Radeon HD 8350.blend,Previews/05/490.jpg
+491,Radeon HD 7990,,Radeon,Radeon HD 7000 Series,Partner cooler,PCIe,304,111,40,Model cited,Models/05 Radeon/0491 Radeon HD 7990.blend,Previews/05/491.jpg
+492,Radeon HD 7970 GHz Edition,,Radeon,Radeon HD 7000 Series,Blower,PCIe,275,111,40,Model cited,Models/05 Radeon/0492 Radeon HD 7970 GHz Edition.blend,Previews/05/492.jpg
+493,Radeon HD 7970,Asus Radeon HD 7970,Radeon,Radeon HD 7000 Series,Partner cooler,PCIe,275,111,40,Museum photograph,Models/05 Radeon/0493 Radeon HD 7970.blend,Previews/05/493.jpg
+494,Radeon HD 7950,Sapphire Radeon HD 7950 Boost,Radeon,Radeon HD 7000 Series,Partner cooler,PCIe,275,111,40,Museum photograph,Models/05 Radeon/0494 Radeon HD 7950.blend,Previews/05/494.jpg
+495,Radeon HD 7870 XT,,Radeon,Radeon HD 7000 Series,Partner cooler,PCIe,231,114,40,Related or uncertain,Models/05 Radeon/0495 Radeon HD 7870 XT.blend,Previews/05/495.jpg
+496,Radeon HD 7870,,Radeon,Radeon HD 7000 Series,Partner cooler,PCIe,231,114,40,Model cited,Models/05 Radeon/0496 Radeon HD 7870.blend,Previews/05/496.jpg
+497,Radeon HD 7850,,Radeon,Radeon HD 7000 Series,Partner cooler,PCIe,231,114,40,Model cited,Models/05 Radeon/0497 Radeon HD 7850.blend,Previews/05/497.jpg
+498,Radeon HD 7790,,Radeon,Radeon HD 7000 Series,Partner cooler,PCIe,231,114,40,Model cited,Models/05 Radeon/0498 Radeon HD 7790.blend,Previews/05/498.jpg
+499,Radeon HD 7770,,Radeon,Radeon HD 7000 Series,Partner cooler,PCIe,231,114,40,Model cited,Models/05 Radeon/0499 Radeon HD 7770.blend,Previews/05/499.jpg
+500,Radeon HD 7750,,Radeon,Radeon HD 7000 Series,Blower,PCIe,172,107,37,Model cited,Models/05 Radeon/0500 Radeon HD 7750.blend,Previews/05/500.jpg
+501,Radeon HD 7730,,Radeon,Radeon HD 7000 Series,Partner cooler,PCIe,172,107,37,Model cited,Models/05 Radeon/0501 Radeon HD 7730.blend,Previews/05/501.jpg
+502,Radeon HD 7670,,Radeon,Radeon HD 7000 Series,Partner cooler,PCIe,172,107,37,Model cited,Models/05 Radeon/0502 Radeon HD 7670.blend,Previews/05/502.jpg
+503,Radeon HD 7570,,Radeon,Radeon HD 7000 Series,Open,PCIe,172,107,26,Model cited,Models/05 Radeon/0503 Radeon HD 7570.blend,Previews/05/503.jpg
+504,Radeon HD 7470,,Radeon,Radeon HD 7000 Series,Open,PCIe,172,107,26,Model cited,Models/05 Radeon/0504 Radeon HD 7470.blend,Previews/05/504.jpg
+505,Radeon HD 7450,,Radeon,Radeon HD 7000 Series,Open,PCIe,153,65,17,Model cited,Models/05 Radeon/0505 Radeon HD 7450.blend,Previews/05/505.jpg
+506,Radeon HD 7350,,Radeon,Radeon HD 7000 Series,Open,PCIe,153,65,17,Model cited,Models/05 Radeon/0506 Radeon HD 7350.blend,Previews/05/506.jpg
+507,Radeon HD 6990,AMD Radeon HD 6990,Radeon,Radeon HD 6000 Series,Blower,PCIe,304,111,40,Museum photograph,Models/05 Radeon/0507 Radeon HD 6990.blend,Previews/05/507.jpg
+508,Radeon HD 6970,,Radeon,Radeon HD 6000 Series,Blower,PCIe,275,111,40,Model cited,Models/05 Radeon/0508 Radeon HD 6970.blend,Previews/05/508.jpg
+509,Radeon HD 6950,Gigabyte Radeon HD 6950 OC (1 GB),Radeon,Radeon HD 6000 Series,Partner cooler,PCIe,275,111,40,Museum photograph,Models/05 Radeon/0509 Radeon HD 6950.blend,Previews/05/509.jpg
+510,Radeon HD 6930,,Radeon,Radeon HD 6000 Series,Partner cooler,PCIe,275,111,40,Model cited,Models/05 Radeon/0510 Radeon HD 6930.blend,Previews/05/510.jpg
+511,Radeon HD 6870,,Radeon,Radeon HD 6000 Series,Blower,PCIe,275,111,40,Model cited,Models/05 Radeon/0511 Radeon HD 6870.blend,Previews/05/511.jpg
+512,Radeon HD 6850,,Radeon,Radeon HD 6000 Series,Blower,PCIe,231,114,40,Model cited,Models/05 Radeon/0512 Radeon HD 6850.blend,Previews/05/512.jpg
+513,Radeon HD 6790,,Radeon,Radeon HD 6000 Series,Blower,PCIe,231,114,40,Model cited,Models/05 Radeon/0513 Radeon HD 6790.blend,Previews/05/513.jpg
+514,Radeon HD 6770,,Radeon,Radeon HD 6000 Series,Partner cooler,PCIe,231,114,40,Model cited,Models/05 Radeon/0514 Radeon HD 6770.blend,Previews/05/514.jpg
+515,Radeon HD 6750,,Radeon,Radeon HD 6000 Series,Open,PCIe,172,107,26,Model cited,Models/05 Radeon/0515 Radeon HD 6750.blend,Previews/05/515.jpg
+516,Radeon HD 6670,,Radeon,Radeon HD 6000 Series,Open,PCIe,172,107,26,Model cited,Models/05 Radeon/0516 Radeon HD 6670.blend,Previews/05/516.jpg
+517,Radeon HD 6570,,Radeon,Radeon HD 6000 Series,Partner cooler,PCIe,153,65,17,Model cited,Models/05 Radeon/0517 Radeon HD 6570.blend,Previews/05/517.jpg
+518,Radeon HD 6450,,Radeon,Radeon HD 6000 Series,Open,PCIe,153,65,17,Model cited,Models/05 Radeon/0518 Radeon HD 6450.blend,Previews/05/518.jpg
+519,Radeon HD 6350,,Radeon,Radeon HD 6000 Series,Open,PCIe,153,65,17,Model cited,Models/05 Radeon/0519 Radeon HD 6350.blend,Previews/05/519.jpg
+520,Radeon HD 5970,ATi Radeon HD 5970,Radeon,Radeon HD 5000 Series,Blower,PCIe,306,111,40,Museum photograph,Models/05 Radeon/0520 Radeon HD 5970.blend,Previews/05/520.jpg
+521,Radeon HD 5870,,Radeon,Radeon HD 5000 Series,Blower,PCIe,275,111,40,Model cited,Models/05 Radeon/0521 Radeon HD 5870.blend,Previews/05/521.jpg
+522,Radeon HD 5850,Asus Radeon HD 5850,Radeon,Radeon HD 5000 Series,Blower,PCIe,275,111,40,Museum photograph,Models/05 Radeon/0522 Radeon HD 5850.blend,Previews/05/522.jpg
+523,Radeon HD 5830,Sapphire Xtreme,Radeon,Radeon HD 5000 Series,Partner cooler,PCIe,231,114,40,Model cited,Models/05 Radeon/0523 Radeon HD 5830.blend,Previews/05/523.jpg
+524,Radeon HD 5770,Sapphire Radeon HD 5770,Radeon,Radeon HD 5000 Series,Partner cooler,PCIe,231,114,40,Museum photograph,Models/05 Radeon/0524 Radeon HD 5770.blend,Previews/05/524.jpg
+525,Radeon HD 5750,,Radeon,Radeon HD 5000 Series,Partner cooler,PCIe,231,114,40,Model cited,Models/05 Radeon/0525 Radeon HD 5750.blend,Previews/05/525.jpg
+526,Radeon HD 5670,Pegatron Radeon HD 5670,Radeon,Radeon HD 5000 Series,Blower,PCIe,172,107,37,Museum photograph,Models/05 Radeon/0526 Radeon HD 5670.blend,Previews/05/526.jpg
+527,Radeon HD 5570,,Radeon,Radeon HD 5000 Series,Open,PCIe,172,107,26,Model cited,Models/05 Radeon/0527 Radeon HD 5570.blend,Previews/05/527.jpg
+528,Radeon HD 5550,Sapphire Radeon HD 5550 GDDR5,Radeon,Radeon HD 5000 Series,Open,PCIe,153,65,17,Museum photograph,Models/05 Radeon/0528 Radeon HD 5550.blend,Previews/05/528.jpg
+529,Radeon HD 5450,,Radeon,Radeon HD 5000 Series,Open,PCIe,153,65,17,Model cited,Models/05 Radeon/0529 Radeon HD 5450.blend,Previews/05/529.jpg
+530,Radeon HD 4890,Asus Radeon HD 4890,ATI,Radeon HD 4000 Series,Blower,PCIe,235,109,39,Museum photograph,Models/06 ATI/0530 Radeon HD 4890.blend,Previews/06/530.jpg
+531,Radeon HD 4870 X2,,ATI,Radeon HD 4000 Series,Partner cooler,PCIe,267,109,39,Model cited,Models/06 ATI/0531 Radeon HD 4870 X2.blend,Previews/06/531.jpg
+532,Radeon HD 4870,Asus Radeon HD 4870 1GB,ATI,Radeon HD 4000 Series,Open,PCIe,235,109,26,Museum photograph,Models/06 ATI/0532 Radeon HD 4870.blend,Previews/06/532.jpg
+533,Radeon HD 4850 X2,Sapphire Radeon HD 4850 X2,ATI,Radeon HD 4000 Series,Partner cooler,PCIe,267,109,39,Museum photograph,Models/06 ATI/0533 Radeon HD 4850 X2.blend,Previews/06/533.jpg
+534,Radeon HD 4850,Sapphire Radeon HD 4850,ATI,Radeon HD 4000 Series,Blower,PCIe,208,99,19,Museum photograph,Models/06 ATI/0534 Radeon HD 4850.blend,Previews/06/534.jpg
+535,Radeon HD 4830,Asus Radeon HD 4830,ATI,Radeon HD 4000 Series,Open,PCIe,208,99,19,Museum photograph,Models/06 ATI/0535 Radeon HD 4830.blend,Previews/06/535.jpg
+536,Radeon HD 4770,Sapphire Radeon HD 4770,ATI,Radeon HD 4000 Series,Open,PCIe,208,99,19,Museum photograph,Models/06 ATI/0536 Radeon HD 4770.blend,Previews/06/536.jpg
+537,Radeon HD 4750,,ATI,Radeon HD 4000 Series,Blower,PCIe,208,99,19,Related or uncertain,Models/06 ATI/0537 Radeon HD 4750.blend,Previews/06/537.jpg
+538,Radeon HD 4730,,ATI,Radeon HD 4000 Series,Open,PCIe,208,99,19,Related or uncertain,Models/06 ATI/0538 Radeon HD 4730.blend,Previews/06/538.jpg
+539,Radeon HD 4670,Sapphire Radeon HD 4670,ATI,Radeon HD 4000 Series,Open,PCIe,208,99,19,Museum photograph,Models/06 ATI/0539 Radeon HD 4670.blend,Previews/06/539.jpg
+540,Radeon HD 4650,,ATI,Radeon HD 4000 Series,Open,PCIe,208,99,19,Model cited,Models/06 ATI/0540 Radeon HD 4650.blend,Previews/06/540.jpg
+541,Radeon HD 4550,,ATI,Radeon HD 4000 Series,Open,PCIe,208,99,19,Model cited,Models/06 ATI/0541 Radeon HD 4550.blend,Previews/06/541.jpg
+542,Radeon HD 4350,,ATI,Radeon HD 4000 Series,Open,PCIe,208,99,19,Model cited,Models/06 ATI/0542 Radeon HD 4350.blend,Previews/06/542.jpg
+543,Radeon HD 3870 X2,,ATI,Radeon HD 3000 Series,Blower,PCIe,267,109,39,Model cited,Models/06 ATI/0543 Radeon HD 3870 X2.blend,Previews/06/543.jpg
+544,Radeon HD 3870,Asus Radeon HD 3870,ATI,Radeon HD 3000 Series,Open,PCIe,235,109,26,Museum photograph,Models/06 ATI/0544 Radeon HD 3870.blend,Previews/06/544.jpg
+545,Radeon HD 3850 X2,,ATI,Radeon HD 3000 Series,Partner cooler,PCIe,267,109,39,Model cited,Models/06 ATI/0545 Radeon HD 3850 X2.blend,Previews/06/545.jpg
+546,Radeon HD 3850,ATi Radeon HD 3850 256 MB,ATI,Radeon HD 3000 Series,Blower,PCIe,208,99,19,Museum photograph,Models/06 ATI/0546 Radeon HD 3850.blend,Previews/06/546.jpg
+547,Radeon HD 3690,,ATI,Radeon HD 3000 Series,Blower,PCIe,208,99,19,Related or uncertain,Models/06 ATI/0547 Radeon HD 3690.blend,Previews/06/547.jpg
+548,Radeon HD 3670,,ATI,Radeon HD 3000 Series,Blower,PCIe,208,99,19,Related or uncertain,Models/06 ATI/0548 Radeon HD 3670.blend,Previews/06/548.jpg
+549,Radeon HD 3650,,ATI,Radeon HD 3000 Series,Open,PCIe,208,99,19,Model cited,Models/06 ATI/0549 Radeon HD 3650.blend,Previews/06/549.jpg
+550,Radeon HD 3470,,ATI,Radeon HD 3000 Series,Open,PCIe,208,99,19,Model cited,Models/06 ATI/0550 Radeon HD 3470.blend,Previews/06/550.jpg
+551,Radeon HD 3450,,ATI,Radeon HD 3000 Series,Open,PCIe,208,99,19,Model cited,Models/06 ATI/0551 Radeon HD 3450.blend,Previews/06/551.jpg
+552,Radeon HD 2900 XT,Asus Radeon HD 2900 XT,ATI,Radeon HD 2000 Series,Blower,PCIe,235,109,39,Museum photograph,Models/06 ATI/0552 Radeon HD 2900 XT.blend,Previews/06/552.jpg
+553,Radeon HD 2900 Pro,,ATI,Radeon HD 2000 Series,Blower,PCIe,235,109,39,Model cited,Models/06 ATI/0553 Radeon HD 2900 Pro.blend,Previews/06/553.jpg
+554,Radeon HD 2900 GT,Sapphire Radeon HD 2900 GT,ATI,Radeon HD 2000 Series,Blower,PCIe,235,109,39,Museum photograph,Models/06 ATI/0554 Radeon HD 2900 GT.blend,Previews/06/554.jpg
+555,Radeon HD 2600 XT,Sapphire Radeon HD 2600 XT GDDR4,ATI,Radeon HD 2000 Series,Blower,PCIe,208,99,19,Museum photograph,Models/06 ATI/0555 Radeon HD 2600 XT.blend,Previews/06/555.jpg
+556,Radeon HD 2600 Pro,Sapphire Radeon HD 2600 Pro DDR2,ATI,Radeon HD 2000 Series,Blower,PCIe,208,99,19,Museum photograph,Models/06 ATI/0556 Radeon HD 2600 Pro.blend,Previews/06/556.jpg
+557,Radeon HD 2400 XT,,ATI,Radeon HD 2000 Series,Open,PCIe,208,99,19,Model cited,Models/06 ATI/0557 Radeon HD 2400 XT.blend,Previews/06/557.jpg
+558,Radeon HD 2400 Pro,Sapphire Radeon HD 2400 Pro,ATI,Radeon HD 2000 Series,Open,PCIe,208,99,19,Museum photograph,Models/06 ATI/0558 Radeon HD 2400 Pro.blend,Previews/06/558.jpg
+559,Radeon X1950 XTX,MSI Radeon X1950 XTX,ATI,Radeon X1000 Series,Blower,PCIe,235,109,39,Museum photograph,Models/06 ATI/0559 Radeon X1950 XTX.blend,Previews/06/559.jpg
+560,Radeon X1950 XT,Sapphire Radeon X1950 XT (256 MB),ATI,Radeon X1000 Series,Blower,PCIe,235,109,39,Museum photograph,Models/06 ATI/0560 Radeon X1950 XT.blend,Previews/06/560.jpg
+561,Radeon X1950 Pro,Gigabyte Radeon X1950 Pro,ATI,Radeon X1000 Series,Open,PCIe,208,99,19,Museum photograph,Models/06 ATI/0561 Radeon X1950 Pro.blend,Previews/06/561.jpg
+562,Radeon X1950 GT,,ATI,Radeon X1000 Series,Blower,PCIe,208,99,19,Related or uncertain,Models/06 ATI/0562 Radeon X1950 GT.blend,Previews/06/562.jpg
+563,Radeon X1900 XTX,Asus Radeon X1900 XTX,ATI,Radeon X1000 Series,Open,PCIe,235,109,26,Museum photograph,Models/06 ATI/0563 Radeon X1900 XTX.blend,Previews/06/563.jpg
+564,Radeon X1900 XT,,ATI,Radeon X1000 Series,Blower,PCIe,235,109,39,Related or uncertain,Models/06 ATI/0564 Radeon X1900 XT.blend,Previews/06/564.jpg
+565,Radeon X1900 GT,,ATI,Radeon X1000 Series,Blower,PCIe,208,99,19,Related or uncertain,Models/06 ATI/0565 Radeon X1900 GT.blend,Previews/06/565.jpg
+566,Radeon X1800 XT,ATi Radeon X1800 XT 512 MB,ATI,Radeon X1000 Series,Blower,PCIe,235,109,39,Museum photograph,Models/06 ATI/0566 Radeon X1800 XT.blend,Previews/06/566.jpg
+567,Radeon X1800 XL,Sapphire Radeon X1800 XL,ATI,Radeon X1000 Series,Blower,PCIe,235,109,39,Museum photograph,Models/06 ATI/0567 Radeon X1800 XL.blend,Previews/06/567.jpg
+568,Radeon X1800 GTO,,ATI,Radeon X1000 Series,Blower,PCIe,235,109,39,Model cited,Models/06 ATI/0568 Radeon X1800 GTO.blend,Previews/06/568.jpg
+569,Radeon X1650 XT,,ATI,Radeon X1000 Series,Blower,PCIe,208,99,19,Related or uncertain,Models/06 ATI/0569 Radeon X1650 XT.blend,Previews/06/569.jpg
+570,Radeon X1650 Pro,,ATI,Radeon X1000 Series,Blower,PCIe,208,99,19,Model cited,Models/06 ATI/0570 Radeon X1650 Pro.blend,Previews/06/570.jpg
+571,Radeon X1600 XT,Sapphire Radeon X1600 XT,ATI,Radeon X1000 Series,Open,PCIe,208,99,19,Museum photograph,Models/06 ATI/0571 Radeon X1600 XT.blend,Previews/06/571.jpg
+572,Radeon X1600 Pro,,ATI,Radeon X1000 Series,Blower,PCIe,208,99,19,Model cited,Models/06 ATI/0572 Radeon X1600 Pro.blend,Previews/06/572.jpg
+573,Radeon X1550,,ATI,Radeon X1000 Series,Blower,PCIe,208,99,19,Model cited,Models/06 ATI/0573 Radeon X1550.blend,Previews/06/573.jpg
+574,Radeon X1300 XT,,ATI,Radeon X1000 Series,Blower,PCIe,208,99,19,Model cited,Models/06 ATI/0574 Radeon X1300 XT.blend,Previews/06/574.jpg
+575,Radeon X1300 Pro,MSI Radeon X1300 Pro,ATI,Radeon X1000 Series,Open,PCIe,208,99,19,Museum photograph,Models/06 ATI/0575 Radeon X1300 Pro.blend,Previews/06/575.jpg
+576,Radeon X1300,,ATI,Radeon X1000 Series,Open,PCIe,208,99,19,Model cited,Models/06 ATI/0576 Radeon X1300.blend,Previews/06/576.jpg
+577,Radeon X1050,,ATI,Radeon X1000 Series,Open,PCIe,208,99,19,Model cited,Models/06 ATI/0577 Radeon X1050.blend,Previews/06/577.jpg
+578,Radeon X850 XT Platinum Edition,,ATI,Radeon X Series,Blower,PCIe,235,109,39,Related or uncertain,Models/06 ATI/0578 Radeon X850 XT Platinum Edition.blend,Previews/06/578.jpg
+579,Radeon X850 XT,Sapphire Radeon X850 XT,ATI,Radeon X Series,Blower,PCIe,235,109,39,Museum photograph,Models/06 ATI/0579 Radeon X850 XT.blend,Previews/06/579.jpg
+580,Radeon X850 Pro,ATi Radeon X850 Pro AGP,ATI,Radeon X Series,Open,AGP,208,99,19,Museum photograph,Models/06 ATI/0580 Radeon X850 Pro.blend,Previews/06/580.jpg
+581,Radeon X800 XT Platinum Edition,ATi Radeon X800 XT Platinum Edition,ATI,Radeon X Series,Blower,AGP,208,99,19,Museum photograph,Models/06 ATI/0581 Radeon X800 XT Platinum Edition.blend,Previews/06/581.jpg
+582,Radeon X800 XT,,ATI,Radeon X Series,Open,AGP,208,99,19,Model cited,Models/06 ATI/0582 Radeon X800 XT.blend,Previews/06/582.jpg
+583,Radeon X800 XL,,ATI,Radeon X Series,Open,PCIe,208,99,19,Model cited,Models/06 ATI/0583 Radeon X800 XL.blend,Previews/06/583.jpg
+584,Radeon X800 Pro,,ATI,Radeon X Series,Open,AGP,208,99,19,Model cited,Models/06 ATI/0584 Radeon X800 Pro.blend,Previews/06/584.jpg
+585,Radeon X800 GTO,HIS Radeon X800 GTO,ATI,Radeon X Series,Open,PCIe,208,99,19,Museum photograph,Models/06 ATI/0585 Radeon X800 GTO.blend,Previews/06/585.jpg
+586,Radeon X800 GT,Sapphire Radeon X800 GT,ATI,Radeon X Series,Open,PCIe,208,99,19,Museum photograph,Models/06 ATI/0586 Radeon X800 GT.blend,Previews/06/586.jpg
+587,Radeon X800,,ATI,Radeon X Series,Blower,PCIe,208,99,19,Model cited,Models/06 ATI/0587 Radeon X800.blend,Previews/06/587.jpg
+588,Radeon X700 Pro,Sapphire Radeon X700 pro,ATI,Radeon X Series,Open,PCIe,208,99,19,Museum photograph,Models/06 ATI/0588 Radeon X700 Pro.blend,Previews/06/588.jpg
+589,Radeon X700,Asus Radeon X700,ATI,Radeon X Series,Open,PCIe,208,99,19,Museum photograph,Models/06 ATI/0589 Radeon X700.blend,Previews/06/589.jpg
+590,Radeon X600 XT,,ATI,Radeon X Series,Open,PCIe,208,99,19,Model cited,Models/06 ATI/0590 Radeon X600 XT.blend,Previews/06/590.jpg
+591,Radeon X600 Pro,,ATI,Radeon X Series,Open,PCIe,208,99,19,Model cited,Models/06 ATI/0591 Radeon X600 Pro.blend,Previews/06/591.jpg
+592,Radeon X550,,ATI,Radeon X Series,Open,PCIe,208,99,19,Model cited,Models/06 ATI/0592 Radeon X550.blend,Previews/06/592.jpg
+593,Radeon X300 SE,Sapphire Radeon X300 SE,ATI,Radeon X Series,Open,PCIe,208,99,19,Museum photograph,Models/06 ATI/0593 Radeon X300 SE.blend,Previews/06/593.jpg
+594,Radeon X300,,ATI,Radeon X Series,Open,PCIe,208,99,19,Model cited,Models/06 ATI/0594 Radeon X300.blend,Previews/06/594.jpg
+595,Radeon 9800 XT,ATi Radeon 9800 XT,ATI,Original Radeon Series,Open,AGP,208,99,19,Museum photograph,Models/06 ATI/0595 Radeon 9800 XT.blend,Previews/06/595.jpg
+596,Radeon 9800 Pro,,ATI,Original Radeon Series,Open,AGP,208,99,19,Model cited,Models/06 ATI/0596 Radeon 9800 Pro.blend,Previews/06/596.jpg
+597,Radeon 9800 SE,,ATI,Original Radeon Series,Open,AGP,208,99,19,Model cited,Models/06 ATI/0597 Radeon 9800 SE.blend,Previews/06/597.jpg
+598,Radeon 9700 Pro,,ATI,Original Radeon Series,Open,AGP,208,99,19,Model cited,Models/06 ATI/0598 Radeon 9700 Pro.blend,Previews/06/598.jpg
+599,Radeon 9700,,ATI,Original Radeon Series,Open,AGP,208,99,19,Model cited,Models/06 ATI/0599 Radeon 9700.blend,Previews/06/599.jpg
+600,Radeon 9600 XT,Sapphire Radeon 9600 XT,ATI,Original Radeon Series,Open,AGP,208,99,19,Museum photograph,Models/06 ATI/0600 Radeon 9600 XT.blend,Previews/06/600.jpg
+601,Radeon 9600 Pro,,ATI,Original Radeon Series,Open,AGP,208,99,19,Model cited,Models/06 ATI/0601 Radeon 9600 Pro.blend,Previews/06/601.jpg
+602,Radeon 9600,HIS Radeon 9600,ATI,Original Radeon Series,Open,AGP,208,99,19,Museum photograph,Models/06 ATI/0602 Radeon 9600.blend,Previews/06/602.jpg
+603,Radeon 9500 Pro,,ATI,Original Radeon Series,Open,AGP,175,99,19,Model cited,Models/06 ATI/0603 Radeon 9500 Pro.blend,Previews/06/603.jpg
+604,Radeon 9500,ATi Radeon 9500,ATI,Original Radeon Series,Open,AGP,175,99,19,Museum photograph,Models/06 ATI/0604 Radeon 9500.blend,Previews/06/604.jpg
+605,Radeon 9250,HIS Radeon 9250,ATI,Original Radeon Series,Open,AGP,175,99,19,Museum photograph,Models/06 ATI/0605 Radeon 9250.blend,Previews/06/605.jpg
+606,Radeon 9200,,ATI,Original Radeon Series,Open,AGP,175,99,19,Model cited,Models/06 ATI/0606 Radeon 9200.blend,Previews/06/606.jpg
+607,Radeon 9100,Sapphire Radeon 9100,ATI,Original Radeon Series,Open,AGP,175,99,19,Museum photograph,Models/06 ATI/0607 Radeon 9100.blend,Previews/06/607.jpg
+608,Radeon 9000 Pro,Sapphire Radeon 9000 Pro,ATI,Original Radeon Series,Open,AGP,175,99,19,Museum photograph,Models/06 ATI/0608 Radeon 9000 Pro.blend,Previews/06/608.jpg
+609,Radeon 9000,ATi Radeon 9000 VIVO,ATI,Original Radeon Series,Open,AGP,175,99,19,Museum photograph,Models/06 ATI/0609 Radeon 9000.blend,Previews/06/609.jpg
+610,Radeon 8500,ATi Radeon 8500,ATI,Original Radeon Series,Open,AGP,175,99,19,Museum photograph,Models/06 ATI/0610 Radeon 8500.blend,Previews/06/610.jpg
+611,Radeon 8500 LE,Hercules Radeon 8500 LE 128 MB,ATI,Original Radeon Series,Open,AGP,175,99,19,Museum photograph,Models/06 ATI/0611 Radeon 8500 LE.blend,Previews/06/611.jpg
+612,Radeon 7500,ATi Radeon 7500 (reference),ATI,Original Radeon Series,Open,AGP,175,99,19,Museum photograph,Models/06 ATI/0612 Radeon 7500.blend,Previews/06/612.jpg
+613,Radeon 7200,,ATI,Original Radeon Series,Open,AGP,175,99,19,Model cited,Models/06 ATI/0613 Radeon 7200.blend,Previews/06/613.jpg
+614,Radeon 7000,ATi Radeon 7000,ATI,Original Radeon Series,Open,AGP,175,99,19,Museum photograph,Models/06 ATI/0614 Radeon 7000.blend,Previews/06/614.jpg
+615,Radeon DDR,ATi Radeon 256 DDR,ATI,Original Radeon Series,Open,AGP,175,99,19,Museum photograph,Models/06 ATI/0615 Radeon DDR.blend,Previews/06/615.jpg
+616,Radeon SDR,ATi Radeon 256 SDR,ATI,Original Radeon Series,Open,AGP,175,99,19,Museum photograph,Models/06 ATI/0616 Radeon SDR.blend,Previews/06/616.jpg
+617,ATI Rage Fury MAXX,ATi Rage Fury MAXX,ATI,ATI Rage Series,Retro,AGP,175,99,19,Museum photograph,Models/06 ATI/0617 ATI Rage Fury MAXX.blend,Previews/06/617.jpg
+618,ATI Rage Fury Pro,,ATI,ATI Rage Series,Open,AGP,175,99,19,Related or uncertain,Models/06 ATI/0618 ATI Rage Fury Pro.blend,Previews/06/618.jpg
+619,ATI Rage Fury,,ATI,ATI Rage Series,Open,AGP,175,99,19,Related or uncertain,Models/06 ATI/0619 ATI Rage Fury.blend,Previews/06/619.jpg
+620,ATI Rage 128 Pro,ATi Rage 128 Pro,ATI,ATI Rage Series,Open,AGP,175,99,19,Museum photograph,Models/06 ATI/0620 ATI Rage 128 Pro.blend,Previews/06/620.jpg
+621,ATI Rage 128 GL,,ATI,ATI Rage Series,Open,AGP,175,99,19,Model cited,Models/06 ATI/0621 ATI Rage 128 GL.blend,Previews/06/621.jpg
+622,ATI Rage 128 VR,,ATI,ATI Rage Series,Open,AGP,175,99,19,Model cited,Models/06 ATI/0622 ATI Rage 128 VR.blend,Previews/06/622.jpg
+623,ATI Rage Pro,,ATI,ATI Rage Series,Open,AGP,175,99,19,Model cited,Models/06 ATI/0623 ATI Rage Pro.blend,Previews/06/623.jpg
+624,ATI Rage XL,ATi Rage XL,ATI,ATI Rage Series,Open,AGP,175,99,19,Museum photograph,Models/06 ATI/0624 ATI Rage XL.blend,Previews/06/624.jpg
+625,ATI Rage LT,,ATI,ATI Rage Series,Open,PCI,175,99,19,Model cited,Models/06 ATI/0625 ATI Rage LT.blend,Previews/06/625.jpg
+626,ATI Rage II+,,ATI,ATI Rage Series,Open,PCI,175,99,19,Model cited,Models/06 ATI/0626 ATI Rage II+.blend,Previews/06/626.jpg
+627,ATI Rage II,ATi Rage II,ATI,ATI Rage Series,Open,PCI,175,99,19,Museum photograph,Models/06 ATI/0627 ATI Rage II.blend,Previews/06/627.jpg
+628,ATI 3D Rage,,ATI,ATI Rage Series,Open,PCI,175,99,19,Model cited,Models/06 ATI/0628 ATI 3D Rage.blend,Previews/06/628.jpg
+629,Radeon AI PRO R9700 32GB,Sapphire,Radeon Pro,Radeon AI PRO R9000 Series,Blower,PCIe,281,111,40,Model cited,Models/07 Radeon Pro/0629 Radeon AI PRO R9700 32GB.blend,Previews/07/629.jpg
+630,Radeon AI PRO R9700S 32GB,ASRock,Radeon Pro,Radeon AI PRO R9000 Series,Pro,PCIe,281,111,40,Model cited,Models/07 Radeon Pro/0630 Radeon AI PRO R9700S 32GB.blend,Previews/07/630.jpg
+631,Radeon AI PRO R9600 32GB,,Radeon Pro,Radeon AI PRO R9000 Series,Blower,PCIe,281,111,40,Model cited,Models/07 Radeon Pro/0631 Radeon AI PRO R9600 32GB.blend,Previews/07/631.jpg
+632,Radeon AI PRO R9600D 32GB,,Radeon Pro,Radeon AI PRO R9000 Series,Passive duct,PCIe,281,111,40,Model cited,Models/07 Radeon Pro/0632 Radeon AI PRO R9600D 32GB.blend,Previews/07/632.jpg
+633,Radeon PRO W7900 48GB,,Radeon Pro,Radeon PRO W7000 Series,Blower,PCIe,281,111,55,Model cited,Models/07 Radeon Pro/0633 Radeon PRO W7900 48GB.blend,Previews/07/633.jpg
+634,Radeon PRO W7900 Dual Slot 48GB,,Radeon Pro,Radeon PRO W7000 Series,Blower,PCIe,281,111,40,Related or uncertain,Models/07 Radeon Pro/0634 Radeon PRO W7900 Dual Slot 48GB.blend,Previews/07/634.jpg
+635,Radeon PRO W7800 48GB,,Radeon Pro,Radeon PRO W7000 Series,Blower,PCIe,281,111,40,Related or uncertain,Models/07 Radeon Pro/0635 Radeon PRO W7800 48GB.blend,Previews/07/635.jpg
+636,Radeon PRO W7800 32GB,,Radeon Pro,Radeon PRO W7000 Series,Blower,PCIe,281,111,40,Model cited,Models/07 Radeon Pro/0636 Radeon PRO W7800 32GB.blend,Previews/07/636.jpg
+637,Radeon PRO W7700 16GB,,Radeon Pro,Radeon PRO W7000 Series,Blower,PCIe,281,111,40,Model cited,Models/07 Radeon Pro/0637 Radeon PRO W7700 16GB.blend,Previews/07/637.jpg
+638,Radeon PRO W7600 8GB,,Radeon Pro,Radeon PRO W7000 Series,Blower,PCIe,225,111,19,Model cited,Models/07 Radeon Pro/0638 Radeon PRO W7600 8GB.blend,Previews/07/638.jpg
+639,Radeon PRO W7500 8GB,,Radeon Pro,Radeon PRO W7000 Series,Blower,PCIe,153,65,17,Model cited,Models/07 Radeon Pro/0639 Radeon PRO W7500 8GB.blend,Previews/07/639.jpg
+640,Radeon PRO W6800,,Radeon Pro,Radeon PRO W6000 Series,Blower,PCIe,267,111,40,Model cited,Models/07 Radeon Pro/0640 Radeon PRO W6800.blend,Previews/07/640.jpg
+641,Radeon PRO W6800X,,Radeon Pro,Radeon PRO W6000 Series,MPX,MPX,320,135,78,Related or uncertain,Models/07 Radeon Pro/0641 Radeon PRO W6800X.blend,Previews/07/641.jpg
+642,Radeon PRO W6800X Duo,,Radeon Pro,Radeon PRO W6000 Series,MPX,MPX,320,135,78,Model cited,Models/07 Radeon Pro/0642 Radeon PRO W6800X Duo.blend,Previews/07/642.jpg
+643,Radeon PRO W6600,,Radeon Pro,Radeon PRO W6000 Series,Blower,PCIe,225,111,19,Model cited,Models/07 Radeon Pro/0643 Radeon PRO W6600.blend,Previews/07/643.jpg
+644,Radeon PRO W6400,,Radeon Pro,Radeon PRO W6000 Series,Open,PCIe,153,65,17,Model cited,Models/07 Radeon Pro/0644 Radeon PRO W6400.blend,Previews/07/644.jpg
+645,Radeon PRO W6300,,Radeon Pro,Radeon PRO W6000 Series,Open,PCIe,153,65,17,Model cited,Models/07 Radeon Pro/0645 Radeon PRO W6300.blend,Previews/07/645.jpg
+646,Radeon PRO W5700X,,Radeon Pro,Radeon PRO W5000 Series,MPX,MPX,320,135,39,Model cited,Models/07 Radeon Pro/0646 Radeon PRO W5700X.blend,Previews/07/646.jpg
+647,Radeon PRO W5700,,Radeon Pro,Radeon PRO W5000 Series,Blower,PCIe,267,111,40,Model cited,Models/07 Radeon Pro/0647 Radeon PRO W5700.blend,Previews/07/647.jpg
+648,Radeon PRO W5500X,,Radeon Pro,Radeon PRO W5000 Series,MPX,MPX,320,135,39,Model cited,Models/07 Radeon Pro/0648 Radeon PRO W5500X.blend,Previews/07/648.jpg
+649,Radeon PRO W5500,,Radeon Pro,Radeon PRO W5000 Series,Blower,PCIe,225,111,19,Model cited,Models/07 Radeon Pro/0649 Radeon PRO W5500.blend,Previews/07/649.jpg
+650,Radeon PRO WX 9100,,Radeon Pro,Radeon PRO WX Series,Blower,PCIe,267,111,40,Model cited,Models/07 Radeon Pro/0650 Radeon PRO WX 9100.blend,Previews/07/650.jpg
+651,Radeon PRO WX 8200,,Radeon Pro,Radeon PRO WX Series,Blower,PCIe,267,111,40,Model cited,Models/07 Radeon Pro/0651 Radeon PRO WX 8200.blend,Previews/07/651.jpg
+652,Radeon PRO WX 7100,,Radeon Pro,Radeon PRO WX Series,Blower,PCIe,225,111,19,Model cited,Models/07 Radeon Pro/0652 Radeon PRO WX 7100.blend,Previews/07/652.jpg
+653,Radeon PRO WX 5100,,Radeon Pro,Radeon PRO WX Series,Blower,PCIe,225,111,19,Model cited,Models/07 Radeon Pro/0653 Radeon PRO WX 5100.blend,Previews/07/653.jpg
+654,Radeon PRO WX 4100,,Radeon Pro,Radeon PRO WX Series,Blower,PCIe,153,65,17,Model cited,Models/07 Radeon Pro/0654 Radeon PRO WX 4100.blend,Previews/07/654.jpg
+655,Radeon PRO WX 3200,,Radeon Pro,Radeon PRO WX Series,Blower,PCIe,153,65,17,Model cited,Models/07 Radeon Pro/0655 Radeon PRO WX 3200.blend,Previews/07/655.jpg
+656,Radeon PRO WX 3100,,Radeon Pro,Radeon PRO WX Series,Blower,PCIe,153,65,17,Model cited,Models/07 Radeon Pro/0656 Radeon PRO WX 3100.blend,Previews/07/656.jpg
+657,Radeon PRO WX 2100,,Radeon Pro,Radeon PRO WX Series,Blower,PCIe,153,65,17,Model cited,Models/07 Radeon Pro/0657 Radeon PRO WX 2100.blend,Previews/07/657.jpg
+658,Radeon PRO VII,,Radeon Pro,Other Radeon PRO Cards,Blower,PCIe,267,111,40,Model cited,Models/07 Radeon Pro/0658 Radeon PRO VII.blend,Previews/07/658.jpg
+659,Radeon PRO Duo Polaris,,Radeon Pro,Other Radeon PRO Cards,Blower,PCIe,267,111,40,Related or uncertain,Models/07 Radeon Pro/0659 Radeon PRO Duo Polaris.blend,Previews/07/659.jpg
+660,Radeon PRO Duo Fiji,,Radeon Pro,Other Radeon PRO Cards,Liquid,PCIe,307,111,40,Related or uncertain,Models/07 Radeon Pro/0660 Radeon PRO Duo Fiji.blend,Previews/07/660.jpg
+661,Radeon PRO SSG,,Radeon Pro,Other Radeon PRO Cards,Blower,PCIe,267,111,40,Model cited,Models/07 Radeon Pro/0661 Radeon PRO SSG.blend,Previews/07/661.jpg
+662,Radeon PRO Vega 64X,,Radeon Pro,Other Radeon PRO Cards,Package,BGA,35,35,2.6,Related or uncertain,Models/07 Radeon Pro/0662 Radeon PRO Vega 64X.blend,Previews/07/662.jpg
+663,Radeon PRO Vega 64,,Radeon Pro,Other Radeon PRO Cards,Package,BGA,35,35,2.6,Related or uncertain,Models/07 Radeon Pro/0663 Radeon PRO Vega 64.blend,Previews/07/663.jpg
+664,Radeon PRO Vega 56,,Radeon Pro,Other Radeon PRO Cards,Package,BGA,35,35,2.6,Related or uncertain,Models/07 Radeon Pro/0664 Radeon PRO Vega 56.blend,Previews/07/664.jpg
+665,Radeon PRO 580X,,Radeon Pro,Other Radeon PRO Cards,MPX,MPX,320,135,39,Related or uncertain,Models/07 Radeon Pro/0665 Radeon PRO 580X.blend,Previews/07/665.jpg
+666,Radeon PRO 580,,Radeon Pro,Other Radeon PRO Cards,Package,BGA,45,45,2.6,Related or uncertain,Models/07 Radeon Pro/0666 Radeon PRO 580.blend,Previews/07/666.jpg
+667,Radeon PRO 570X,,Radeon Pro,Other Radeon PRO Cards,Package,BGA,35,35,2.6,Related or uncertain,Models/07 Radeon Pro/0667 Radeon PRO 570X.blend,Previews/07/667.jpg
+668,Radeon PRO 570,,Radeon Pro,Other Radeon PRO Cards,Package,BGA,35,35,2.6,Related or uncertain,Models/07 Radeon Pro/0668 Radeon PRO 570.blend,Previews/07/668.jpg
+669,Radeon PRO 560X,,Radeon Pro,Other Radeon PRO Cards,Package,BGA,35,35,2.6,Related or uncertain,Models/07 Radeon Pro/0669 Radeon PRO 560X.blend,Previews/07/669.jpg
+670,Radeon PRO 560,,Radeon Pro,Other Radeon PRO Cards,Package,BGA,35,35,2.6,Related or uncertain,Models/07 Radeon Pro/0670 Radeon PRO 560.blend,Previews/07/670.jpg
+671,Radeon PRO 555X,,Radeon Pro,Other Radeon PRO Cards,Package,BGA,35,35,2.6,Related or uncertain,Models/07 Radeon Pro/0671 Radeon PRO 555X.blend,Previews/07/671.jpg
+672,Radeon PRO 555,,Radeon Pro,Other Radeon PRO Cards,Package,BGA,35,35,2.6,Related or uncertain,Models/07 Radeon Pro/0672 Radeon PRO 555.blend,Previews/07/672.jpg
+673,Radeon PRO 5500 XT,,Radeon Pro,Other Radeon PRO Cards,Package,BGA,45,45,2.6,Related or uncertain,Models/07 Radeon Pro/0673 Radeon PRO 5500 XT.blend,Previews/07/673.jpg
+674,Radeon PRO 5300,,Radeon Pro,Other Radeon PRO Cards,Package,BGA,35,35,2.6,Related or uncertain,Models/07 Radeon Pro/0674 Radeon PRO 5300.blend,Previews/07/674.jpg
+675,FirePro W9100 32GB,,FirePro and FireGL,AMD FirePro,Blower,PCIe,267,111,40,Related or uncertain,Models/08 FirePro and FireGL/0675 FirePro W9100 32GB.blend,Previews/08/675.jpg
+676,FirePro W9100 16GB,,FirePro and FireGL,AMD FirePro,Blower,PCIe,267,111,40,Related or uncertain,Models/08 FirePro and FireGL/0676 FirePro W9100 16GB.blend,Previews/08/676.jpg
+677,FirePro W9000,,FirePro and FireGL,AMD FirePro,Blower,PCIe,267,111,40,Related or uncertain,Models/08 FirePro and FireGL/0677 FirePro W9000.blend,Previews/08/677.jpg
+678,FirePro W8100,,FirePro and FireGL,AMD FirePro,Blower,PCIe,267,111,40,Related or uncertain,Models/08 FirePro and FireGL/0678 FirePro W8100.blend,Previews/08/678.jpg
+679,FirePro W8000,,FirePro and FireGL,AMD FirePro,Blower,PCIe,267,111,40,Related or uncertain,Models/08 FirePro and FireGL/0679 FirePro W8000.blend,Previews/08/679.jpg
+680,FirePro W7100,,FirePro and FireGL,AMD FirePro,Blower,PCIe,225,111,19,Model cited,Models/08 FirePro and FireGL/0680 FirePro W7100.blend,Previews/08/680.jpg
+681,FirePro W7000,,FirePro and FireGL,AMD FirePro,Blower,PCIe,225,111,19,Related or uncertain,Models/08 FirePro and FireGL/0681 FirePro W7000.blend,Previews/08/681.jpg
+682,FirePro W600,,FirePro and FireGL,AMD FirePro,Open,PCIe,225,111,19,Related or uncertain,Models/08 FirePro and FireGL/0682 FirePro W600.blend,Previews/08/682.jpg
+683,FirePro W5100,,FirePro and FireGL,AMD FirePro,Blower,PCIe,225,111,19,Model cited,Models/08 FirePro and FireGL/0683 FirePro W5100.blend,Previews/08/683.jpg
+684,FirePro W5000,,FirePro and FireGL,AMD FirePro,Open,PCIe,225,111,19,Model cited,Models/08 FirePro and FireGL/0684 FirePro W5000.blend,Previews/08/684.jpg
+685,FirePro W4300,,FirePro and FireGL,AMD FirePro,Blower,PCIe,153,65,17,Related or uncertain,Models/08 FirePro and FireGL/0685 FirePro W4300.blend,Previews/08/685.jpg
+686,FirePro W4100,,FirePro and FireGL,AMD FirePro,Open,PCIe,153,65,17,Model cited,Models/08 FirePro and FireGL/0686 FirePro W4100.blend,Previews/08/686.jpg
+687,FirePro W2100,,FirePro and FireGL,AMD FirePro,Open,PCIe,153,65,17,Model cited,Models/08 FirePro and FireGL/0687 FirePro W2100.blend,Previews/08/687.jpg
+688,FirePro S9170,,FirePro and FireGL,AMD FirePro,Passive duct,PCIe,267,111,38,Model cited,Models/08 FirePro and FireGL/0688 FirePro S9170.blend,Previews/08/688.jpg
+689,FirePro S9150,,FirePro and FireGL,AMD FirePro,Passive duct,PCIe,267,111,38,Related or uncertain,Models/08 FirePro and FireGL/0689 FirePro S9150.blend,Previews/08/689.jpg
+690,FirePro S9100,,FirePro and FireGL,AMD FirePro,Passive duct,PCIe,267,111,38,Model cited,Models/08 FirePro and FireGL/0690 FirePro S9100.blend,Previews/08/690.jpg
+691,FirePro S9050,,FirePro and FireGL,AMD FirePro,Open,PCIe,267,111,26,Model cited,Models/08 FirePro and FireGL/0691 FirePro S9050.blend,Previews/08/691.jpg
+692,FirePro S9000,,FirePro and FireGL,AMD FirePro,Blower,PCIe,267,111,38,Related or uncertain,Models/08 FirePro and FireGL/0692 FirePro S9000.blend,Previews/08/692.jpg
+693,FirePro S7150 X2,,FirePro and FireGL,AMD FirePro,Passive duct,PCIe,267,111,38,Model cited,Models/08 FirePro and FireGL/0693 FirePro S7150 X2.blend,Previews/08/693.jpg
+694,FirePro S7150,,FirePro and FireGL,AMD FirePro,Passive duct,PCIe,267,111,38,Model cited,Models/08 FirePro and FireGL/0694 FirePro S7150.blend,Previews/08/694.jpg
+695,FirePro S7000,,FirePro and FireGL,AMD FirePro,Open,PCIe,267,111,26,Related or uncertain,Models/08 FirePro and FireGL/0695 FirePro S7000.blend,Previews/08/695.jpg
+696,FirePro V9800,,FirePro and FireGL,AMD FirePro,Blower,PCIe,267,111,40,Related or uncertain,Models/08 FirePro and FireGL/0696 FirePro V9800.blend,Previews/08/696.jpg
+697,FirePro V8800,,FirePro and FireGL,AMD FirePro,Blower,PCIe,267,111,40,Model cited,Models/08 FirePro and FireGL/0697 FirePro V8800.blend,Previews/08/697.jpg
+698,FirePro V8750,,FirePro and FireGL,AMD FirePro,Blower,PCIe,267,111,40,Model cited,Models/08 FirePro and FireGL/0698 FirePro V8750.blend,Previews/08/698.jpg
+699,FirePro V8700,,FirePro and FireGL,AMD FirePro,Blower,PCIe,267,111,40,Related or uncertain,Models/08 FirePro and FireGL/0699 FirePro V8700.blend,Previews/08/699.jpg
+700,FirePro V7800,,FirePro and FireGL,AMD FirePro,Blower,PCIe,267,111,40,Model cited,Models/08 FirePro and FireGL/0700 FirePro V7800.blend,Previews/08/700.jpg
+701,FirePro V7750,,FirePro and FireGL,AMD FirePro,Blower,PCIe,267,111,40,Related or uncertain,Models/08 FirePro and FireGL/0701 FirePro V7750.blend,Previews/08/701.jpg
+702,FirePro V7700,,FirePro and FireGL,AMD FirePro,Blower,PCIe,267,111,40,Related or uncertain,Models/08 FirePro and FireGL/0702 FirePro V7700.blend,Previews/08/702.jpg
+703,FirePro V5900,,FirePro and FireGL,AMD FirePro,Blower,PCIe,225,111,19,Model cited,Models/08 FirePro and FireGL/0703 FirePro V5900.blend,Previews/08/703.jpg
+704,FirePro V5800,,FirePro and FireGL,AMD FirePro,Blower,PCIe,225,111,19,Model cited,Models/08 FirePro and FireGL/0704 FirePro V5800.blend,Previews/08/704.jpg
+705,FirePro V5700,,FirePro and FireGL,AMD FirePro,Open,PCIe,225,111,19,Related or uncertain,Models/08 FirePro and FireGL/0705 FirePro V5700.blend,Previews/08/705.jpg
+706,FirePro V4900,,FirePro and FireGL,AMD FirePro,Open,PCIe,225,111,19,Model cited,Models/08 FirePro and FireGL/0706 FirePro V4900.blend,Previews/08/706.jpg
+707,FirePro V4800,,FirePro and FireGL,AMD FirePro,Blower,PCIe,225,111,19,Model cited,Models/08 FirePro and FireGL/0707 FirePro V4800.blend,Previews/08/707.jpg
+708,FirePro V3800,,FirePro and FireGL,AMD FirePro,Open,PCIe,153,65,17,Model cited,Models/08 FirePro and FireGL/0708 FirePro V3800.blend,Previews/08/708.jpg
+709,FirePro V3750,,FirePro and FireGL,AMD FirePro,Blower,PCIe,153,65,17,Model cited,Models/08 FirePro and FireGL/0709 FirePro V3750.blend,Previews/08/709.jpg
+710,FirePro V3700,,FirePro and FireGL,AMD FirePro,Open,PCIe,168,101,19,Model cited,Models/08 FirePro and FireGL/0710 FirePro V3700.blend,Previews/08/710.jpg
+711,FireGL V8650,ATi FireGL V8650,FirePro and FireGL,ATI FireGL,Blower,PCIe,267,111,40,Museum photograph,Models/08 FirePro and FireGL/0711 FireGL V8650.blend,Previews/08/711.jpg
+712,FireGL V8600,,FirePro and FireGL,ATI FireGL,Blower,PCIe,267,111,39,Model cited,Models/08 FirePro and FireGL/0712 FireGL V8600.blend,Previews/08/712.jpg
+713,FireGL V7600,,FirePro and FireGL,ATI FireGL,Blower,PCIe,231,111,39,Model cited,Models/08 FirePro and FireGL/0713 FireGL V7600.blend,Previews/08/713.jpg
+714,FireGL V7350,ATi FireGL V7350,FirePro and FireGL,ATI FireGL,Blower,PCIe,267,111,40,Museum photograph,Models/08 FirePro and FireGL/0714 FireGL V7350.blend,Previews/08/714.jpg
+715,FireGL V7300,,FirePro and FireGL,ATI FireGL,Blower,PCIe,232,111,39,Model cited,Models/08 FirePro and FireGL/0715 FireGL V7300.blend,Previews/08/715.jpg
+716,FireGL V7200,ATi FireGL V7200,FirePro and FireGL,ATI FireGL,Blower,PCIe,267,111,40,Museum photograph,Models/08 FirePro and FireGL/0716 FireGL V7200.blend,Previews/08/716.jpg
+717,FireGL V7100,,FirePro and FireGL,ATI FireGL,Open,PCIe,267,111,26,Model cited,Models/08 FirePro and FireGL/0717 FireGL V7100.blend,Previews/08/717.jpg
+718,FireGL V5600,,FirePro and FireGL,ATI FireGL,Blower,PCIe,267,111,40,Related or uncertain,Models/08 FirePro and FireGL/0718 FireGL V5600.blend,Previews/08/718.jpg
+719,FireGL V5200,,FirePro and FireGL,ATI FireGL,Blower,PCIe,267,111,40,Model cited,Models/08 FirePro and FireGL/0719 FireGL V5200.blend,Previews/08/719.jpg
+720,FireGL V5100,,FirePro and FireGL,ATI FireGL,Open,PCIe,225,111,19,Model cited,Models/08 FirePro and FireGL/0720 FireGL V5100.blend,Previews/08/720.jpg
+721,FireGL V5000,,FirePro and FireGL,ATI FireGL,Blower,PCIe,225,111,19,Related or uncertain,Models/08 FirePro and FireGL/0721 FireGL V5000.blend,Previews/08/721.jpg
+722,FireGL V3600,,FirePro and FireGL,ATI FireGL,Open,PCIe,225,111,19,Model cited,Models/08 FirePro and FireGL/0722 FireGL V3600.blend,Previews/08/722.jpg
+723,FireGL V3400,,FirePro and FireGL,ATI FireGL,Blower,PCIe,225,111,19,Model cited,Models/08 FirePro and FireGL/0723 FireGL V3400.blend,Previews/08/723.jpg
+724,FireGL V3350,,FirePro and FireGL,ATI FireGL,Blower,PCIe,153,65,17,Related or uncertain,Models/08 FirePro and FireGL/0724 FireGL V3350.blend,Previews/08/724.jpg
+725,FireGL V3300,ATi FireGL V3300 (OEM),FirePro and FireGL,ATI FireGL,Open,PCIe,153,65,17,Museum photograph,Models/08 FirePro and FireGL/0725 FireGL V3300.blend,Previews/08/725.jpg
+726,FireGL V3200,,FirePro and FireGL,ATI FireGL,Blower,PCIe,153,65,17,Related or uncertain,Models/08 FirePro and FireGL/0726 FireGL V3200.blend,Previews/08/726.jpg
+727,FireGL V3100,,FirePro and FireGL,ATI FireGL,Blower,PCIe,153,65,17,Related or uncertain,Models/08 FirePro and FireGL/0727 FireGL V3100.blend,Previews/08/727.jpg
+728,FireGL X3-256,,FirePro and FireGL,ATI FireGL,Blower,PCIe,267,111,40,Model cited,Models/08 FirePro and FireGL/0728 FireGL X3-256.blend,Previews/08/728.jpg
+729,FireGL X2-256,,FirePro and FireGL,ATI FireGL,Open,PCIe,267,111,26,Related or uncertain,Models/08 FirePro and FireGL/0729 FireGL X2-256.blend,Previews/08/729.jpg
+730,FireGL X1,ATi FireGL X1,FirePro and FireGL,ATI FireGL,Open,PCIe,267,111,26,Museum photograph,Models/08 FirePro and FireGL/0730 FireGL X1.blend,Previews/08/730.jpg
+731,FireGL Z1,,FirePro and FireGL,ATI FireGL,Blower,PCIe,267,111,40,Related or uncertain,Models/08 FirePro and FireGL/0731 FireGL Z1.blend,Previews/08/731.jpg
+732,Instinct MI455X,,Instinct,Instinct,OAM,OAM,140,102,10,Related or uncertain,Models/09 Instinct/0732 Instinct MI455X.blend,Previews/09/732.jpg
+733,Instinct MI450 Series,,Instinct,Instinct,OAM,OAM,140,102,10,Related or uncertain,Models/09 Instinct/0733 Instinct MI450 Series.blend,Previews/09/733.jpg
+734,Instinct MI355X,,Instinct,Instinct,OAM,OAM,140,102,10,Related or uncertain,Models/09 Instinct/0734 Instinct MI355X.blend,Previews/09/734.jpg
+735,Instinct MI350X,,Instinct,Instinct,OAM,OAM,140,102,10,Related or uncertain,Models/09 Instinct/0735 Instinct MI350X.blend,Previews/09/735.jpg
+736,Instinct MI325X,,Instinct,Instinct,OAM,OAM,140,102,10,Model cited,Models/09 Instinct/0736 Instinct MI325X.blend,Previews/09/736.jpg
+737,Instinct MI300X,,Instinct,Instinct,OAM,OAM,140,102,10,Model cited,Models/09 Instinct/0737 Instinct MI300X.blend,Previews/09/737.jpg
+738,Instinct MI300A,,Instinct,Instinct,OAM,OAM,140,102,10,Related or uncertain,Models/09 Instinct/0738 Instinct MI300A.blend,Previews/09/738.jpg
+739,Instinct MI250X,,Instinct,Instinct,OAM,OAM,140,102,10,Model cited,Models/09 Instinct/0739 Instinct MI250X.blend,Previews/09/739.jpg
+740,Instinct MI250,,Instinct,Instinct,OAM with cooler,OAM,140,102,101,Model cited,Models/09 Instinct/0740 Instinct MI250.blend,Previews/09/740.jpg
+741,Instinct MI210,,Instinct,Instinct,Passive duct,PCIe,267,111,38,Model cited,Models/09 Instinct/0741 Instinct MI210.blend,Previews/09/741.jpg
+742,Instinct MI100,,Instinct,Instinct,Passive duct,PCIe,267,111,38,Model cited,Models/09 Instinct/0742 Instinct MI100.blend,Previews/09/742.jpg
+743,Radeon Instinct MI60,,Instinct,Instinct,Passive duct,PCIe,267,111,38,Model cited,Models/09 Instinct/0743 Radeon Instinct MI60.blend,Previews/09/743.jpg
+744,Radeon Instinct MI50,,Instinct,Instinct,Passive duct,PCIe,267,111,38,Model cited,Models/09 Instinct/0744 Radeon Instinct MI50.blend,Previews/09/744.jpg
+745,Radeon Instinct MI25,,Instinct,Instinct,Passive duct,PCIe,267,111,38,Model cited,Models/09 Instinct/0745 Radeon Instinct MI25.blend,Previews/09/745.jpg
+746,Radeon Instinct MI8,,Instinct,Instinct,Passive duct,PCIe,152,111,38,Model cited,Models/09 Instinct/0746 Radeon Instinct MI8.blend,Previews/09/746.jpg
+747,Radeon Instinct MI6,,Instinct,Instinct,Passive duct,PCIe,168,69,18,Related or uncertain,Models/09 Instinct/0747 Radeon Instinct MI6.blend,Previews/09/747.jpg
+748,Intel Arc B580,,Intel,Intel Arc B-Series,Partner cooler,PCIe,272,115,44,Model cited,Models/10 Intel/0748 Intel Arc B580.blend,Previews/10/748.jpg
+749,Intel Arc B570,GUNNIR,Intel,Intel Arc B-Series,Partner cooler,PCIe,272,115,44,Model cited,Models/10 Intel/0749 Intel Arc B570.blend,Previews/10/749.jpg
+750,Intel Arc A770 16GB,,Intel,Intel Arc A-Series,Partner cooler,PCIe,268.6,98.4,40.81,Model cited,Models/10 Intel/0750 Intel Arc A770 16GB.blend,Previews/10/750.jpg
+751,Intel Arc A770 8GB,,Intel,Intel Arc A-Series,Partner cooler,PCIe,268.6,98.4,40.81,Related or uncertain,Models/10 Intel/0751 Intel Arc A770 8GB.blend,Previews/10/751.jpg
+752,Intel Arc A750,,Intel,Intel Arc A-Series,Partner cooler,PCIe,268.6,98.4,40.81,Model cited,Models/10 Intel/0752 Intel Arc A750.blend,Previews/10/752.jpg
+753,Intel Arc A580,GUNNIR,Intel,Intel Arc A-Series,Partner cooler,PCIe,244,106,40.81,Model cited,Models/10 Intel/0753 Intel Arc A580.blend,Previews/10/753.jpg
+754,Intel Arc A380,,Intel,Intel Arc A-Series,Partner cooler,PCIe,175,106,40.81,Model cited,Models/10 Intel/0754 Intel Arc A380.blend,Previews/10/754.jpg
+755,Intel Arc A310,GUNNIR,Intel,Intel Arc A-Series,Partner cooler,PCIe,153,65,17,Model cited,Models/10 Intel/0755 Intel Arc A310.blend,Previews/10/755.jpg
+756,Arc Pro B70 32GB,SPARKLE,Intel,Intel Arc Pro,Blower,PCIe,242,111,39,Model cited,Models/10 Intel/0756 Arc Pro B70 32GB.blend,Previews/10/756.jpg
+757,Arc Pro B65 Super 32GB,SPARKLE,Intel,Intel Arc Pro,Blower,PCIe,242,111,39,Related or uncertain,Models/10 Intel/0757 Arc Pro B65 Super 32GB.blend,Previews/10/757.jpg
+758,Arc Pro B65 32GB,SPARKLE,Intel,Intel Arc Pro,Blower,PCIe,242,111,39,Model cited,Models/10 Intel/0758 Arc Pro B65 32GB.blend,Previews/10/758.jpg
+759,Arc Pro B60 24GB,SPARKLE,Intel,Intel Arc Pro,Blower,PCIe,242,111,39,Model cited,Models/10 Intel/0759 Arc Pro B60 24GB.blend,Previews/10/759.jpg
+760,Arc Pro B50 16GB,,Intel,Intel Arc Pro,Passive duct,PCIe,168,69,39,Model cited,Models/10 Intel/0760 Arc Pro B50 16GB.blend,Previews/10/760.jpg
+761,Arc Pro A60 12GB,,Intel,Intel Arc Pro,Blower,PCIe,242,111,19,Model cited,Models/10 Intel/0761 Arc Pro A60 12GB.blend,Previews/10/761.jpg
+762,Arc Pro A50 6GB,,Intel,Intel Arc Pro,Blower,PCIe,168,69,39,Model cited,Models/10 Intel/0762 Arc Pro A50 6GB.blend,Previews/10/762.jpg
+763,Arc Pro A40 6GB,,Intel,Intel Arc Pro,Blower,PCIe,168,69,19,Model cited,Models/10 Intel/0763 Arc Pro A40 6GB.blend,Previews/10/763.jpg
+764,Intel Data Center GPU Max 1550,,Intel,Intel AI and Data Centre,OAM,OAM,140,102,10,Related or uncertain,Models/10 Intel/0764 Intel Data Center GPU Max 1550.blend,Previews/10/764.jpg
+765,Intel Data Center GPU Max 1350,,Intel,Intel AI and Data Centre,OAM,OAM,140,102,10,Related or uncertain,Models/10 Intel/0765 Intel Data Center GPU Max 1350.blend,Previews/10/765.jpg
+766,Intel Data Center GPU Max 1100,,Intel,Intel AI and Data Centre,Passive duct,PCIe,267,111,38,Model cited,Models/10 Intel/0766 Intel Data Center GPU Max 1100.blend,Previews/10/766.jpg
+767,Intel Data Center GPU Flex 170,,Intel,Intel AI and Data Centre,Passive duct,PCIe,267,111,38,Related or uncertain,Models/10 Intel/0767 Intel Data Center GPU Flex 170.blend,Previews/10/767.jpg
+768,Intel Data Center GPU Flex 140,,Intel,Intel AI and Data Centre,Passive duct,PCIe,267,111,18,Related or uncertain,Models/10 Intel/0768 Intel Data Center GPU Flex 140.blend,Previews/10/768.jpg
+769,Intel Arctic Sound-M,,Intel,Intel AI and Data Centre,Passive duct,PCIe,267,111,38,Related or uncertain,Models/10 Intel/0769 Intel Arctic Sound-M.blend,Previews/10/769.jpg
+770,Intel Gaudi 3,,Intel,Intel AI and Data Centre,Passive duct,PCIe,267,111,40,Model cited,Models/10 Intel/0770 Intel Gaudi 3.blend,Previews/10/770.jpg
+771,Intel Gaudi 2,,Intel,Intel AI and Data Centre,Passive duct,PCIe,267,111,40,Related or uncertain,Models/10 Intel/0771 Intel Gaudi 2.blend,Previews/10/771.jpg
+772,Intel Gaudi,,Intel,Intel AI and Data Centre,OAM,OAM,140,102,10,Model cited,Models/10 Intel/0772 Intel Gaudi.blend,Previews/10/772.jpg
+773,Intel Iris Xe MAX,GUNNIR,Intel,Older Intel Discrete GPUs,Partner cooler,PCIe,148,69,22,Model cited,Models/10 Intel/0773 Intel Iris Xe MAX.blend,Previews/10/773.jpg
+774,Intel DG1,,Intel,Older Intel Discrete GPUs,Partner cooler,PCIe,153,65,17,Model cited,Models/10 Intel/0774 Intel DG1.blend,Previews/10/774.jpg
+775,Intel i740,Intel i740,Intel,Older Intel Discrete GPUs,Open,AGP,166,99,19,Museum photograph,Models/10 Intel/0775 Intel i740.blend,Previews/10/775.jpg
+776,Intel i752,Gainward,Intel,Older Intel Discrete GPUs,Open,AGP,169,98,16,Model cited,Models/10 Intel/0776 Intel i752.blend,Previews/10/776.jpg
+777,RTX 5090 Laptop,,NVIDIA Mobile,RTX 50 Laptop,Carrier board,BGA,106,105,6,Model cited,Models/11 NVIDIA Mobile/0777 RTX 5090 Laptop.blend,Previews/11/777.jpg
+778,RTX 5080 Laptop,,NVIDIA Mobile,RTX 50 Laptop,Carrier board,BGA,106,105,6,Model cited,Models/11 NVIDIA Mobile/0778 RTX 5080 Laptop.blend,Previews/11/778.jpg
+779,RTX 5070 Ti Laptop,,NVIDIA Mobile,RTX 50 Laptop,Package,BGA,35,35,2.6,Model cited,Models/11 NVIDIA Mobile/0779 RTX 5070 Ti Laptop.blend,Previews/11/779.jpg
+780,RTX 5070 Laptop,,NVIDIA Mobile,RTX 50 Laptop,Package,BGA,35,35,2.6,Related or uncertain,Models/11 NVIDIA Mobile/0780 RTX 5070 Laptop.blend,Previews/11/780.jpg
+781,RTX 5060 Laptop,,NVIDIA Mobile,RTX 50 Laptop,Package,BGA,35,35,2.6,Related or uncertain,Models/11 NVIDIA Mobile/0781 RTX 5060 Laptop.blend,Previews/11/781.jpg
+782,RTX 5050 Laptop,,NVIDIA Mobile,RTX 50 Laptop,Package,BGA,29,29,2.6,Model cited,Models/11 NVIDIA Mobile/0782 RTX 5050 Laptop.blend,Previews/11/782.jpg
+783,RTX 4090 Laptop,,NVIDIA Mobile,RTX 40 Laptop,Package,BGA,45,45,2.6,Model cited,Models/11 NVIDIA Mobile/0783 RTX 4090 Laptop.blend,Previews/11/783.jpg
+784,RTX 4080 Laptop,,NVIDIA Mobile,RTX 40 Laptop,Package,BGA,45,45,2.6,Related or uncertain,Models/11 NVIDIA Mobile/0784 RTX 4080 Laptop.blend,Previews/11/784.jpg
+785,RTX 4070 Laptop,,NVIDIA Mobile,RTX 40 Laptop,Package,BGA,35,35,2.6,Model cited,Models/11 NVIDIA Mobile/0785 RTX 4070 Laptop.blend,Previews/11/785.jpg
+786,RTX 4060 Laptop,,NVIDIA Mobile,RTX 40 Laptop,Package,BGA,35,35,2.6,Related or uncertain,Models/11 NVIDIA Mobile/0786 RTX 4060 Laptop.blend,Previews/11/786.jpg
+787,RTX 4050 Laptop,,NVIDIA Mobile,RTX 40 Laptop,Carrier board,BGA,73,74,5,Model cited,Models/11 NVIDIA Mobile/0787 RTX 4050 Laptop.blend,Previews/11/787.jpg
+788,RTX 3080 Ti Laptop,,NVIDIA Mobile,RTX 30 Laptop,Package,BGA,45,45,2.6,Model cited,Models/11 NVIDIA Mobile/0788 RTX 3080 Ti Laptop.blend,Previews/11/788.jpg
+789,RTX 3080 Laptop,,NVIDIA Mobile,RTX 30 Laptop,Package,BGA,45,45,2.6,Related or uncertain,Models/11 NVIDIA Mobile/0789 RTX 3080 Laptop.blend,Previews/11/789.jpg
+790,RTX 3070 Ti Laptop,,NVIDIA Mobile,RTX 30 Laptop,Package,BGA,35,35,2.6,Model cited,Models/11 NVIDIA Mobile/0790 RTX 3070 Ti Laptop.blend,Previews/11/790.jpg
+791,RTX 3070 Laptop,,NVIDIA Mobile,RTX 30 Laptop,Package,BGA,35,35,2.6,Model cited,Models/11 NVIDIA Mobile/0791 RTX 3070 Laptop.blend,Previews/11/791.jpg
+792,RTX 3060 Laptop,,NVIDIA Mobile,RTX 30 Laptop,Package,BGA,35,35,2.6,Related or uncertain,Models/11 NVIDIA Mobile/0792 RTX 3060 Laptop.blend,Previews/11/792.jpg
+793,RTX 3050 Ti Laptop,,NVIDIA Mobile,RTX 30 Laptop,Package,BGA,29,29,2.6,Model cited,Models/11 NVIDIA Mobile/0793 RTX 3050 Ti Laptop.blend,Previews/11/793.jpg
+794,RTX 3050 Laptop,,NVIDIA Mobile,RTX 30 Laptop,Package,BGA,29,29,2.6,Related or uncertain,Models/11 NVIDIA Mobile/0794 RTX 3050 Laptop.blend,Previews/11/794.jpg
+795,RTX 2050 Laptop,,NVIDIA Mobile,RTX 30 Laptop,Package,BGA,29,29,2.6,Model cited,Models/11 NVIDIA Mobile/0795 RTX 2050 Laptop.blend,Previews/11/795.jpg
+796,RTX 2080 SUPER Laptop,,NVIDIA Mobile,RTX 20 and GTX 16 Laptop,Package,BGA,45,45,2.6,Model cited,Models/11 NVIDIA Mobile/0796 RTX 2080 SUPER Laptop.blend,Previews/11/796.jpg
+797,RTX 2080 Laptop,,NVIDIA Mobile,RTX 20 and GTX 16 Laptop,Package,BGA,45,45,2.6,Related or uncertain,Models/11 NVIDIA Mobile/0797 RTX 2080 Laptop.blend,Previews/11/797.jpg
+798,RTX 2070 SUPER Laptop,,NVIDIA Mobile,RTX 20 and GTX 16 Laptop,Package,BGA,35,35,2.6,Related or uncertain,Models/11 NVIDIA Mobile/0798 RTX 2070 SUPER Laptop.blend,Previews/11/798.jpg
+799,RTX 2070 Laptop,,NVIDIA Mobile,RTX 20 and GTX 16 Laptop,Package,BGA,35,35,2.6,Model cited,Models/11 NVIDIA Mobile/0799 RTX 2070 Laptop.blend,Previews/11/799.jpg
+800,RTX 2060 Laptop,,NVIDIA Mobile,RTX 20 and GTX 16 Laptop,Package,BGA,35,35,2.6,Model cited,Models/11 NVIDIA Mobile/0800 RTX 2060 Laptop.blend,Previews/11/800.jpg
+801,GTX 1660 Ti Laptop,,NVIDIA Mobile,RTX 20 and GTX 16 Laptop,Package,BGA,35,35,2.6,Model cited,Models/11 NVIDIA Mobile/0801 GTX 1660 Ti Laptop.blend,Previews/11/801.jpg
+802,GTX 1650 Ti Laptop,,NVIDIA Mobile,RTX 20 and GTX 16 Laptop,Package,BGA,29,29,2.6,Related or uncertain,Models/11 NVIDIA Mobile/0802 GTX 1650 Ti Laptop.blend,Previews/11/802.jpg
+803,GTX 1650 Laptop,,NVIDIA Mobile,RTX 20 and GTX 16 Laptop,Package,BGA,29,29,2.6,Model cited,Models/11 NVIDIA Mobile/0803 GTX 1650 Laptop.blend,Previews/11/803.jpg
+804,GTX 1080 Laptop,,NVIDIA Mobile,Older GTX Laptop GPUs,Package,BGA,45,45,2.6,Model cited,Models/11 NVIDIA Mobile/0804 GTX 1080 Laptop.blend,Previews/11/804.jpg
+805,GTX 1070 Laptop,,NVIDIA Mobile,Older GTX Laptop GPUs,Package,BGA,35,35,2.6,Model cited,Models/11 NVIDIA Mobile/0805 GTX 1070 Laptop.blend,Previews/11/805.jpg
+806,GTX 1060 Laptop,,NVIDIA Mobile,Older GTX Laptop GPUs,Package,BGA,35,35,2.6,Model cited,Models/11 NVIDIA Mobile/0806 GTX 1060 Laptop.blend,Previews/11/806.jpg
+807,GTX 1050 Ti Laptop,,NVIDIA Mobile,Older GTX Laptop GPUs,Package,BGA,29,29,2.6,Model cited,Models/11 NVIDIA Mobile/0807 GTX 1050 Ti Laptop.blend,Previews/11/807.jpg
+808,GTX 1050 Laptop,,NVIDIA Mobile,Older GTX Laptop GPUs,Package,BGA,29,29,2.6,Model cited,Models/11 NVIDIA Mobile/0808 GTX 1050 Laptop.blend,Previews/11/808.jpg
+809,GTX 980M,,NVIDIA Mobile,Older GTX Laptop GPUs,Package,BGA,35,35,2.6,Model cited,Models/11 NVIDIA Mobile/0809 GTX 980M.blend,Previews/11/809.jpg
+810,GTX 970M,,NVIDIA Mobile,Older GTX Laptop GPUs,Package,BGA,35,35,2.6,Model cited,Models/11 NVIDIA Mobile/0810 GTX 970M.blend,Previews/11/810.jpg
+811,GTX 965M,,NVIDIA Mobile,Older GTX Laptop GPUs,Package,BGA,35,35,2.6,Model cited,Models/11 NVIDIA Mobile/0811 GTX 965M.blend,Previews/11/811.jpg
+812,GTX 960M,,NVIDIA Mobile,Older GTX Laptop GPUs,Package,BGA,35,35,2.6,Model cited,Models/11 NVIDIA Mobile/0812 GTX 960M.blend,Previews/11/812.jpg
+813,GTX 950M,,NVIDIA Mobile,Older GTX Laptop GPUs,Package,BGA,29,29,2.6,Model cited,Models/11 NVIDIA Mobile/0813 GTX 950M.blend,Previews/11/813.jpg
+814,GTX 880M,,NVIDIA Mobile,Older GTX Laptop GPUs,Package,BGA,35,35,2.6,Model cited,Models/11 NVIDIA Mobile/0814 GTX 880M.blend,Previews/11/814.jpg
+815,GTX 870M,,NVIDIA Mobile,Older GTX Laptop GPUs,Package,BGA,35,35,2.6,Model cited,Models/11 NVIDIA Mobile/0815 GTX 870M.blend,Previews/11/815.jpg
+816,GTX 860M,,NVIDIA Mobile,Older GTX Laptop GPUs,Package,BGA,35,35,2.6,Model cited,Models/11 NVIDIA Mobile/0816 GTX 860M.blend,Previews/11/816.jpg
+817,GTX 850M,,NVIDIA Mobile,Older GTX Laptop GPUs,Package,BGA,29,29,2.6,Model cited,Models/11 NVIDIA Mobile/0817 GTX 850M.blend,Previews/11/817.jpg
+818,GTX 780M,,NVIDIA Mobile,Older GTX Laptop GPUs,Package,BGA,35,35,2.6,Related or uncertain,Models/11 NVIDIA Mobile/0818 GTX 780M.blend,Previews/11/818.jpg
+819,GTX 770M,,NVIDIA Mobile,Older GTX Laptop GPUs,Package,BGA,35,35,2.6,Model cited,Models/11 NVIDIA Mobile/0819 GTX 770M.blend,Previews/11/819.jpg
+820,GTX 765M,,NVIDIA Mobile,Older GTX Laptop GPUs,Package,BGA,35,35,2.6,Model cited,Models/11 NVIDIA Mobile/0820 GTX 765M.blend,Previews/11/820.jpg
+821,GTX 760M,,NVIDIA Mobile,Older GTX Laptop GPUs,Package,BGA,35,35,2.6,Model cited,Models/11 NVIDIA Mobile/0821 GTX 760M.blend,Previews/11/821.jpg
+822,GTX 680M,,NVIDIA Mobile,Older GTX Laptop GPUs,Package,BGA,35,35,2.6,Model cited,Models/11 NVIDIA Mobile/0822 GTX 680M.blend,Previews/11/822.jpg
+823,GTX 675MX,,NVIDIA Mobile,Older GTX Laptop GPUs,Package,BGA,35,35,2.6,Model cited,Models/11 NVIDIA Mobile/0823 GTX 675MX.blend,Previews/11/823.jpg
+824,GTX 675M,,NVIDIA Mobile,Older GTX Laptop GPUs,Package,BGA,35,35,2.6,Model cited,Models/11 NVIDIA Mobile/0824 GTX 675M.blend,Previews/11/824.jpg
+825,GTX 670MX,,NVIDIA Mobile,Older GTX Laptop GPUs,Package,BGA,35,35,2.6,Model cited,Models/11 NVIDIA Mobile/0825 GTX 670MX.blend,Previews/11/825.jpg
+826,GTX 670M,,NVIDIA Mobile,Older GTX Laptop GPUs,Package,BGA,35,35,2.6,Related or uncertain,Models/11 NVIDIA Mobile/0826 GTX 670M.blend,Previews/11/826.jpg
+827,GTX 660M,,NVIDIA Mobile,Older GTX Laptop GPUs,Package,BGA,35,35,2.6,Model cited,Models/11 NVIDIA Mobile/0827 GTX 660M.blend,Previews/11/827.jpg
+828,GTX 580M,,NVIDIA Mobile,Older GTX Laptop GPUs,MXM,MXM,105,82,6,Model cited,Models/11 NVIDIA Mobile/0828 GTX 580M.blend,Previews/11/828.jpg
+829,GTX 570M,,NVIDIA Mobile,Older GTX Laptop GPUs,MXM,MXM,105,82,6,Model cited,Models/11 NVIDIA Mobile/0829 GTX 570M.blend,Previews/11/829.jpg
+830,GTX 560M,,NVIDIA Mobile,Older GTX Laptop GPUs,MXM,MXM,105,82,6,Model cited,Models/11 NVIDIA Mobile/0830 GTX 560M.blend,Previews/11/830.jpg
+831,GTX 485M,,NVIDIA Mobile,Older GTX Laptop GPUs,Package,BGA,35,35,2.6,Model cited,Models/11 NVIDIA Mobile/0831 GTX 485M.blend,Previews/11/831.jpg
+832,GTX 480M,,NVIDIA Mobile,Older GTX Laptop GPUs,Package,BGA,35,35,2.6,Related or uncertain,Models/11 NVIDIA Mobile/0832 GTX 480M.blend,Previews/11/832.jpg
+833,GTX 470M,,NVIDIA Mobile,Older GTX Laptop GPUs,Package,BGA,35,35,2.6,Model cited,Models/11 NVIDIA Mobile/0833 GTX 470M.blend,Previews/11/833.jpg
+834,GTX 460M,,NVIDIA Mobile,Older GTX Laptop GPUs,Package,BGA,35,35,2.6,Model cited,Models/11 NVIDIA Mobile/0834 GTX 460M.blend,Previews/11/834.jpg
+835,GTX 285M,,NVIDIA Mobile,Older GTX Laptop GPUs,Package,BGA,35,35,2.6,Related or uncertain,Models/11 NVIDIA Mobile/0835 GTX 285M.blend,Previews/11/835.jpg
+836,GTX 280M,,NVIDIA Mobile,Older GTX Laptop GPUs,Package,BGA,35,35,2.6,Related or uncertain,Models/11 NVIDIA Mobile/0836 GTX 280M.blend,Previews/11/836.jpg
+837,GTX 260M,,NVIDIA Mobile,Older GTX Laptop GPUs,Package,BGA,35,35,2.6,Related or uncertain,Models/11 NVIDIA Mobile/0837 GTX 260M.blend,Previews/11/837.jpg
+838,MX570,,NVIDIA Mobile,NVIDIA MX Series,Package,BGA,23,23,2.6,Model cited,Models/11 NVIDIA Mobile/0838 MX570.blend,Previews/11/838.jpg
+839,MX550,,NVIDIA Mobile,NVIDIA MX Series,Package,BGA,23,23,2.6,Model cited,Models/11 NVIDIA Mobile/0839 MX550.blend,Previews/11/839.jpg
+840,MX450,,NVIDIA Mobile,NVIDIA MX Series,Package,BGA,23,23,2.6,Model cited,Models/11 NVIDIA Mobile/0840 MX450.blend,Previews/11/840.jpg
+841,MX350,,NVIDIA Mobile,NVIDIA MX Series,Package,BGA,23,23,2.6,Model cited,Models/11 NVIDIA Mobile/0841 MX350.blend,Previews/11/841.jpg
+842,MX330,,NVIDIA Mobile,NVIDIA MX Series,Package,BGA,23,23,2.6,Model cited,Models/11 NVIDIA Mobile/0842 MX330.blend,Previews/11/842.jpg
+843,MX250,,NVIDIA Mobile,NVIDIA MX Series,Package,BGA,23,23,2.6,Model cited,Models/11 NVIDIA Mobile/0843 MX250.blend,Previews/11/843.jpg
+844,MX230,,NVIDIA Mobile,NVIDIA MX Series,Package,BGA,23,23,2.6,Model cited,Models/11 NVIDIA Mobile/0844 MX230.blend,Previews/11/844.jpg
+845,MX150,,NVIDIA Mobile,NVIDIA MX Series,Package,BGA,23,23,2.6,Model cited,Models/11 NVIDIA Mobile/0845 MX150.blend,Previews/11/845.jpg
+846,MX130,,NVIDIA Mobile,NVIDIA MX Series,Package,BGA,23,23,2.6,Model cited,Models/11 NVIDIA Mobile/0846 MX130.blend,Previews/11/846.jpg
+847,MX110,,NVIDIA Mobile,NVIDIA MX Series,Package,BGA,23,23,2.6,Model cited,Models/11 NVIDIA Mobile/0847 MX110.blend,Previews/11/847.jpg
+848,940MX,,NVIDIA Mobile,NVIDIA MX Series,Package,BGA,23,23,2.6,Related or uncertain,Models/11 NVIDIA Mobile/0848 940MX.blend,Previews/11/848.jpg
+849,930MX,,NVIDIA Mobile,NVIDIA MX Series,Package,BGA,23,23,2.6,Model cited,Models/11 NVIDIA Mobile/0849 930MX.blend,Previews/11/849.jpg
+850,920MX,,NVIDIA Mobile,NVIDIA MX Series,Package,BGA,23,23,2.6,Model cited,Models/11 NVIDIA Mobile/0850 920MX.blend,Previews/11/850.jpg
+851,RTX PRO 5000 Blackwell Laptop,,NVIDIA Mobile,Professional Laptop GPUs,Package,BGA,45,45,2.6,Related or uncertain,Models/11 NVIDIA Mobile/0851 RTX PRO 5000 Blackwell Laptop.blend,Previews/11/851.jpg
+852,RTX PRO 4000 Blackwell Laptop,,NVIDIA Mobile,Professional Laptop GPUs,Package,BGA,35,35,2.6,Related or uncertain,Models/11 NVIDIA Mobile/0852 RTX PRO 4000 Blackwell Laptop.blend,Previews/11/852.jpg
+853,RTX PRO 3000 Blackwell Laptop,,NVIDIA Mobile,Professional Laptop GPUs,Package,BGA,35,35,2.6,Related or uncertain,Models/11 NVIDIA Mobile/0853 RTX PRO 3000 Blackwell Laptop.blend,Previews/11/853.jpg
+854,RTX PRO 2000 Blackwell Laptop,,NVIDIA Mobile,Professional Laptop GPUs,Package,BGA,35,35,2.6,Related or uncertain,Models/11 NVIDIA Mobile/0854 RTX PRO 2000 Blackwell Laptop.blend,Previews/11/854.jpg
+855,RTX PRO 1000 Blackwell Laptop,,NVIDIA Mobile,Professional Laptop GPUs,Package,BGA,29,29,2.6,Related or uncertain,Models/11 NVIDIA Mobile/0855 RTX PRO 1000 Blackwell Laptop.blend,Previews/11/855.jpg
+856,RTX PRO 500 Blackwell Laptop,,NVIDIA Mobile,Professional Laptop GPUs,Package,BGA,29,29,2.6,Related or uncertain,Models/11 NVIDIA Mobile/0856 RTX PRO 500 Blackwell Laptop.blend,Previews/11/856.jpg
+857,RTX 5000 Ada Laptop,,NVIDIA Mobile,Professional Laptop GPUs,Package,BGA,45,45,2.6,Model cited,Models/11 NVIDIA Mobile/0857 RTX 5000 Ada Laptop.blend,Previews/11/857.jpg
+858,RTX 4000 Ada Laptop,,NVIDIA Mobile,Professional Laptop GPUs,Package,BGA,35,35,2.6,Related or uncertain,Models/11 NVIDIA Mobile/0858 RTX 4000 Ada Laptop.blend,Previews/11/858.jpg
+859,RTX 3500 Ada Laptop,,NVIDIA Mobile,Professional Laptop GPUs,MXM,MXM,105,82,6,Model cited,Models/11 NVIDIA Mobile/0859 RTX 3500 Ada Laptop.blend,Previews/11/859.jpg
+860,RTX 3000 Ada Laptop,,NVIDIA Mobile,Professional Laptop GPUs,Package,BGA,35,35,2.6,Related or uncertain,Models/11 NVIDIA Mobile/0860 RTX 3000 Ada Laptop.blend,Previews/11/860.jpg
+861,RTX 2000 Ada Laptop,,NVIDIA Mobile,Professional Laptop GPUs,Package,BGA,35,35,2.6,Related or uncertain,Models/11 NVIDIA Mobile/0861 RTX 2000 Ada Laptop.blend,Previews/11/861.jpg
+862,RTX 1000 Ada Laptop,,NVIDIA Mobile,Professional Laptop GPUs,Package,BGA,29,29,2.6,Related or uncertain,Models/11 NVIDIA Mobile/0862 RTX 1000 Ada Laptop.blend,Previews/11/862.jpg
+863,RTX 500 Ada Laptop,,NVIDIA Mobile,Professional Laptop GPUs,Package,BGA,29,29,2.6,Related or uncertain,Models/11 NVIDIA Mobile/0863 RTX 500 Ada Laptop.blend,Previews/11/863.jpg
+864,RTX A5500 Laptop,,NVIDIA Mobile,Professional Laptop GPUs,MXM,MXM,105,82,6,Model cited,Models/11 NVIDIA Mobile/0864 RTX A5500 Laptop.blend,Previews/11/864.jpg
+865,RTX A5000 Laptop,,NVIDIA Mobile,Professional Laptop GPUs,MXM,MXM,105,82,6,Model cited,Models/11 NVIDIA Mobile/0865 RTX A5000 Laptop.blend,Previews/11/865.jpg
+866,RTX A4500 Laptop,,NVIDIA Mobile,Professional Laptop GPUs,MXM,MXM,105,82,6,Model cited,Models/11 NVIDIA Mobile/0866 RTX A4500 Laptop.blend,Previews/11/866.jpg
+867,RTX A4000 Laptop,,NVIDIA Mobile,Professional Laptop GPUs,Package,BGA,35,35,2.6,Model cited,Models/11 NVIDIA Mobile/0867 RTX A4000 Laptop.blend,Previews/11/867.jpg
+868,RTX A3000 Laptop,,NVIDIA Mobile,Professional Laptop GPUs,Package,BGA,35,35,2.6,Related or uncertain,Models/11 NVIDIA Mobile/0868 RTX A3000 Laptop.blend,Previews/11/868.jpg
+869,RTX A2000 Laptop,,NVIDIA Mobile,Professional Laptop GPUs,Package,BGA,35,35,2.6,Related or uncertain,Models/11 NVIDIA Mobile/0869 RTX A2000 Laptop.blend,Previews/11/869.jpg
+870,RTX A1000 Laptop,,NVIDIA Mobile,Professional Laptop GPUs,Package,BGA,29,29,2.6,Model cited,Models/11 NVIDIA Mobile/0870 RTX A1000 Laptop.blend,Previews/11/870.jpg
+871,RTX A500 Laptop,,NVIDIA Mobile,Professional Laptop GPUs,MXM,MXM,105,82,6,Model cited,Models/11 NVIDIA Mobile/0871 RTX A500 Laptop.blend,Previews/11/871.jpg
+872,RX 7900M,,AMD Mobile,RX 7000 Mobile,Package,BGA,45,45,2.6,Model cited,Models/12 AMD Mobile/0872 RX 7900M.blend,Previews/12/872.jpg
+873,RX 7800M,,AMD Mobile,RX 7000 Mobile,Package,BGA,45,45,2.6,Model cited,Models/12 AMD Mobile/0873 RX 7800M.blend,Previews/12/873.jpg
+874,RX 7600M XT,,AMD Mobile,RX 7000 Mobile,Package,BGA,35,35,2.6,Related or uncertain,Models/12 AMD Mobile/0874 RX 7600M XT.blend,Previews/12/874.jpg
+875,RX 7600M,,AMD Mobile,RX 7000 Mobile,Package,BGA,35,35,2.6,Model cited,Models/12 AMD Mobile/0875 RX 7600M.blend,Previews/12/875.jpg
+876,RX 7700S,,AMD Mobile,RX 7000 Mobile,Package,BGA,45,45,2.6,Related or uncertain,Models/12 AMD Mobile/0876 RX 7700S.blend,Previews/12/876.jpg
+877,RX 7600S,,AMD Mobile,RX 7000 Mobile,Package,BGA,35,35,2.6,Related or uncertain,Models/12 AMD Mobile/0877 RX 7600S.blend,Previews/12/877.jpg
+878,RX 6850M XT,,AMD Mobile,RX 6000 Mobile,Package,BGA,29,29,2.6,Model cited,Models/12 AMD Mobile/0878 RX 6850M XT.blend,Previews/12/878.jpg
+879,RX 6800M,,AMD Mobile,RX 6000 Mobile,Package,BGA,45,45,2.6,Related or uncertain,Models/12 AMD Mobile/0879 RX 6800M.blend,Previews/12/879.jpg
+880,RX 6700M,,AMD Mobile,RX 6000 Mobile,Package,BGA,45,45,2.6,Related or uncertain,Models/12 AMD Mobile/0880 RX 6700M.blend,Previews/12/880.jpg
+881,RX 6650M XT,,AMD Mobile,RX 6000 Mobile,Package,BGA,29,29,2.6,Model cited,Models/12 AMD Mobile/0881 RX 6650M XT.blend,Previews/12/881.jpg
+882,RX 6650M,,AMD Mobile,RX 6000 Mobile,Package,BGA,29,29,2.6,Related or uncertain,Models/12 AMD Mobile/0882 RX 6650M.blend,Previews/12/882.jpg
+883,RX 6600M,,AMD Mobile,RX 6000 Mobile,Package,BGA,35,35,2.6,Related or uncertain,Models/12 AMD Mobile/0883 RX 6600M.blend,Previews/12/883.jpg
+884,RX 6500M,,AMD Mobile,RX 6000 Mobile,Package,BGA,35,35,2.6,Related or uncertain,Models/12 AMD Mobile/0884 RX 6500M.blend,Previews/12/884.jpg
+885,RX 6300M,,AMD Mobile,RX 6000 Mobile,Package,BGA,35,35,2.6,Related or uncertain,Models/12 AMD Mobile/0885 RX 6300M.blend,Previews/12/885.jpg
+886,RX 6800S,,AMD Mobile,RX 6000 Mobile,Package,BGA,45,45,2.6,Related or uncertain,Models/12 AMD Mobile/0886 RX 6800S.blend,Previews/12/886.jpg
+887,RX 6700S,,AMD Mobile,RX 6000 Mobile,Package,BGA,45,45,2.6,Related or uncertain,Models/12 AMD Mobile/0887 RX 6700S.blend,Previews/12/887.jpg
+888,RX 6600S,,AMD Mobile,RX 6000 Mobile,Package,BGA,35,35,2.6,Related or uncertain,Models/12 AMD Mobile/0888 RX 6600S.blend,Previews/12/888.jpg
+889,RX 5600M,,AMD Mobile,Older AMD Mobile,Package,BGA,35,35,2.6,Model cited,Models/12 AMD Mobile/0889 RX 5600M.blend,Previews/12/889.jpg
+890,RX 5500M,,AMD Mobile,Older AMD Mobile,Package,BGA,45,45,2.6,Model cited,Models/12 AMD Mobile/0890 RX 5500M.blend,Previews/12/890.jpg
+891,RX 5300M,,AMD Mobile,Older AMD Mobile,Package,BGA,35,35,2.6,Related or uncertain,Models/12 AMD Mobile/0891 RX 5300M.blend,Previews/12/891.jpg
+892,RX Vega 56 Mobile,,AMD Mobile,Older AMD Mobile,Package,BGA,35,35,2.6,Related or uncertain,Models/12 AMD Mobile/0892 RX Vega 56 Mobile.blend,Previews/12/892.jpg
+893,RX 580 Mobile,,AMD Mobile,Older AMD Mobile,Package,BGA,45,45,2.6,Related or uncertain,Models/12 AMD Mobile/0893 RX 580 Mobile.blend,Previews/12/893.jpg
+894,RX 570 Mobile,,AMD Mobile,Older AMD Mobile,Package,BGA,35,35,2.6,Related or uncertain,Models/12 AMD Mobile/0894 RX 570 Mobile.blend,Previews/12/894.jpg
+895,RX 560X Mobile,,AMD Mobile,Older AMD Mobile,Package,BGA,35,35,2.6,Related or uncertain,Models/12 AMD Mobile/0895 RX 560X Mobile.blend,Previews/12/895.jpg
+896,RX 560 Mobile,,AMD Mobile,Older AMD Mobile,Package,BGA,35,35,2.6,Related or uncertain,Models/12 AMD Mobile/0896 RX 560 Mobile.blend,Previews/12/896.jpg
+897,RX 550 Mobile,,AMD Mobile,Older AMD Mobile,Package,BGA,29,29,2.6,Model cited,Models/12 AMD Mobile/0897 RX 550 Mobile.blend,Previews/12/897.jpg
+898,R9 M395X,,AMD Mobile,Older AMD Mobile,Package,BGA,45,45,2.6,Related or uncertain,Models/12 AMD Mobile/0898 R9 M395X.blend,Previews/12/898.jpg
+899,R9 M395,,AMD Mobile,Older AMD Mobile,Package,BGA,45,45,2.6,Related or uncertain,Models/12 AMD Mobile/0899 R9 M395.blend,Previews/12/899.jpg
+900,R9 M390X,,AMD Mobile,Older AMD Mobile,Package,BGA,45,45,2.6,Related or uncertain,Models/12 AMD Mobile/0900 R9 M390X.blend,Previews/12/900.jpg
+901,R9 M390,,AMD Mobile,Older AMD Mobile,Package,BGA,45,45,2.6,Related or uncertain,Models/12 AMD Mobile/0901 R9 M390.blend,Previews/12/901.jpg
+902,R9 M380,,AMD Mobile,Older AMD Mobile,Package,BGA,45,45,2.6,Related or uncertain,Models/12 AMD Mobile/0902 R9 M380.blend,Previews/12/902.jpg
+903,R9 M295X,,AMD Mobile,Older AMD Mobile,MXM,MXM,105,82,6,Related or uncertain,Models/12 AMD Mobile/0903 R9 M295X.blend,Previews/12/903.jpg
+904,R9 M290X,,AMD Mobile,Older AMD Mobile,MXM,MXM,105,82,6,Model cited,Models/12 AMD Mobile/0904 R9 M290X.blend,Previews/12/904.jpg
+905,HD 8970M,,AMD Mobile,Older AMD Mobile,Package,BGA,35,35,2.6,Related or uncertain,Models/12 AMD Mobile/0905 HD 8970M.blend,Previews/12/905.jpg
+906,HD 8870M,,AMD Mobile,Older AMD Mobile,Package,BGA,35,35,2.6,Related or uncertain,Models/12 AMD Mobile/0906 HD 8870M.blend,Previews/12/906.jpg
+907,HD 7970M,,AMD Mobile,Older AMD Mobile,MXM,MXM,105,82,6,Model cited,Models/12 AMD Mobile/0907 HD 7970M.blend,Previews/12/907.jpg
+908,HD 7870M,,AMD Mobile,Older AMD Mobile,Package,BGA,35,35,2.6,Related or uncertain,Models/12 AMD Mobile/0908 HD 7870M.blend,Previews/12/908.jpg
+909,HD 6990M,,AMD Mobile,Older AMD Mobile,MXM,MXM,105,82,6,Model cited,Models/12 AMD Mobile/0909 HD 6990M.blend,Previews/12/909.jpg
+910,HD 6970M,,AMD Mobile,Older AMD Mobile,Package,BGA,35,35,2.6,Model cited,Models/12 AMD Mobile/0910 HD 6970M.blend,Previews/12/910.jpg
+911,HD 5870M,,AMD Mobile,Older AMD Mobile,Package,BGA,35,35,2.6,Related or uncertain,Models/12 AMD Mobile/0911 HD 5870M.blend,Previews/12/911.jpg
+912,HD 5850M,,AMD Mobile,Older AMD Mobile,MXM,MXM,105,82,6,Original approximation,Models/12 AMD Mobile/0912 HD 5850M.blend,Previews/12/912.jpg
+913,Intel Arc A770M,,Intel Mobile,Intel Mobile,Package,BGA,45,45,2.6,Model cited,Models/13 Intel Mobile/0913 Intel Arc A770M.blend,Previews/13/913.jpg
+914,Intel Arc A730M,,Intel Mobile,Intel Mobile,Package,BGA,29,29,2.6,Related or uncertain,Models/13 Intel Mobile/0914 Intel Arc A730M.blend,Previews/13/914.jpg
+915,Intel Arc A570M,,Intel Mobile,Intel Mobile,Package,BGA,35,35,2.6,Model cited,Models/13 Intel Mobile/0915 Intel Arc A570M.blend,Previews/13/915.jpg
+916,Intel Arc A550M,,Intel Mobile,Intel Mobile,Package,BGA,29,29,2.6,Related or uncertain,Models/13 Intel Mobile/0916 Intel Arc A550M.blend,Previews/13/916.jpg
+917,Intel Arc A530M,,Intel Mobile,Intel Mobile,Package,BGA,29,29,2.6,Related or uncertain,Models/13 Intel Mobile/0917 Intel Arc A530M.blend,Previews/13/917.jpg
+918,Intel Arc A370M,,Intel Mobile,Intel Mobile,Package,BGA,35,35,2.6,Model cited,Models/13 Intel Mobile/0918 Intel Arc A370M.blend,Previews/13/918.jpg
+919,Intel Arc A350M,,Intel Mobile,Intel Mobile,MXM,MXM,105,82,6,Related or uncertain,Models/13 Intel Mobile/0919 Intel Arc A350M.blend,Previews/13/919.jpg
+920,Intel Arc Pro A60M,,Intel Mobile,Intel Mobile,Package,BGA,35,35,2.6,Model cited,Models/13 Intel Mobile/0920 Intel Arc Pro A60M.blend,Previews/13/920.jpg
+921,Intel Arc Pro A30M,,Intel Mobile,Intel Mobile,Package,BGA,29,29,2.6,Model cited,Models/13 Intel Mobile/0921 Intel Arc Pro A30M.blend,Previews/13/921.jpg
+922,Intel Iris Xe MAX,,Intel Mobile,Intel Mobile,Package,BGA,23,23,2.6,Model cited,Models/13 Intel Mobile/0922 Intel Iris Xe MAX.blend,Previews/13/922.jpg
+923,Voodoo5 6000 — Prototype,,Other Makers,3dfx,Voodoo,AGP,322,99,19,Model cited,Models/14 Other Makers/0923 Voodoo5 6000 - Prototype.blend,Previews/14/923.jpg
+924,Voodoo5 5500,3dfx Voodoo5 5500 AGP,Other Makers,3dfx,Voodoo,AGP,242,99,19,Museum photograph,Models/14 Other Makers/0924 Voodoo5 5500.blend,Previews/14/924.jpg
+925,Voodoo4 4500,3dfx Voodoo4 4500 AGP rev. 3700,Other Makers,3dfx,Open,AGP,175,99,19,Museum photograph,Models/14 Other Makers/0925 Voodoo4 4500.blend,Previews/14/925.jpg
+926,Voodoo3 3500,3dfx Voodoo3 3500 TV,Other Makers,3dfx,Open,AGP,175,99,19,Museum photograph,Models/14 Other Makers/0926 Voodoo3 3500.blend,Previews/14/926.jpg
+927,Voodoo3 3000,3dfx Voodoo3 3000 AGP rev. C1,Other Makers,3dfx,Open,AGP,175,99,19,Museum photograph,Models/14 Other Makers/0927 Voodoo3 3000.blend,Previews/14/927.jpg
+928,Voodoo3 2000,3dfx Voodoo3 2000 AGP rev. C2,Other Makers,3dfx,Open,AGP,175,99,19,Museum photograph,Models/14 Other Makers/0928 Voodoo3 2000.blend,Previews/14/928.jpg
+929,Voodoo Banshee,Creative 3D Blaster Banshee CT 6750,Other Makers,3dfx,Open,AGP,175,99,19,Museum photograph,Models/14 Other Makers/0929 Voodoo Banshee.blend,Previews/14/929.jpg
+930,Voodoo2,Diamond Monster 3D II 12MB,Other Makers,3dfx,Multi-chip,PCI,205,99,19,Museum photograph,Models/14 Other Makers/0930 Voodoo2.blend,Previews/14/930.jpg
+931,Voodoo Rush,InnoVision 3DXRush,Other Makers,3dfx,Multi-chip,PCI,205,99,19,Museum photograph,Models/14 Other Makers/0931 Voodoo Rush.blend,Previews/14/931.jpg
+932,Voodoo Graphics,Diamond Monster 3D rev. B,Other Makers,3dfx,Multi-chip,PCI,205,99,19,Museum photograph,Models/14 Other Makers/0932 Voodoo Graphics.blend,Previews/14/932.jpg
+933,Matrox LUMA A380,,Other Makers,Matrox,Blower,PCIe,166,68,17,Related or uncertain,Models/14 Other Makers/0933 Matrox LUMA A380.blend,Previews/14/933.jpg
+934,Matrox LUMA A310,,Other Makers,Matrox,Open,PCIe,166,68,17,Model cited,Models/14 Other Makers/0934 Matrox LUMA A310.blend,Previews/14/934.jpg
+935,Matrox LUMA A310F,,Other Makers,Matrox,Blower,PCIe,166,68,17,Model cited,Models/14 Other Makers/0935 Matrox LUMA A310F.blend,Previews/14/935.jpg
+936,Matrox LUMA Pro A380 Quad,,Other Makers,Matrox,Blower,PCIe,166,68,17,Related or uncertain,Models/14 Other Makers/0936 Matrox LUMA Pro A380 Quad.blend,Previews/14/936.jpg
+937,Matrox D1480,,Other Makers,Matrox,Blower,PCIe,166,68,17,Model cited,Models/14 Other Makers/0937 Matrox D1480.blend,Previews/14/937.jpg
+938,Matrox D1450,,Other Makers,Matrox,Blower,PCIe,166,68,17,Related or uncertain,Models/14 Other Makers/0938 Matrox D1450.blend,Previews/14/938.jpg
+939,Matrox C680,,Other Makers,Matrox,Open,PCIe,166,68,17,Model cited,Models/14 Other Makers/0939 Matrox C680.blend,Previews/14/939.jpg
+940,Matrox C420,,Other Makers,Matrox,Open,PCIe,166,68,17,Model cited,Models/14 Other Makers/0940 Matrox C420.blend,Previews/14/940.jpg
+941,Matrox M9188,,Other Makers,Matrox,Open,PCIe,166,68,17,Model cited,Models/14 Other Makers/0941 Matrox M9188.blend,Previews/14/941.jpg
+942,Matrox M9148,,Other Makers,Matrox,Open,PCIe,166,68,17,Model cited,Models/14 Other Makers/0942 Matrox M9148.blend,Previews/14/942.jpg
+943,Matrox M9128,,Other Makers,Matrox,Open,PCIe,166,68,17,Model cited,Models/14 Other Makers/0943 Matrox M9128.blend,Previews/14/943.jpg
+944,Matrox M9120,,Other Makers,Matrox,Open,PCIe,166,68,17,Model cited,Models/14 Other Makers/0944 Matrox M9120.blend,Previews/14/944.jpg
+945,Matrox M9140,,Other Makers,Matrox,Open,PCIe,166,68,17,Model cited,Models/14 Other Makers/0945 Matrox M9140.blend,Previews/14/945.jpg
+946,Matrox Parhelia,Matrox Parhelia AGP 8X,Other Makers,Matrox,Open,AGP,195,99,19,Museum photograph,Models/14 Other Makers/0946 Matrox Parhelia.blend,Previews/14/946.jpg
+947,Matrox P750,,Other Makers,Matrox,Open,AGP,195,99,19,Model cited,Models/14 Other Makers/0947 Matrox P750.blend,Previews/14/947.jpg
+948,Matrox P650,Matrox Millennium P650,Other Makers,Matrox,Open,AGP,195,99,19,Museum photograph,Models/14 Other Makers/0948 Matrox P650.blend,Previews/14/948.jpg
+949,Matrox Millennium G550,,Other Makers,Matrox,Open,AGP,195,99,19,Model cited,Models/14 Other Makers/0949 Matrox Millennium G550.blend,Previews/14/949.jpg
+950,Matrox Millennium G450,Matrox Millennium G450 DH 16 MB,Other Makers,Matrox,Open,AGP,195,99,19,Museum photograph,Models/14 Other Makers/0950 Matrox Millennium G450.blend,Previews/14/950.jpg
+951,Matrox Millennium G400 MAX,Matrox Millennium G400 MAX,Other Makers,Matrox,Open,AGP,195,99,19,Museum photograph,Models/14 Other Makers/0951 Matrox Millennium G400 MAX.blend,Previews/14/951.jpg
+952,Matrox Millennium G400,Matrox Millennium G400 16 MB,Other Makers,Matrox,Open,AGP,195,99,19,Museum photograph,Models/14 Other Makers/0952 Matrox Millennium G400.blend,Previews/14/952.jpg
+953,Matrox Millennium G200,Matrox Millennium G200,Other Makers,Matrox,Open,AGP,195,99,19,Museum photograph,Models/14 Other Makers/0953 Matrox Millennium G200.blend,Previews/14/953.jpg
+954,Matrox Mystique,Matrox Mystique 220,Other Makers,Matrox,Open,PCI,195,99,19,Museum photograph,Models/14 Other Makers/0954 Matrox Mystique.blend,Previews/14/954.jpg
+955,Matrox Millennium II,Matrox Millennium II + Rainbow Runner Studio,Other Makers,Matrox,Open,PCI,195,99,19,Museum photograph,Models/14 Other Makers/0955 Matrox Millennium II.blend,Previews/14/955.jpg
+956,Matrox Millennium,Matrox Millennium,Other Makers,Matrox,Open,PCI,195,99,19,Museum photograph,Models/14 Other Makers/0956 Matrox Millennium.blend,Previews/14/956.jpg
+957,S3 Chrome 540 GTX,,Other Makers,S3 Graphics,Open,PCIe,195,99,19,Related or uncertain,Models/14 Other Makers/0957 S3 Chrome 540 GTX.blend,Previews/14/957.jpg
+958,S3 Chrome 530 GT,,Other Makers,S3 Graphics,Open,PCIe,195,99,19,Related or uncertain,Models/14 Other Makers/0958 S3 Chrome 530 GT.blend,Previews/14/958.jpg
+959,S3 Chrome 440 GTX,,Other Makers,S3 Graphics,Open,PCIe,195,99,19,Related or uncertain,Models/14 Other Makers/0959 S3 Chrome 440 GTX.blend,Previews/14/959.jpg
+960,S3 Chrome 430 GT,,Other Makers,S3 Graphics,Open,PCIe,195,99,19,Related or uncertain,Models/14 Other Makers/0960 S3 Chrome 430 GT.blend,Previews/14/960.jpg
+961,S3 Chrome S27,,Other Makers,S3 Graphics,Open,PCIe,195,99,19,Model cited,Models/14 Other Makers/0961 S3 Chrome S27.blend,Previews/14/961.jpg
+962,S3 Chrome S25,S3 Chrome S25,Other Makers,S3 Graphics,Open,PCIe,195,99,19,Museum photograph,Models/14 Other Makers/0962 S3 Chrome S25.blend,Previews/14/962.jpg
+963,S3 DeltaChrome S8,,Other Makers,S3 Graphics,Open,AGP,195,99,19,Model cited,Models/14 Other Makers/0963 S3 DeltaChrome S8.blend,Previews/14/963.jpg
+964,S3 DeltaChrome S4,,Other Makers,S3 Graphics,Open,AGP,158,98,18,Related or uncertain,Models/14 Other Makers/0964 S3 DeltaChrome S4.blend,Previews/14/964.jpg
+965,S3 Savage2000,,Other Makers,S3 Graphics,Open,AGP,195,99,19,Model cited,Models/14 Other Makers/0965 S3 Savage2000.blend,Previews/14/965.jpg
+966,S3 Savage4,InnoVision Savage4 Extreme (16 MB),Other Makers,S3 Graphics,Open,AGP,195,99,19,Museum photograph,Models/14 Other Makers/0966 S3 Savage4.blend,Previews/14/966.jpg
+967,S3 Savage3D,S3 Savage 3D,Other Makers,S3 Graphics,Open,AGP,195,99,19,Museum photograph,Models/14 Other Makers/0967 S3 Savage3D.blend,Previews/14/967.jpg
+968,S3 ViRGE GX2,Gainward ViRGE GX2,Other Makers,S3 Graphics,Open,AGP,195,99,19,Museum photograph,Models/14 Other Makers/0968 S3 ViRGE GX2.blend,Previews/14/968.jpg
+969,S3 ViRGE DX,,Other Makers,S3 Graphics,Open,PCI,156,99,19,Model cited,Models/14 Other Makers/0969 S3 ViRGE DX.blend,Previews/14/969.jpg
+970,S3 ViRGE VX,Miro ViRGE VX,Other Makers,S3 Graphics,Open,PCI,156,99,19,Museum photograph,Models/14 Other Makers/0970 S3 ViRGE VX.blend,Previews/14/970.jpg
+971,S3 ViRGE,ExpertColor ViRGE 325,Other Makers,S3 Graphics,Open,PCI,156,99,19,Museum photograph,Models/14 Other Makers/0971 S3 ViRGE.blend,Previews/14/971.jpg
+972,S3 Trio64,S3 Trio64,Other Makers,S3 Graphics,Open,PCI,156,99,19,Museum photograph,Models/14 Other Makers/0972 S3 Trio64.blend,Previews/14/972.jpg
+973,S3 Trio32,Diamond Trio32,Other Makers,S3 Graphics,Open,PCI,156,99,19,Museum photograph,Models/14 Other Makers/0973 S3 Trio32.blend,Previews/14/973.jpg
+974,PowerVR Kyro II,Hercules Kyro II,Other Makers,PowerVR,Open,AGP,156,99,19,Museum photograph,Models/14 Other Makers/0974 PowerVR Kyro II.blend,Previews/14/974.jpg
+975,PowerVR Kyro,Hercules Kyro,Other Makers,PowerVR,Open,AGP,156,99,19,Museum photograph,Models/14 Other Makers/0975 PowerVR Kyro.blend,Previews/14/975.jpg
+976,PowerVR Neon 250,,Other Makers,PowerVR,Open,AGP,156,99,19,Model cited,Models/14 Other Makers/0976 PowerVR Neon 250.blend,Previews/14/976.jpg
+977,PowerVR PCX2,Matrox m3D,Other Makers,PowerVR,Open,PCI,129,76,12,Related or uncertain,Models/14 Other Makers/0977 PowerVR PCX2.blend,Previews/14/977.jpg
+978,PowerVR PCX1,,Other Makers,PowerVR,Open,PCI,156,99,19,Model cited,Models/14 Other Makers/0978 PowerVR PCX1.blend,Previews/14/978.jpg
+979,XGI Volari Duo V8 Ultra,,Other Makers,SiS and XGI,Multi-chip,AGP,277,99,19,Model cited,Models/14 Other Makers/0979 XGI Volari Duo V8 Ultra.blend,Previews/14/979.jpg
+980,XGI Volari V8 Ultra,,Other Makers,SiS and XGI,Open,AGP,195,99,19,Related or uncertain,Models/14 Other Makers/0980 XGI Volari V8 Ultra.blend,Previews/14/980.jpg
+981,XGI Volari V8,,Other Makers,SiS and XGI,Open,AGP,195,99,19,Model cited,Models/14 Other Makers/0981 XGI Volari V8.blend,Previews/14/981.jpg
+982,XGI Volari V5 Ultra,,Other Makers,SiS and XGI,Open,AGP,177,98,20,Related or uncertain,Models/14 Other Makers/0982 XGI Volari V5 Ultra.blend,Previews/14/982.jpg
+983,XGI Volari V5,,Other Makers,SiS and XGI,Open,AGP,195,99,19,Model cited,Models/14 Other Makers/0983 XGI Volari V5.blend,Previews/14/983.jpg
+984,XGI Volari V3,,Other Makers,SiS and XGI,Open,AGP,195,99,19,Model cited,Models/14 Other Makers/0984 XGI Volari V3.blend,Previews/14/984.jpg
+985,SiS Xabre 600,,Other Makers,SiS and XGI,Open,AGP,195,99,19,Model cited,Models/14 Other Makers/0985 SiS Xabre 600.blend,Previews/14/985.jpg
+986,SiS Xabre 400,,Other Makers,SiS and XGI,Open,AGP,195,99,19,Model cited,Models/14 Other Makers/0986 SiS Xabre 400.blend,Previews/14/986.jpg
+987,SiS Xabre 200,,Other Makers,SiS and XGI,Open,AGP,156,99,19,Model cited,Models/14 Other Makers/0987 SiS Xabre 200.blend,Previews/14/987.jpg
+988,SiS Xabre 80,,Other Makers,SiS and XGI,Open,AGP,156,99,19,Related or uncertain,Models/14 Other Makers/0988 SiS Xabre 80.blend,Previews/14/988.jpg
+989,SiS 315,,Other Makers,SiS and XGI,Open,AGP,156,99,19,Model cited,Models/14 Other Makers/0989 SiS 315.blend,Previews/14/989.jpg
+990,SiS 305,,Other Makers,SiS and XGI,Open,AGP,156,99,19,Model cited,Models/14 Other Makers/0990 SiS 305.blend,Previews/14/990.jpg
+991,SiS 300,,Other Makers,SiS and XGI,Open,AGP,156,99,19,Model cited,Models/14 Other Makers/0991 SiS 300.blend,Previews/14/991.jpg
+992,SiS 6326,SiS 6326,Other Makers,SiS and XGI,Open,PCI,156,99,19,Museum photograph,Models/14 Other Makers/0992 SiS 6326.blend,Previews/14/992.jpg
+993,MTT S4000,,Other Makers,Moore Threads,Passive duct,PCIe,267,111,38,Related or uncertain,Models/14 Other Makers/0993 MTT S4000.blend,Previews/14/993.jpg
+994,MTT S3000,,Other Makers,Moore Threads,Passive duct,PCIe,267,111,38,Model cited,Models/14 Other Makers/0994 MTT S3000.blend,Previews/14/994.jpg
+995,MTT S80,,Other Makers,Moore Threads,Partner cooler,PCIe,285,112,41,Model cited,Models/14 Other Makers/0995 MTT S80.blend,Previews/14/995.jpg
+996,MTT S70,,Other Makers,Moore Threads,Partner cooler,PCIe,285,112,41,Model cited,Models/14 Other Makers/0996 MTT S70.blend,Previews/14/996.jpg
+997,MTT S60,,Other Makers,Moore Threads,Blower,PCIe,267,112,39,Model cited,Models/14 Other Makers/0997 MTT S60.blend,Previews/14/997.jpg
+998,MTT S50,,Other Makers,Moore Threads,Blower,PCIe,267,112,39,Model cited,Models/14 Other Makers/0998 MTT S50.blend,Previews/14/998.jpg
+999,MTT S30,,Other Makers,Moore Threads,Open,PCIe,153,65,17,Model cited,Models/14 Other Makers/0999 MTT S30.blend,Previews/14/999.jpg
+1000,Innosilicon Fantasy One Type A,,Other Makers,Other Chinese GPUs,Partner cooler,PCIe,244,114,40,Related or uncertain,Models/14 Other Makers/1000 Innosilicon Fantasy One Type A.blend,Previews/14/1000.jpg
+1001,Innosilicon Fantasy One Type B,,Other Makers,Other Chinese GPUs,Partner cooler,PCIe,297,114,41,Related or uncertain,Models/14 Other Makers/1001 Innosilicon Fantasy One Type B.blend,Previews/14/1001.jpg
+1002,Innosilicon Fantasy Two,,Other Makers,Other Chinese GPUs,Open,PCIe,153,65,17,Related or uncertain,Models/14 Other Makers/1002 Innosilicon Fantasy Two.blend,Previews/14/1002.jpg
+1003,Biren BR100,,Other Makers,Other Chinese GPUs,OAM,OAM,140,102,10,Related or uncertain,Models/14 Other Makers/1003 Biren BR100.blend,Previews/14/1003.jpg
+1004,Biren BR104,,Other Makers,Other Chinese GPUs,Package,BGA,58,68,3.1,Model cited,Models/14 Other Makers/1004 Biren BR104.blend,Previews/14/1004.jpg
+1005,MetaX C500,,Other Makers,Other Chinese GPUs,Passive duct,PCIe,267,111,38,Model cited,Models/14 Other Makers/1005 MetaX C500.blend,Previews/14/1005.jpg
+1006,MetaX C550,,Other Makers,Other Chinese GPUs,Passive duct,PCIe,267,111,38,Related or uncertain,Models/14 Other Makers/1006 MetaX C550.blend,Previews/14/1006.jpg
+1007,Jingjia Micro JM9231,,Other Makers,Other Chinese GPUs,Partner cooler,PCIe,170,105,37,Related or uncertain,Models/14 Other Makers/1007 Jingjia Micro JM9231.blend,Previews/14/1007.jpg
+1008,Jingjia Micro JM9271,,Other Makers,Other Chinese GPUs,Partner cooler,PCIe,170,105,37,Related or uncertain,Models/14 Other Makers/1008 Jingjia Micro JM9271.blend,Previews/14/1008.jpg
+1009,Jingjia Micro JM7200,,Other Makers,Other Chinese GPUs,Open,PCIe,135,67,19,Related or uncertain,Models/14 Other Makers/1009 Jingjia Micro JM7200.blend,Previews/14/1009.jpg
+1010,Jingjia Micro JM5400,,Other Makers,Other Chinese GPUs,Package,BGA,35,35,2.6,Related or uncertain,Models/14 Other Makers/1010 Jingjia Micro JM5400.blend,Previews/14/1010.jpg
+1011,EVGA GeForce RTX 3080 FTW3 Ultra Gaming 10G-P5-3897,EVGA,Partner editions,RTX 30 Series,Partner cooler,PCIe,300,136.75,55,Model cited,Models/15 Partner editions/1011 EVGA GeForce RTX 3080 FTW3 Ultra Gaming 10G-P5-3897.blend,Previews/15/1011.jpg
+1012,EVGA GeForce RTX 3090 FTW3 Ultra 24G-P5-3987,EVGA,Partner editions,RTX 30 Series,Partner cooler,PCIe,300,136.75,55,Model cited,Models/15 Partner editions/1012 EVGA GeForce RTX 3090 FTW3 Ultra 24G-P5-3987.blend,Previews/15/1012.jpg
+1013,EVGA GeForce RTX 3070 XC3 Ultra,EVGA,Partner editions,RTX 30 Series,Partner cooler,PCIe,285.37,111.15,44,Model cited,Models/15 Partner editions/1013 EVGA GeForce RTX 3070 XC3 Ultra.blend,Previews/15/1013.jpg
+1014,EVGA GeForce GTX 1080 Ti FTW3 Gaming,EVGA,Partner editions,GTX 10 Series,Partner cooler,PCIe,299.72,142.69,40,Model cited,Models/15 Partner editions/1014 EVGA GeForce GTX 1080 Ti FTW3 Gaming.blend,Previews/15/1014.jpg
+1015,MSI RTX 5090 SUPRIM SOC 32G,MSI,Partner editions,RTX 50 Series,Partner cooler,PCIe,359,150,76,Model cited,Models/15 Partner editions/1015 MSI RTX 5090 SUPRIM SOC 32G.blend,Previews/15/1015.jpg
+1016,MSI GeForce RTX 5070 Ti GAMING TRIO OC,MSI,Partner editions,RTX 50 Series,Partner cooler,PCIe,338,140,50,Model cited,Models/15 Partner editions/1016 MSI GeForce RTX 5070 Ti GAMING TRIO OC.blend,Previews/15/1016.jpg
+1017,MSI RTX 4090 GAMING X TRIO 24G,MSI,Partner editions,RTX 40 Series,Partner cooler,PCIe,337,140,77,Model cited,Models/15 Partner editions/1017 MSI RTX 4090 GAMING X TRIO 24G.blend,Previews/15/1017.jpg
+1018,Sapphire NITRO+ RX 7900 XTX Vapor-X,Sapphire,Partner editions,RX 7000 Series,Partner cooler,PCIe,320,135.75,71.6,Model cited,Models/15 Partner editions/1018 Sapphire NITRO+ RX 7900 XTX Vapor-X.blend,Previews/15/1018.jpg
+1019,ASUS ROG Strix RTX 4090 OC black,ASUS,Partner editions,RTX 40 Series,Partner cooler,PCIe,357.6,149.3,70.1,Model cited,Models/15 Partner editions/1019 ASUS ROG Strix RTX 4090 OC black.blend,Previews/15/1019.jpg
+1020,PowerColor Red Devil RX 7900 XT,PowerColor,Partner editions,RX 7000 Series,Partner cooler,PCIe,338,135,73,Model cited,Models/15 Partner editions/1020 PowerColor Red Devil RX 7900 XT.blend,Previews/15/1020.jpg
+1021,Gigabyte AORUS RTX 5090 Master 32G,Gigabyte,Partner editions,RTX 50 Series,Partner cooler,PCIe,360,150,75,Model cited,Models/15 Partner editions/1021 Gigabyte AORUS RTX 5090 Master 32G.blend,Previews/15/1021.jpg
+1022,ZOTAC Gaming RTX 5080 SOLID CORE OC,ZOTAC,Partner editions,RTX 50 Series,Partner cooler,PCIe,303.5,115.8,55.7,Model cited,Models/15 Partner editions/1022 ZOTAC Gaming RTX 5080 SOLID CORE OC.blend,Previews/15/1022.jpg
+1023,ASRock Intel Arc A770 Phantom Gaming 16GB,ASRock,Partner editions,Intel Arc A-Series,Partner cooler,PCIe,305,131,56,Model cited,Models/15 Partner editions/1023 ASRock Intel Arc A770 Phantom Gaming 16GB.blend,Previews/15/1023.jpg
+1024,XFX Mercury AMD Radeon RX 9070 XT OC black,XFX,Partner editions,RX 9000 Series,Partner cooler,PCIe,360,155,72,Model cited,Models/15 Partner editions/1024 XFX Mercury AMD Radeon RX 9070 XT OC black.blend,Previews/15/1024.jpg
+1025,EVGA RTX 3080 XC3 Ultra 10G,EVGA,Partner editions,RTX 30 Series,Partner cooler,PCIe,285.37,111.15,44,Model cited,Models/15 Partner editions/1025 EVGA RTX 3080 XC3 Ultra 10G.blend,Previews/15/1025.jpg
+1026,MSI RTX 4090 SUPRIM X CLASSIC 24G,MSI,Partner editions,RTX 40 Series,Partner cooler,PCIe,336,142,78,Model cited,Models/15 Partner editions/1026 MSI RTX 4090 SUPRIM X CLASSIC 24G.blend,Previews/15/1026.jpg
+1027,ASUS Dual RTX 4070 OC black,ASUS,Partner editions,RTX 40 Series,Partner cooler,PCIe,267.01,133.94,51.13,Model cited,Models/15 Partner editions/1027 ASUS Dual RTX 4070 OC black.blend,Previews/15/1027.jpg
+1028,MSI RTX 3070 GAMING X TRIO 8G,MSI,Partner editions,RTX 30 Series,Partner cooler,PCIe,323,140,56,Model cited,Models/15 Partner editions/1028 MSI RTX 3070 GAMING X TRIO 8G.blend,Previews/15/1028.jpg
+1029,MSI RTX 3090 GAMING X TRIO 24G,MSI,Partner editions,RTX 30 Series,Partner cooler,PCIe,323,140,56,Model cited,Models/15 Partner editions/1029 MSI RTX 3090 GAMING X TRIO 24G.blend,Previews/15/1029.jpg
+1030,EVGA GTX 980 Ti Classified ACX 2.0+,EVGA,Partner editions,GTX 900 Series,Partner cooler,PCIe,279,151,42,Model cited,Models/15 Partner editions/1030 EVGA GTX 980 Ti Classified ACX 20+.blend,Previews/15/1030.jpg
+1121,Matrox Millennium (Long PCB),Matrox,Partner editions,Matrox,Open,PCI,195,99,19,Museum photograph,Models/15 Partner editions/1121 Matrox Millennium Long PCB.blend,Previews/15/1121.jpg
+1134,Diamond Monster 3D rev. E,Diamond,Partner editions,3dfx,Multi-chip,PCI,205,99,19,Museum photograph,Models/15 Partner editions/1134 Diamond Monster 3D rev E.blend,Previews/15/1134.jpg
+1137,Orchid Righteous 3D,Orchid,Partner editions,3dfx,Multi-chip,PCI,205,99,19,Museum photograph,Models/15 Partner editions/1137 Orchid Righteous 3D.blend,Previews/15/1137.jpg
+1142,OEM Voodoo Graphics,OEM,Partner editions,3dfx,Multi-chip,PCI,205,99,19,Museum photograph,Models/15 Partner editions/1142 OEM Voodoo Graphics.blend,Previews/15/1142.jpg
+1143,Yakumo Voodoo Graphics,Yakumo,Partner editions,3dfx,Multi-chip,PCI,205,99,19,Museum photograph,Models/15 Partner editions/1143 Yakumo Voodoo Graphics.blend,Previews/15/1143.jpg
+1149,HIS Arcade 3Dfx V2,HIS,Partner editions,3dfx,Multi-chip,PCI,205,99,19,Museum photograph,Models/15 Partner editions/1149 HIS Arcade 3Dfx V2.blend,Previews/15/1149.jpg
+1150,Creative CT6670,Creative,Partner editions,3dfx,Multi-chip,PCI,205,99,19,Museum photograph,Models/15 Partner editions/1150 Creative CT6670.blend,Previews/15/1150.jpg
+1152,Gainward Dragon 3000,Gainward,Partner editions,3dfx,Multi-chip,PCI,205,99,19,Museum photograph,Models/15 Partner editions/1152 Gainward Dragon 3000.blend,Previews/15/1152.jpg
+1153,PowerColor EvilKing,PowerColor,Partner editions,3dfx,Multi-chip,PCI,205,99,19,Museum photograph,Models/15 Partner editions/1153 PowerColor EvilKing.blend,Previews/15/1153.jpg
+1155,A-Trend Helios 3D II,A-Trend,Partner editions,3dfx,Multi-chip,PCI,205,99,19,Museum photograph,Models/15 Partner editions/1155 A-Trend Helios 3D II.blend,Previews/15/1155.jpg
+1156,Skywell Magic 3D II,Skywell,Partner editions,3dfx,Multi-chip,PCI,205,99,19,Museum photograph,Models/15 Partner editions/1156 Skywell Magic 3D II.blend,Previews/15/1156.jpg
+1157,Skywell Magic 3D II (black PCB),Skywell,Partner editions,3dfx,Multi-chip,PCI,205,99,19,Museum photograph,Models/15 Partner editions/1157 Skywell Magic 3D II black PCB.blend,Previews/15/1157.jpg
+1160,Diamond Monster 3D II 8MB,Diamond,Partner editions,3dfx,Multi-chip,PCI,205,99,19,Museum photograph,Models/15 Partner editions/1160 Diamond Monster 3D II 8MB.blend,Previews/15/1160.jpg
+1164,Orchid Righteous 3D II,Orchid,Partner editions,3dfx,Multi-chip,PCI,205,99,19,Museum photograph,Models/15 Partner editions/1164 Orchid Righteous 3D II.blend,Previews/15/1164.jpg
+1166,Diamond Riva 128 (Low Profile),Diamond,Partner editions,Original GeForce and RIVA,Open,PCI,163,99,19,Museum photograph,Models/15 Partner editions/1166 Diamond Riva 128 Low Profile.blend,Previews/15/1166.jpg
+1167,Yakumo Rush,Yakumo,Partner editions,3dfx,Multi-chip,PCI,205,99,19,Museum photograph,Models/15 Partner editions/1167 Yakumo Rush.blend,Previews/15/1167.jpg
+1168,Hercules Stingray 128 3D,Hercules,Partner editions,3dfx,Multi-chip,PCI,205,99,19,Museum photograph,Models/15 Partner editions/1168 Hercules Stingray 128 3D.blend,Previews/15/1168.jpg
+1174,Creative 3D Blaster Banshee CT 6760,Creative,Partner editions,3dfx,Open,AGP,175,99,19,Museum photograph,Models/15 Partner editions/1174 Creative 3D Blaster Banshee CT 6760.blend,Previews/15/1174.jpg
+1175,ManLi Banshee,ManLi,Partner editions,3dfx,Open,AGP,175,99,19,Museum photograph,Models/15 Partner editions/1175 ManLi Banshee.blend,Previews/15/1175.jpg
+1176,A-Trend Helios 3D Banshee,A-Trend,Partner editions,3dfx,Open,AGP,175,99,19,Museum photograph,Models/15 Partner editions/1176 A-Trend Helios 3D Banshee.blend,Previews/15/1176.jpg
+1181,InnoVision Mighty Banshee,InnoVision,Partner editions,3dfx,Open,AGP,175,99,19,Museum photograph,Models/15 Partner editions/1181 InnoVision Mighty Banshee.blend,Previews/15/1181.jpg
+1183,Matrox Millennium G200 (SGR),Matrox,Partner editions,Matrox,Open,AGP,195,99,19,Museum photograph,Models/15 Partner editions/1183 Matrox Millennium G200 SGR.blend,Previews/15/1183.jpg
+1193,STB Riva TNT PCI,STB,Partner editions,Original GeForce and RIVA,Open,PCI,163,99,19,Museum photograph,Models/15 Partner editions/1193 STB Riva TNT PCI.blend,Previews/15/1193.jpg
+1204,ATi Rage 128 pro AIW,ATi,Partner editions,ATI Rage Series,Open,AGP,175,99,19,Museum photograph,Models/15 Partner editions/1204 ATi Rage 128 pro AIW.blend,Previews/15/1204.jpg
+1205,ATi Rage 128 Pro MAC (16 MB),ATi,Partner editions,ATI Rage Series,Open,AGP,175,99,19,Museum photograph,Models/15 Partner editions/1205 ATi Rage 128 Pro MAC 16 MB.blend,Previews/15/1205.jpg
+1212,Asus Riva TNT2 VIVO,Asus,Partner editions,Original GeForce and RIVA,Open,AGP,163,99,19,Museum photograph,Models/15 Partner editions/1212 Asus Riva TNT2 VIVO.blend,Previews/15/1212.jpg
+1214,"Diamond Savage4 LT (8 MB, 32-bit)",Diamond,Partner editions,S3 Graphics,Open,AGP,195,99,19,Museum photograph,Models/15 Partner editions/1214 Diamond Savage4 LT 8 MB 32-bit.blend,Previews/15/1214.jpg
+1222,3dfx Voodoo3 2000 PCI SDR,3dfx,Partner editions,3dfx,Open,PCI,175,99,19,Museum photograph,Models/15 Partner editions/1222 3dfx Voodoo3 2000 PCI SDR.blend,Previews/15/1222.jpg
+1229,3dfx Voodoo3 3000 PCI SDR,3dfx,Partner editions,3dfx,Open,PCI,175,99,19,Museum photograph,Models/15 Partner editions/1229 3dfx Voodoo3 3000 PCI SDR.blend,Previews/15/1229.jpg
+1232,Compaq Voodoo3 3500 TV-OUT,Compaq,Partner editions,3dfx,Open,AGP,175,99,19,Museum photograph,Models/15 Partner editions/1232 Compaq Voodoo3 3500 TV-OUT.blend,Previews/15/1232.jpg
+1240,Manli GeForce2 GTS 64 MB,Manli,Partner editions,GeForce 2 Series,Open,AGP,163,99,19,Museum photograph,Models/15 Partner editions/1240 Manli GeForce2 GTS 64 MB.blend,Previews/15/1240.jpg
+1243,nVidia GeForce2 MX MAC,nVidia,Partner editions,GeForce 2 Series,Open,AGP,163,99,19,Museum photograph,Models/15 Partner editions/1243 nVidia GeForce2 MX MAC.blend,Previews/15/1243.jpg
+1246,Matrox Millennium G450 DH 32 MB,Matrox,Partner editions,Matrox,Open,AGP,195,99,19,Museum photograph,Models/15 Partner editions/1246 Matrox Millennium G450 DH 32 MB.blend,Previews/15/1246.jpg
+1250,ATi Radeon 256 DDR VIVO,ATi,Partner editions,Original Radeon Series,Open,AGP,175,99,19,Museum photograph,Models/15 Partner editions/1250 ATi Radeon 256 DDR VIVO.blend,Previews/15/1250.jpg
+1252,ATi Radeon 256 SDR TV,ATi,Partner editions,Original Radeon Series,Open,AGP,175,99,19,Museum photograph,Models/15 Partner editions/1252 ATi Radeon 256 SDR TV.blend,Previews/15/1252.jpg
+1256,3dfx Voodoo4 4500 PCI,3dfx,Partner editions,3dfx,Open,PCI,175,99,19,Museum photograph,Models/15 Partner editions/1256 3dfx Voodoo4 4500 PCI.blend,Previews/15/1256.jpg
+1261,3dfx Voodoo5 5500 PCI,3dfx,Partner editions,3dfx,Voodoo,PCI,242,99,19,Museum photograph,Models/15 Partner editions/1261 3dfx Voodoo5 5500 PCI.blend,Previews/15/1261.jpg
+1263,Hercules GeForce2 MX400 32 MB,Hercules,Partner editions,GeForce 2 Series,Open,AGP,163,99,19,Museum photograph,Models/15 Partner editions/1263 Hercules GeForce2 MX400 32 MB.blend,Previews/15/1263.jpg
+1268,Gainward GeForce3 Ti 200 128 MB,Gainward,Partner editions,GeForce 3 Series,Open,AGP,187,99,19,Museum photograph,Models/15 Partner editions/1268 Gainward GeForce3 Ti 200 128 MB.blend,Previews/15/1268.jpg
+1272,Hercules Kyro PCI,Hercules,Partner editions,PowerVR,Open,PCI,156,99,19,Museum photograph,Models/15 Partner editions/1272 Hercules Kyro PCI.blend,Previews/15/1272.jpg
+1277,ATi Radeon 7500,ATi,Partner editions,Original Radeon Series,Open,AGP,175,99,19,Museum photograph,Models/15 Partner editions/1277 ATi Radeon 7500.blend,Previews/15/1277.jpg
+1281,ATi FireGL X1-256,ATi,Partner editions,ATI FireGL,Open,PCIe,267,111,26,Museum photograph,Models/15 Partner editions/1281 ATi FireGL X1-256.blend,Previews/15/1281.jpg
+1284,Medion GeForce4 MX460,Medion,Partner editions,GeForce 4 Series,Open,AGP,187,99,19,Museum photograph,Models/15 Partner editions/1284 Medion GeForce4 MX460.blend,Previews/15/1284.jpg
+1287,Prolink GeForce4 Ti 4200 128 MB,Prolink,Partner editions,GeForce 4 Series,Open,AGP,187,99,19,Museum photograph,Models/15 Partner editions/1287 Prolink GeForce4 Ti 4200 128 MB.blend,Previews/15/1287.jpg
+1288,MSI GeForce4 Ti 4200 8x,MSI,Partner editions,GeForce 4 Series,Open,AGP,187,99,19,Museum photograph,Models/15 Partner editions/1288 MSI GeForce4 Ti 4200 8x.blend,Previews/15/1288.jpg
+1289,Gainward GeForce4 Ti 4200 8x 128 MB,Gainward,Partner editions,GeForce 4 Series,Open,AGP,187,99,19,Museum photograph,Models/15 Partner editions/1289 Gainward GeForce4 Ti 4200 8x 128 MB.blend,Previews/15/1289.jpg
+1291,MSI GeForce4 Ti 4600,MSI,Partner editions,GeForce 4 Series,Open,AGP,187,99,19,Museum photograph,Models/15 Partner editions/1291 MSI GeForce4 Ti 4600.blend,Previews/15/1291.jpg
+1313,Asus GeForce 6600 AGP,Asus,Partner editions,GeForce 6 Series,Open,AGP,187,99,19,Museum photograph,Models/15 Partner editions/1313 Asus GeForce 6600 AGP.blend,Previews/15/1313.jpg
+1319,Leadtek GeForce 6800 GT PCI-E,Leadtek,Partner editions,GeForce 6 Series,Open,PCIe,226,99,19,Museum photograph,Models/15 Partner editions/1319 Leadtek GeForce 6800 GT PCI-E.blend,Previews/15/1319.jpg
+1338,Gainward GeForce 6800 GS AGP (NV41),Gainward,Partner editions,GeForce 6 Series,Open,AGP,187,99,19,Museum photograph,Models/15 Partner editions/1338 Gainward GeForce 6800 GS AGP NV41.blend,Previews/15/1338.jpg
+1340,Gainward GeForce 7800 GT 512 MB,Gainward,Partner editions,GeForce 7 Series,Open,PCIe,226,99,19,Museum photograph,Models/15 Partner editions/1340 Gainward GeForce 7800 GT 512 MB.blend,Previews/15/1340.jpg
+1350,Asus Radeon X800 GTO (256 MB GDDR3),Asus,Partner editions,Radeon X Series,Open,PCIe,208,99,19,Museum photograph,Models/15 Partner editions/1350 Asus Radeon X800 GTO 256 MB GDDR3.blend,Previews/15/1350.jpg
+1370,MSI GeForce 8800 GTS 320,MSI,Partner editions,GeForce 8 Series,Blower,PCIe,267,111,40,Museum photograph,Models/15 Partner editions/1370 MSI GeForce 8800 GTS 320.blend,Previews/15/1370.jpg
+1372,EVGA GeForce 8800 GTS 640 112sp,EVGA,Partner editions,GeForce 8 Series,Open,PCIe,267,111,26,Museum photograph,Models/15 Partner editions/1372 EVGA GeForce 8800 GTS 640 112sp.blend,Previews/15/1372.jpg
+1373,Foxconn GeForce 8800 GTX OC,Foxconn,Partner editions,GeForce 8 Series,Blower,PCIe,267,111,40,Museum photograph,Models/15 Partner editions/1373 Foxconn GeForce 8800 GTX OC.blend,Previews/15/1373.jpg
+1379,Gigabyte Radeon HD 2600 XT GDDR3,Gigabyte,Partner editions,Radeon HD 2000 Series,Open,PCIe,208,99,19,Museum photograph,Models/15 Partner editions/1379 Gigabyte Radeon HD 2600 XT GDDR3.blend,Previews/15/1379.jpg
+1383,Sapphire Radeon HD 3850,Sapphire,Partner editions,Radeon HD 3000 Series,Blower,PCIe,208,99,19,Museum photograph,Models/15 Partner editions/1383 Sapphire Radeon HD 3850.blend,Previews/15/1383.jpg
+1391,Gigabyte GeForce GTX 260 216sp,Gigabyte,Partner editions,GeForce 200 Series,Blower,PCIe,267,111,40,Museum photograph,Models/15 Partner editions/1391 Gigabyte GeForce GTX 260 216sp.blend,Previews/15/1391.jpg
+1392,Zotac GeForce GTX 260 216sp OC,Zotac,Partner editions,GeForce 200 Series,Blower,PCIe,267,111,40,Museum photograph,Models/15 Partner editions/1392 Zotac GeForce GTX 260 216sp OC.blend,Previews/15/1392.jpg
+1393,HP GeForce GTX 260 OEM (1.8 GB),HP,Partner editions,GeForce 200 Series,Blower,PCIe,267,111,40,Museum photograph,Models/15 Partner editions/1393 HP GeForce GTX 260 OEM 18 GB.blend,Previews/15/1393.jpg
+1395,Sapphire Radeon HD 3850 AGP,Sapphire,Partner editions,Radeon HD 3000 Series,Open,AGP,208,99,19,Museum photograph,Models/15 Partner editions/1395 Sapphire Radeon HD 3850 AGP.blend,Previews/15/1395.jpg
+1402,Asus Radeon HD 4870 512MB,Asus,Partner editions,Radeon HD 4000 Series,Open,PCIe,235,109,26,Museum photograph,Models/15 Partner editions/1402 Asus Radeon HD 4870 512MB.blend,Previews/15/1402.jpg
+1410,Sapphire Radeon HD 4890 OC,Sapphire,Partner editions,Radeon HD 4000 Series,Blower,PCIe,235,109,39,Museum photograph,Models/15 Partner editions/1410 Sapphire Radeon HD 4890 OC.blend,Previews/15/1410.jpg
+1417,HP GeForce GTX 460 OEM (2 GB),HP,Partner editions,GTX 400 Series,Blower,PCIe,205,107,37,Museum photograph,Models/15 Partner editions/1417 HP GeForce GTX 460 OEM 2 GB.blend,Previews/15/1417.jpg
+1423,Gigabyte GeForce GTX 580 OC,Gigabyte,Partner editions,GTX 500 Series,Partner cooler,PCIe,267,111,40,Museum photograph,Models/15 Partner editions/1423 Gigabyte GeForce GTX 580 OC.blend,Previews/15/1423.jpg
+2001,ASUS P5E3 Deluxe,ASUS,Motherboards,ATX · LGA775,Motherboard,LGA775,244,305,1.6,Reference study,Models/16 Motherboards/ASUS P5E3 Deluxe.blend,Previews/2001.png
+2002,ASUS P5E3 Premium,ASUS,Motherboards,ATX · LGA775,Motherboard,LGA775,244,305,1.6,Reference study,Models/16 Motherboards/ASUS P5E3 Premium.blend,Previews/2002.png
+2003,ASUS P5E3 PRO,ASUS,Motherboards,ATX · LGA775,Motherboard,LGA775,244,305,1.6,Reference study,Models/16 Motherboards/ASUS P5E3 PRO.blend,Previews/2003.png
+2004,ASUS P5E3 WS Professional,ASUS,Motherboards,ATX · LGA775,Motherboard,LGA775,244,305,1.6,Reference study,Models/16 Motherboards/ASUS P5E3 WS Professional.blend,Previews/2004.png
+2005,ASUS P5G41T-M LX,ASUS,Motherboards,Micro ATX · LGA775,Motherboard,LGA775,201,244,1.6,Reference study,Models/16 Motherboards/ASUS P5G41T-M LX.blend,Previews/2005.png
+2006,ASUS P5G41T-M LX3,ASUS,Motherboards,Micro ATX · LGA775,Motherboard,LGA775,188,244,1.6,Reference study,Models/16 Motherboards/ASUS P5G41T-M LX3.blend,Previews/2006.png
+2007,ASUS P5Q3 Deluxe WiFi-AP n,ASUS,Motherboards,ATX · LGA775,Motherboard,LGA775,244,305,1.6,Reference study,Models/16 Motherboards/ASUS P5Q3 Deluxe WiFi-AP n.blend,Previews/2007.png
+2008,ASUS P5Q3,ASUS,Motherboards,ATX · LGA775,Motherboard,LGA775,244,305,1.6,Reference study,Models/16 Motherboards/ASUS P5Q3.blend,Previews/2008.png
+2009,ASUS Rampage Extreme,ASUS,Motherboards,ATX · LGA775,Motherboard,LGA775,244,305,1.6,Reference study,Models/16 Motherboards/ASUS Rampage Extreme.blend,Previews/2009.png
+2010,ASUS Striker II Extreme,ASUS,Motherboards,ATX · LGA775,Motherboard,LGA775,244,305,1.6,Reference study,Models/16 Motherboards/ASUS Striker II Extreme.blend,Previews/2010.png
+2011,ASUS Striker II NSE,ASUS,Motherboards,ATX · LGA775,Motherboard,LGA775,244,305,1.6,Reference study,Models/16 Motherboards/ASUS Striker II NSE.blend,Previews/2011.png
