@@ -1,0 +1,29 @@
+CARDROOM  /  PC COMPONENTS 1.0
+
+Extract the whole ZIP. On 64-bit Windows, open Cardroom.exe with the Microsoft Edge WebView2 Runtime installed. You can also open Play.html in a recent version of Chrome or Edge with WebGL 2 enabled. Keep the cards and thumbs folders beside the app. Viewing works offline without Blender.
+
+Pick a model
+
+Press C and search by name, brand, series or ID. Choose Partner editions to browse 85 additional designs, or Motherboards for the 11 ASUS boards. Use the stars to save favourites.
+
+Click a model and point at a spot on the mat. Turn the wheel to rotate it, then click to set it down. Enter places it in the centre. Esc cancels the swap. The desk holds one component at a time.
+
+Move it on the desk
+
+Left drag a model to slide it. Right drag on it to turn it. Drag the empty desk to look around. Scroll to zoom. Arrows move the component, Q and E turn it, and R centres the component and camera. The box button clears the desk.
+
+Inspect it
+
+Double-click the model or press Space. Left drag turns it in any direction, right drag pans and scrolling zooms towards the pointer. Try Front, Back, Ports and Edge. Arrows rotate and Q and E roll the model. Space or Esc returns it to its desk pose.
+
+Click Download .blend to open the selected Blender file from GitHub in your browser. This step needs an internet connection. For the complete collection and source, visit https://github.com/randint000/pc-components
+
+F flips the model. S starts or stops the fans on models with separate rotors. L changes the lighting. H hides or shows the interface. The question mark opens the controls guide. The top right icons control lighting, sound, fullscreen and help.
+
+The viewer saves favourites, last model and position, lighting and sound locally when browser storage is available. Browser and Windows profiles are separate. Moving the folder may affect access to saved preferences.
+
+About the models
+
+The 1,095 graphics models include cards, chips, mobile modules and compute hardware. The 11 motherboards show their PCB dimensions. Dimensions and surface finishes are approximate, some families share parts, and large assemblies scale down to fit the mat. Use these for visual inspection only. The viewer does not simulate performance or mounting clearances.
+
+See CREDITS.md, LICENSE, licenses/CC-BY-4.0.txt and the bundled dependency notices for terms and attribution.
