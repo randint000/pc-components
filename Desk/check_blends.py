@@ -22,6 +22,10 @@ for path, row in sorted(models.items()):
         assert all(im.source=='VIEWER' and not im.filepath and not im.packed_file for im in bpy.data.images),path
         socket = row['bus'].removeprefix('LGA')
         contacts = f"LGA{socket} formed gold spring contacts · {socket}"
+        if socket in ("AM3", "AM3+"):
+            positions = 941 if socket == "AM3" else 942
+            contacts = f"{socket} recessed contacts · {positions}"
+            assert len(sc.objects[contacts].data.vertices) == positions * 16, path
         assert len(sc.objects) > 500 and contacts in sc.objects, path
         assert not any(t.use_module for t in bpy.data.texts)
         bpy.ops.wm.read_factory_settings(use_empty=True)

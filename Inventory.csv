@@ -1298,3 +1298,92 @@ i,name,variant,group,family,style,bus,l,h,t,basis,path,preview
 2202,ASUS H97M-E,ASUS,Motherboards,Micro ATX · LGA1150,Motherboard,LGA1150,198,244,1.6,Reference study,Models/16 Motherboards/ASUS H97M-E.blend,Previews/2202.png
 2203,ASUS B85M-G,ASUS,Motherboards,Micro ATX · LGA1150,Motherboard,LGA1150,193,234,1.6,Reference study,Models/16 Motherboards/ASUS B85M-G.blend,Previews/2203.png
 2204,ASUS B85M-E,ASUS,Motherboards,Micro ATX · LGA1150,Motherboard,LGA1150,213,244,1.6,Reference study,Models/16 Motherboards/ASUS B85M-E.blend,Previews/2204.png
+2205,ASUS B85-PRO GAMER,ASUS,Motherboards,ATX · LGA1150,Motherboard,LGA1150,228,305,1.6,Reference study,Models/16 Motherboards/ASUS B85-PRO GAMER.blend,Previews/2205.png
+2206,ASUS H81M-K,ASUS,Motherboards,Micro ATX · LGA1150,Motherboard,LGA1150,175,226,1.6,Reference study,Models/16 Motherboards/ASUS H81M-K.blend,Previews/2206.png
+2207,ASUS H81M-A,ASUS,Motherboards,Micro ATX · LGA1150,Motherboard,LGA1150,175,226,1.6,Reference study,Models/16 Motherboards/ASUS H81M-A.blend,Previews/2207.png
+2208,ASUS H81M-E,ASUS,Motherboards,Micro ATX · LGA1150,Motherboard,LGA1150,175,226,1.6,Reference study,Models/16 Motherboards/ASUS H81M-E.blend,Previews/2208.png
+2209,ASUS H81M-PLUS,ASUS,Motherboards,Micro ATX · LGA1150,Motherboard,LGA1150,183,244,1.6,Reference study,Models/16 Motherboards/ASUS H81M-PLUS.blend,Previews/2209.png
+2210,ASUS Maximus VI Extreme,ASUS,Motherboards,ATX · LGA1150,Motherboard,LGA1150,244,305,1.6,Reference study,Models/16 Motherboards/ASUS Maximus VI Extreme.blend,Previews/2210.png
+2211,ASUS Maximus VI Formula,ASUS,Motherboards,ATX · LGA1150,Motherboard,LGA1150,244,305,1.6,Reference study,Models/16 Motherboards/ASUS Maximus VI Formula.blend,Previews/2211.png
+2212,ASUS Maximus VI Hero,ASUS,Motherboards,ATX · LGA1150,Motherboard,LGA1150,244,305,1.6,Reference study,Models/16 Motherboards/ASUS Maximus VI Hero.blend,Previews/2212.png
+2213,ASUS Maximus VI Gene,ASUS,Motherboards,Micro ATX · LGA1150,Motherboard,LGA1150,244,244,1.6,Reference study,Models/16 Motherboards/ASUS Maximus VI Gene.blend,Previews/2213.png
+2214,ASUS Maximus VI Impact,ASUS,Motherboards,Mini ITX · LGA1150,Motherboard,LGA1150,170,170,1.6,Reference study,Models/16 Motherboards/ASUS Maximus VI Impact.blend,Previews/2214.png
+2215,ASUS Maximus VII Hero,ASUS,Motherboards,ATX · LGA1150,Motherboard,LGA1150,244,305,1.6,Reference study,Models/16 Motherboards/ASUS Maximus VII Hero.blend,Previews/2215.png
+2216,ASUS Maximus VII Formula,ASUS,Motherboards,ATX · LGA1150,Motherboard,LGA1150,244,305,1.6,Reference study,Models/16 Motherboards/ASUS Maximus VII Formula.blend,Previews/2216.png
+2217,ASUS Maximus VII Gene,ASUS,Motherboards,Micro ATX · LGA1150,Motherboard,LGA1150,244,244,1.6,Reference study,Models/16 Motherboards/ASUS Maximus VII Gene.blend,Previews/2217.png
+2218,ASUS Maximus VII Ranger,ASUS,Motherboards,ATX · LGA1150,Motherboard,LGA1150,244,305,1.6,Reference study,Models/16 Motherboards/ASUS Maximus VII Ranger.blend,Previews/2218.png
+2219,ASUS Maximus VII Impact,ASUS,Motherboards,Mini ITX · LGA1150,Motherboard,LGA1150,170,170,1.6,Reference study,Models/16 Motherboards/ASUS Maximus VII Impact.blend,Previews/2219.png
+2220,ASUS Sabertooth Z87,ASUS,Motherboards,ATX · LGA1150,Motherboard,LGA1150,244,305,1.6,Reference study,Models/16 Motherboards/ASUS Sabertooth Z87.blend,Previews/2220.png
+2221,ASUS Sabertooth Z97 Mark 1,ASUS,Motherboards,ATX · LGA1150,Motherboard,LGA1150,244,305,1.6,Reference study,Models/16 Motherboards/ASUS Sabertooth Z97 Mark 1.blend,Previews/2221.png
+2222,ASUS Sabertooth Z97 Mark 2,ASUS,Motherboards,ATX · LGA1150,Motherboard,LGA1150,244,305,1.6,Reference study,Models/16 Motherboards/ASUS Sabertooth Z97 Mark 2.blend,Previews/2222.png
+2223,ASUS Gryphon Z87,ASUS,Motherboards,Micro ATX · LGA1150,Motherboard,LGA1150,244,244,1.6,Reference study,Models/16 Motherboards/ASUS Gryphon Z87.blend,Previews/2223.png
+2224,ASUS Gryphon Z97,ASUS,Motherboards,Micro ATX · LGA1150,Motherboard,LGA1150,244,244,1.6,Reference study,Models/16 Motherboards/ASUS Gryphon Z97.blend,Previews/2224.png
+2225,Gigabyte GA-Z87X-UD3H,Gigabyte,Motherboards,ATX · LGA1150,Motherboard,LGA1150,244,305,1.6,Reference study,Models/16 Motherboards/Gigabyte GA-Z87X-UD3H.blend,Previews/2225.png
+2226,Gigabyte GA-Z87X-UD4H,Gigabyte,Motherboards,ATX · LGA1150,Motherboard,LGA1150,244,305,1.6,Reference study,Models/16 Motherboards/Gigabyte GA-Z87X-UD4H.blend,Previews/2226.png
+2227,Gigabyte GA-Z87X-UD5H,Gigabyte,Motherboards,ATX · LGA1150,Motherboard,LGA1150,244,305,1.6,Reference study,Models/16 Motherboards/Gigabyte GA-Z87X-UD5H.blend,Previews/2227.png
+2228,Gigabyte GA-Z87X-OC,Gigabyte,Motherboards,ATX · LGA1150,Motherboard,LGA1150,244,305,1.6,Reference study,Models/16 Motherboards/Gigabyte GA-Z87X-OC.blend,Previews/2228.png
+2229,Gigabyte GA-Z87X-OC Force,Gigabyte,Motherboards,E-ATX · LGA1150,Motherboard,LGA1150,264,305,1.6,Reference study,Models/16 Motherboards/Gigabyte GA-Z87X-OC Force.blend,Previews/2229.png
+2230,Gigabyte GA-Z97X-UD3H,Gigabyte,Motherboards,ATX · LGA1150,Motherboard,LGA1150,225,305,1.6,Reference study,Models/16 Motherboards/Gigabyte GA-Z97X-UD3H.blend,Previews/2230.png
+2231,Gigabyte GA-Z97X-UD5H,Gigabyte,Motherboards,ATX · LGA1150,Motherboard,LGA1150,244,305,1.6,Reference study,Models/16 Motherboards/Gigabyte GA-Z97X-UD5H.blend,Previews/2231.png
+2232,Gigabyte GA-Z97X-UD7 TH,Gigabyte,Motherboards,ATX · LGA1150,Motherboard,LGA1150,244,305,1.6,Reference study,Models/16 Motherboards/Gigabyte GA-Z97X-UD7 TH.blend,Previews/2232.png
+2233,Gigabyte GA-Z97X-Gaming 3,Gigabyte,Motherboards,ATX · LGA1150,Motherboard,LGA1150,225,305,1.6,Reference study,Models/16 Motherboards/Gigabyte GA-Z97X-Gaming 3.blend,Previews/2233.png
+2234,Gigabyte GA-Z97X-Gaming 5,Gigabyte,Motherboards,ATX · LGA1150,Motherboard,LGA1150,225,305,1.6,Reference study,Models/16 Motherboards/Gigabyte GA-Z97X-Gaming 5.blend,Previews/2234.png
+2235,Gigabyte GA-Z97X-Gaming 7,Gigabyte,Motherboards,ATX · LGA1150,Motherboard,LGA1150,244,305,1.6,Reference study,Models/16 Motherboards/Gigabyte GA-Z97X-Gaming 7.blend,Previews/2235.png
+2236,Gigabyte GA-Z97X-Gaming G1,Gigabyte,Motherboards,ATX · LGA1150,Motherboard,LGA1150,244,305,1.6,Reference study,Models/16 Motherboards/Gigabyte GA-Z97X-Gaming G1.blend,Previews/2236.png
+2237,Gigabyte GA-Z97X-SOC,Gigabyte,Motherboards,ATX · LGA1150,Motherboard,LGA1150,244,305,1.6,Reference study,Models/16 Motherboards/Gigabyte GA-Z97X-SOC.blend,Previews/2237.png
+2238,Gigabyte GA-Z97X-SOC Force,Gigabyte,Motherboards,ATX · LGA1150,Motherboard,LGA1150,244,305,1.6,Reference study,Models/16 Motherboards/Gigabyte GA-Z97X-SOC Force.blend,Previews/2238.png
+2239,Gigabyte GA-H97-D3H,Gigabyte,Motherboards,ATX · LGA1150,Motherboard,LGA1150,214,305,1.6,Reference study,Models/16 Motherboards/Gigabyte GA-H97-D3H.blend,Previews/2239.png
+2240,Gigabyte GA-H97M-D3H,Gigabyte,Motherboards,Micro ATX · LGA1150,Motherboard,LGA1150,225,244,1.6,Reference study,Models/16 Motherboards/Gigabyte GA-H97M-D3H.blend,Previews/2240.png
+2241,Gigabyte GA-B85M-D3H,Gigabyte,Motherboards,Micro ATX · LGA1150,Motherboard,LGA1150,225,244,1.6,Reference study,Models/16 Motherboards/Gigabyte GA-B85M-D3H.blend,Previews/2241.png
+2242,Gigabyte GA-B85-HD3,Gigabyte,Motherboards,ATX · LGA1150,Motherboard,LGA1150,225,305,1.6,Reference study,Models/16 Motherboards/Gigabyte GA-B85-HD3.blend,Previews/2242.png
+2243,Gigabyte GA-H81M-S2H,Gigabyte,Motherboards,Micro ATX · LGA1150,Motherboard,LGA1150,174,226,1.6,Reference study,Models/16 Motherboards/Gigabyte GA-H81M-S2H.blend,Previews/2243.png
+2244,MSI Z87-G41 PC Mate,MSI,Motherboards,ATX · LGA1150,Motherboard,LGA1150,220,305,1.6,Reference study,Models/16 Motherboards/MSI Z87-G41 PC Mate.blend,Previews/2244.png
+2245,MSI Z87-G43,MSI,Motherboards,ATX · LGA1150,Motherboard,LGA1150,244,305,1.6,Reference study,Models/16 Motherboards/MSI Z87-G43.blend,Previews/2245.png
+2246,MSI Z87-G45 Gaming,MSI,Motherboards,ATX · LGA1150,Motherboard,LGA1150,244,305,1.6,Reference study,Models/16 Motherboards/MSI Z87-G45 Gaming.blend,Previews/2246.png
+2247,MSI Z87-GD65 Gaming,MSI,Motherboards,ATX · LGA1150,Motherboard,LGA1150,244,304,1.6,Reference study,Models/16 Motherboards/MSI Z87-GD65 Gaming.blend,Previews/2247.png
+2248,MSI Z87 MPOWER,MSI,Motherboards,ATX · LGA1150,Motherboard,LGA1150,244,305,1.6,Reference study,Models/16 Motherboards/MSI Z87 MPOWER.blend,Previews/2248.png
+2249,MSI Z87 XPOWER,MSI,Motherboards,XL-ATX · LGA1150,Motherboard,LGA1150,264,345,1.6,Reference study,Models/16 Motherboards/MSI Z87 XPOWER.blend,Previews/2249.png
+2250,MSI Z97 PC Mate,MSI,Motherboards,ATX · LGA1150,Motherboard,LGA1150,220,305,1.6,Reference study,Models/16 Motherboards/MSI Z97 PC Mate.blend,Previews/2250.png
+2251,MSI Z97 Gaming 3,MSI,Motherboards,ATX · LGA1150,Motherboard,LGA1150,244,305,1.6,Reference study,Models/16 Motherboards/MSI Z97 Gaming 3.blend,Previews/2251.png
+2252,MSI Z97 Gaming 5,MSI,Motherboards,ATX · LGA1150,Motherboard,LGA1150,244,305,1.6,Reference study,Models/16 Motherboards/MSI Z97 Gaming 5.blend,Previews/2252.png
+2253,MSI Z97 Gaming 7,MSI,Motherboards,ATX · LGA1150,Motherboard,LGA1150,244,305,1.6,Reference study,Models/16 Motherboards/MSI Z97 Gaming 7.blend,Previews/2253.png
+2254,MSI Z97 Gaming 9 AC,MSI,Motherboards,ATX · LGA1150,Motherboard,LGA1150,244,305,1.6,Reference study,Models/16 Motherboards/MSI Z97 Gaming 9 AC.blend,Previews/2254.png
+2255,MSI Z97 MPOWER,MSI,Motherboards,ATX · LGA1150,Motherboard,LGA1150,244,305,1.6,Reference study,Models/16 Motherboards/MSI Z97 MPOWER.blend,Previews/2255.png
+2256,MSI Z97 XPOWER AC,MSI,Motherboards,E-ATX · LGA1150,Motherboard,LGA1150,264,305,1.6,Reference study,Models/16 Motherboards/MSI Z97 XPOWER AC.blend,Previews/2256.png
+2257,MSI H97 Gaming 3,MSI,Motherboards,ATX · LGA1150,Motherboard,LGA1150,244,305,1.6,Reference study,Models/16 Motherboards/MSI H97 Gaming 3.blend,Previews/2257.png
+2258,MSI B85-G43,MSI,Motherboards,ATX · LGA1150,Motherboard,LGA1150,244,305,1.6,Reference study,Models/16 Motherboards/MSI B85-G43.blend,Previews/2258.png
+2259,MSI B85M-E45,MSI,Motherboards,Micro ATX · LGA1150,Motherboard,LGA1150,228,244,1.6,Reference study,Models/16 Motherboards/MSI B85M-E45.blend,Previews/2259.png
+2260,MSI H81M-P33,MSI,Motherboards,Micro ATX · LGA1150,Motherboard,LGA1150,173,226,1.6,Reference study,Models/16 Motherboards/MSI H81M-P33.blend,Previews/2260.png
+2261,MSI H81M-P32,MSI,Motherboards,Micro ATX · LGA1150,Motherboard,LGA1150,228,243,1.6,Reference study,Models/16 Motherboards/MSI H81M-P32.blend,Previews/2261.png
+2262,ASRock Z87 Extreme3,ASRock,Motherboards,ATX · LGA1150,Motherboard,LGA1150,218,305,1.6,Reference study,Models/16 Motherboards/ASRock Z87 Extreme3.blend,Previews/2262.png
+2263,ASRock Z87 Extreme4,ASRock,Motherboards,ATX · LGA1150,Motherboard,LGA1150,244,305,1.6,Reference study,Models/16 Motherboards/ASRock Z87 Extreme4.blend,Previews/2263.png
+2264,ASRock Z87 Extreme6,ASRock,Motherboards,ATX · LGA1150,Motherboard,LGA1150,244,305,1.6,Reference study,Models/16 Motherboards/ASRock Z87 Extreme6.blend,Previews/2264.png
+2265,ASRock Z87 Extreme9/ac,ASRock,Motherboards,ATX · LGA1150,Motherboard,LGA1150,244,305,1.6,Reference study,Models/16 Motherboards/ASRock Z87 Extreme9-ac.blend,Previews/2265.png
+2266,ASRock Z87 Pro3,ASRock,Motherboards,ATX · LGA1150,Motherboard,LGA1150,193,305,1.6,Reference study,Models/16 Motherboards/ASRock Z87 Pro3.blend,Previews/2266.png
+2267,ASRock Z87 Pro4,ASRock,Motherboards,ATX · LGA1150,Motherboard,LGA1150,218,305,1.6,Reference study,Models/16 Motherboards/ASRock Z87 Pro4.blend,Previews/2267.png
+2268,ASRock Z97 Extreme3,ASRock,Motherboards,ATX · LGA1150,Motherboard,LGA1150,244,305,1.6,Reference study,Models/16 Motherboards/ASRock Z97 Extreme3.blend,Previews/2268.png
+2269,ASRock Z97 Extreme4,ASRock,Motherboards,ATX · LGA1150,Motherboard,LGA1150,244,305,1.6,Reference study,Models/16 Motherboards/ASRock Z97 Extreme4.blend,Previews/2269.png
+2270,ASRock Z97 Extreme6,ASRock,Motherboards,ATX · LGA1150,Motherboard,LGA1150,244,305,1.6,Reference study,Models/16 Motherboards/ASRock Z97 Extreme6.blend,Previews/2270.png
+2271,ASRock Z97 Extreme9,ASRock,Motherboards,ATX · LGA1150,Motherboard,LGA1150,244,305,1.6,Reference study,Models/16 Motherboards/ASRock Z97 Extreme9.blend,Previews/2271.png
+2272,ASRock Z97 Pro3,ASRock,Motherboards,ATX · LGA1150,Motherboard,LGA1150,191,305,1.6,Reference study,Models/16 Motherboards/ASRock Z97 Pro3.blend,Previews/2272.png
+2273,ASRock Z97 Pro4,ASRock,Motherboards,ATX · LGA1150,Motherboard,LGA1150,218,305,1.6,Reference study,Models/16 Motherboards/ASRock Z97 Pro4.blend,Previews/2273.png
+2274,ASRock Z97 OC Formula,ASRock,Motherboards,ATX · LGA1150,Motherboard,LGA1150,244,305,1.6,Reference study,Models/16 Motherboards/ASRock Z97 OC Formula.blend,Previews/2274.png
+2275,ASRock Fatal1ty Z97 Killer,ASRock,Motherboards,ATX · LGA1150,Motherboard,LGA1150,218,305,1.6,Reference study,Models/16 Motherboards/ASRock Fatal1ty Z97 Killer.blend,Previews/2275.png
+2276,ASRock Fatal1ty Z97 Professional,ASRock,Motherboards,ATX · LGA1150,Motherboard,LGA1150,244,305,1.6,Reference study,Models/16 Motherboards/ASRock Fatal1ty Z97 Professional.blend,Previews/2276.png
+2277,ASRock H97 Pro4,ASRock,Motherboards,ATX · LGA1150,Motherboard,LGA1150,191,305,1.6,Reference study,Models/16 Motherboards/ASRock H97 Pro4.blend,Previews/2277.png
+2278,ASRock B85 Pro4,ASRock,Motherboards,ATX · LGA1150,Motherboard,LGA1150,191,305,1.6,Reference study,Models/16 Motherboards/ASRock B85 Pro4.blend,Previews/2278.png
+2279,ASRock H81M-HDS,ASRock,Motherboards,Micro ATX · LGA1150,Motherboard,LGA1150,188,226,1.6,Reference study,Models/16 Motherboards/ASRock H81M-HDS.blend,Previews/2279.png
+2280,EVGA Z87 Classified,EVGA,Motherboards,E-ATX · LGA1150,Motherboard,LGA1150,262,305,1.6,Reference study,Models/16 Motherboards/EVGA Z87 Classified.blend,Previews/2280.png
+2281,EVGA Z87 FTW,EVGA,Motherboards,ATX · LGA1150,Motherboard,LGA1150,244,305,1.6,Reference study,Models/16 Motherboards/EVGA Z87 FTW.blend,Previews/2281.png
+2282,EVGA Z87 Stinger,EVGA,Motherboards,Mini ITX · LGA1150,Motherboard,LGA1150,170,170,1.6,Reference study,Models/16 Motherboards/EVGA Z87 Stinger.blend,Previews/2282.png
+2283,EVGA Z97 Classified,EVGA,Motherboards,E-ATX · LGA1150,Motherboard,LGA1150,262,305,1.6,Reference study,Models/16 Motherboards/EVGA Z97 Classified.blend,Previews/2283.png
+2284,EVGA Z97 FTW,EVGA,Motherboards,ATX · LGA1150,Motherboard,LGA1150,244,305,1.6,Reference study,Models/16 Motherboards/EVGA Z97 FTW.blend,Previews/2284.png
+2285,EVGA Z97 Stinger,EVGA,Motherboards,Mini ITX · LGA1150,Motherboard,LGA1150,170,170,1.6,Reference study,Models/16 Motherboards/EVGA Z97 Stinger.blend,Previews/2285.png
+2286,ASUS Crosshair III Formula,ASUS,Motherboards,ATX · AM3,Motherboard,AM3,245,305,1.6,Reference study,Models/16 Motherboards/ASUS Crosshair III Formula.blend,Previews/2286.png
+2287,ASUS Crosshair IV Formula,ASUS,Motherboards,ATX · AM3,Motherboard,AM3,245,305,1.6,Reference study,Models/16 Motherboards/ASUS Crosshair IV Formula.blend,Previews/2287.png
+2288,ASUS Crosshair IV Extreme,ASUS,Motherboards,E-ATX · AM3,Motherboard,AM3,269,305,1.6,Reference study,Models/16 Motherboards/ASUS Crosshair IV Extreme.blend,Previews/2288.png
+2289,ASUS Crosshair V Formula,ASUS,Motherboards,ATX · AM3+,Motherboard,AM3+,244,305,1.6,Reference study,Models/16 Motherboards/ASUS Crosshair V Formula.blend,Previews/2289.png
+2290,ASUS Crosshair V Formula-Z,ASUS,Motherboards,ATX · AM3+,Motherboard,AM3+,244,305,1.6,Reference study,Models/16 Motherboards/ASUS Crosshair V Formula-Z.blend,Previews/2290.png
+2291,ASUS Sabertooth 990FX,ASUS,Motherboards,ATX · AM3+,Motherboard,AM3+,244,305,1.6,Reference study,Models/16 Motherboards/ASUS Sabertooth 990FX.blend,Previews/2291.png
+2292,ASUS Sabertooth 990FX R2.0,ASUS,Motherboards,ATX · AM3+,Motherboard,AM3+,244,305,1.6,Reference study,Models/16 Motherboards/ASUS Sabertooth 990FX R2.0.blend,Previews/2292.png
+2293,ASUS Sabertooth 990FX R3.0,ASUS,Motherboards,ATX · AM3+,Motherboard,AM3+,244,305,1.6,Reference study,Models/16 Motherboards/ASUS Sabertooth 990FX R3.0.blend,Previews/2293.png
