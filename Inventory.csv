@@ -1166,3 +1166,95 @@ i,name,variant,group,family,style,bus,l,h,t,basis,path,preview
 2070,Intel DP55KG,Intel,Motherboards,ATX · LGA1156,Motherboard,LGA1156,243.84,304.8,1.6,Reference study,Models/16 Motherboards/Intel DP55KG.blend,Previews/2070.png
 2071,Intel DP55WG,Intel,Motherboards,ATX · LGA1156,Motherboard,LGA1156,243.84,304.8,1.6,Reference study,Models/16 Motherboards/Intel DP55WG.blend,Previews/2071.png
 2072,Intel DH55TC,Intel,Motherboards,Micro ATX · LGA1156,Motherboard,LGA1156,243.84,243.84,1.6,Reference study,Models/16 Motherboards/Intel DH55TC.blend,Previews/2072.png
+2073,ASUS P6T,ASUS,Motherboards,ATX · LGA1366,Motherboard,LGA1366,244,305,1.6,Reference study,Models/16 Motherboards/ASUS P6T.blend,Previews/2073.png
+2074,ASUS P6T Deluxe,ASUS,Motherboards,ATX · LGA1366,Motherboard,LGA1366,244,305,1.6,Reference study,Models/16 Motherboards/ASUS P6T Deluxe.blend,Previews/2074.png
+2075,ASUS P6T Deluxe V2,ASUS,Motherboards,ATX · LGA1366,Motherboard,LGA1366,244,305,1.6,Reference study,Models/16 Motherboards/ASUS P6T Deluxe V2.blend,Previews/2075.png
+2076,ASUS P6T SE,ASUS,Motherboards,ATX · LGA1366,Motherboard,LGA1366,244,305,1.6,Reference study,Models/16 Motherboards/ASUS P6T SE.blend,Previews/2076.png
+2077,ASUS P6X58D Premium,ASUS,Motherboards,ATX · LGA1366,Motherboard,LGA1366,244,305,1.6,Reference study,Models/16 Motherboards/ASUS P6X58D Premium.blend,Previews/2077.png
+2078,ASUS P6X58D-E,ASUS,Motherboards,ATX · LGA1366,Motherboard,LGA1366,244,305,1.6,Reference study,Models/16 Motherboards/ASUS P6X58D-E.blend,Previews/2078.png
+2079,ASUS Rampage II Extreme,ASUS,Motherboards,E-ATX · LGA1366,Motherboard,LGA1366,269,305,1.6,Reference study,Models/16 Motherboards/ASUS Rampage II Extreme.blend,Previews/2079.png
+2080,ASUS Rampage II Gene,ASUS,Motherboards,Micro ATX · LGA1366,Motherboard,LGA1366,244,244,1.6,Reference study,Models/16 Motherboards/ASUS Rampage II Gene.blend,Previews/2080.png
+2081,ASUS Rampage III Extreme,ASUS,Motherboards,E-ATX · LGA1366,Motherboard,LGA1366,269,305,1.6,Reference study,Models/16 Motherboards/ASUS Rampage III Extreme.blend,Previews/2081.png
+2082,ASUS Rampage III Formula,ASUS,Motherboards,ATX · LGA1366,Motherboard,LGA1366,244,305,1.6,Reference study,Models/16 Motherboards/ASUS Rampage III Formula.blend,Previews/2082.png
+2083,ASUS Rampage III Gene,ASUS,Motherboards,Micro ATX · LGA1366,Motherboard,LGA1366,244,244,1.6,Reference study,Models/16 Motherboards/ASUS Rampage III Gene.blend,Previews/2083.png
+2084,ASUS Rampage III Black Edition,ASUS,Motherboards,E-ATX · LGA1366,Motherboard,LGA1366,269,305,1.6,Reference study,Models/16 Motherboards/ASUS Rampage III Black Edition.blend,Previews/2084.png
+2085,ASUS Sabertooth X58,ASUS,Motherboards,ATX · LGA1366,Motherboard,LGA1366,244,305,1.6,Reference study,Models/16 Motherboards/ASUS Sabertooth X58.blend,Previews/2085.png
+2086,Gigabyte GA-EX58-UD3R,Gigabyte,Motherboards,ATX · LGA1366,Motherboard,LGA1366,244,305,1.6,Reference study,Models/16 Motherboards/Gigabyte GA-EX58-UD3R.blend,Previews/2086.png
+2087,Gigabyte GA-EX58-UD4P,Gigabyte,Motherboards,ATX · LGA1366,Motherboard,LGA1366,244,305,1.6,Reference study,Models/16 Motherboards/Gigabyte GA-EX58-UD4P.blend,Previews/2087.png
+2088,Gigabyte GA-EX58-UD5,Gigabyte,Motherboards,ATX · LGA1366,Motherboard,LGA1366,244,305,1.6,Reference study,Models/16 Motherboards/Gigabyte GA-EX58-UD5.blend,Previews/2088.png
+2089,Gigabyte GA-EX58-EXTREME,Gigabyte,Motherboards,ATX · LGA1366,Motherboard,LGA1366,244,305,1.6,Reference study,Models/16 Motherboards/Gigabyte GA-EX58-EXTREME.blend,Previews/2089.png
+2090,Gigabyte GA-X58A-UD3R,Gigabyte,Motherboards,ATX · LGA1366,Motherboard,LGA1366,244,305,1.6,Reference study,Models/16 Motherboards/Gigabyte GA-X58A-UD3R.blend,Previews/2090.png
+2091,Gigabyte GA-X58A-UD5,Gigabyte,Motherboards,ATX · LGA1366,Motherboard,LGA1366,244,305,1.6,Reference study,Models/16 Motherboards/Gigabyte GA-X58A-UD5.blend,Previews/2091.png
+2092,Gigabyte GA-X58A-UD7,Gigabyte,Motherboards,ATX · LGA1366,Motherboard,LGA1366,244,305,1.6,Reference study,Models/16 Motherboards/Gigabyte GA-X58A-UD7.blend,Previews/2092.png
+2093,Gigabyte GA-X58A-UD9,Gigabyte,Motherboards,XL-ATX · LGA1366,Motherboard,LGA1366,262,345,1.6,Reference study,Models/16 Motherboards/Gigabyte GA-X58A-UD9.blend,Previews/2093.png
+2094,Gigabyte G1.Assassin,Gigabyte,Motherboards,XL-ATX · LGA1366,Motherboard,LGA1366,263,345,1.6,Reference study,Models/16 Motherboards/Gigabyte G1.Assassin.blend,Previews/2094.png
+2095,Gigabyte G1.Sniper,Gigabyte,Motherboards,E-ATX · LGA1366,Motherboard,LGA1366,264,305,1.6,Reference study,Models/16 Motherboards/Gigabyte G1.Sniper.blend,Previews/2095.png
+2096,Gigabyte G1.Guerrilla,Gigabyte,Motherboards,E-ATX · LGA1366,Motherboard,LGA1366,263,305,1.6,Reference study,Models/16 Motherboards/Gigabyte G1.Guerrilla.blend,Previews/2096.png
+2097,MSI X58 Pro,MSI,Motherboards,ATX · LGA1366,Motherboard,LGA1366,244,305,1.6,Reference study,Models/16 Motherboards/MSI X58 Pro.blend,Previews/2097.png
+2098,MSI X58 Pro-E,MSI,Motherboards,ATX · LGA1366,Motherboard,LGA1366,244,305,1.6,Reference study,Models/16 Motherboards/MSI X58 Pro-E.blend,Previews/2098.png
+2099,MSI X58 Platinum,MSI,Motherboards,ATX · LGA1366,Motherboard,LGA1366,244,305,1.6,Reference study,Models/16 Motherboards/MSI X58 Platinum.blend,Previews/2099.png
+2100,MSI X58 Eclipse SLI,MSI,Motherboards,ATX · LGA1366,Motherboard,LGA1366,244,305,1.6,Reference study,Models/16 Motherboards/MSI X58 Eclipse SLI.blend,Previews/2100.png
+2101,MSI Big Bang-XPower,MSI,Motherboards,ATX · LGA1366,Motherboard,LGA1366,244,305,1.6,Reference study,Models/16 Motherboards/MSI Big Bang-XPower.blend,Previews/2101.png
+2102,ASRock X58 Extreme,ASRock,Motherboards,ATX · LGA1366,Motherboard,LGA1366,244,305,1.6,Reference study,Models/16 Motherboards/ASRock X58 Extreme.blend,Previews/2102.png
+2103,ASRock X58 Extreme3,ASRock,Motherboards,ATX · LGA1366,Motherboard,LGA1366,244,305,1.6,Reference study,Models/16 Motherboards/ASRock X58 Extreme3.blend,Previews/2103.png
+2104,ASRock X58 Extreme6,ASRock,Motherboards,ATX · LGA1366,Motherboard,LGA1366,244,305,1.6,Reference study,Models/16 Motherboards/ASRock X58 Extreme6.blend,Previews/2104.png
+2105,ASRock X58 Deluxe,ASRock,Motherboards,ATX · LGA1366,Motherboard,LGA1366,244,305,1.6,Reference study,Models/16 Motherboards/ASRock X58 Deluxe.blend,Previews/2105.png
+2106,EVGA X58 SLI,EVGA,Motherboards,ATX · LGA1366,Motherboard,LGA1366,244,305,1.6,Reference study,Models/16 Motherboards/EVGA X58 SLI.blend,Previews/2106.png
+2107,EVGA X58 Classified,EVGA,Motherboards,E-ATX · LGA1366,Motherboard,LGA1366,263.5,305,1.6,Reference study,Models/16 Motherboards/EVGA X58 Classified.blend,Previews/2107.png
+2108,EVGA X58 Classified 4-Way SLI,EVGA,Motherboards,XL-ATX · LGA1366,Motherboard,LGA1366,263.5,345,1.6,Reference study,Models/16 Motherboards/EVGA X58 Classified 4-Way SLI.blend,Previews/2108.png
+2109,EVGA X58 FTW3,EVGA,Motherboards,ATX · LGA1366,Motherboard,LGA1366,244,305,1.6,Reference study,Models/16 Motherboards/EVGA X58 FTW3.blend,Previews/2109.png
+2110,Intel DX58SO,Intel,Motherboards,ATX · LGA1366,Motherboard,LGA1366,244,305,1.6,Reference study,Models/16 Motherboards/Intel DX58SO.blend,Previews/2110.png
+2111,Intel DX58SO2,Intel,Motherboards,ATX · LGA1366,Motherboard,LGA1366,244,305,1.6,Reference study,Models/16 Motherboards/Intel DX58SO2.blend,Previews/2111.png
+2112,ASUS P8P67,ASUS,Motherboards,ATX · LGA1155,Motherboard,LGA1155,244,305,1.6,Reference study,Models/16 Motherboards/ASUS P8P67.blend,Previews/2112.png
+2113,ASUS P8P67 PRO,ASUS,Motherboards,ATX · LGA1155,Motherboard,LGA1155,244,305,1.6,Reference study,Models/16 Motherboards/ASUS P8P67 PRO.blend,Previews/2113.png
+2114,ASUS P8P67 EVO,ASUS,Motherboards,ATX · LGA1155,Motherboard,LGA1155,244,305,1.6,Reference study,Models/16 Motherboards/ASUS P8P67 EVO.blend,Previews/2114.png
+2115,ASUS P8P67 Deluxe,ASUS,Motherboards,ATX · LGA1155,Motherboard,LGA1155,244,305,1.6,Reference study,Models/16 Motherboards/ASUS P8P67 Deluxe.blend,Previews/2115.png
+2116,ASUS P8H67-M,ASUS,Motherboards,Micro ATX · LGA1155,Motherboard,LGA1155,234,245,1.6,Reference study,Models/16 Motherboards/ASUS P8H67-M.blend,Previews/2116.png
+2117,ASUS P8H61-M LE,ASUS,Motherboards,Micro ATX · LGA1155,Motherboard,LGA1155,203,244,1.6,Reference study,Models/16 Motherboards/ASUS P8H61-M LE.blend,Previews/2117.png
+2118,ASUS P8H61-M LX,ASUS,Motherboards,Micro ATX · LGA1155,Motherboard,LGA1155,193,244,1.6,Reference study,Models/16 Motherboards/ASUS P8H61-M LX.blend,Previews/2118.png
+2119,ASUS P8Z68-V,ASUS,Motherboards,ATX · LGA1155,Motherboard,LGA1155,244,305,1.6,Reference study,Models/16 Motherboards/ASUS P8Z68-V.blend,Previews/2119.png
+2120,ASUS P8Z68-V PRO,ASUS,Motherboards,ATX · LGA1155,Motherboard,LGA1155,244,305,1.6,Reference study,Models/16 Motherboards/ASUS P8Z68-V PRO.blend,Previews/2120.png
+2121,ASUS P8Z68 Deluxe,ASUS,Motherboards,ATX · LGA1155,Motherboard,LGA1155,244,305,1.6,Reference study,Models/16 Motherboards/ASUS P8Z68 Deluxe.blend,Previews/2121.png
+2122,ASUS P8Z77-V,ASUS,Motherboards,ATX · LGA1155,Motherboard,LGA1155,244,305,1.6,Reference study,Models/16 Motherboards/ASUS P8Z77-V.blend,Previews/2122.png
+2123,ASUS P8Z77-V PRO,ASUS,Motherboards,ATX · LGA1155,Motherboard,LGA1155,244,305,1.6,Reference study,Models/16 Motherboards/ASUS P8Z77-V PRO.blend,Previews/2123.png
+2124,ASUS P8Z77-V Deluxe,ASUS,Motherboards,ATX · LGA1155,Motherboard,LGA1155,244,305,1.6,Reference study,Models/16 Motherboards/ASUS P8Z77-V Deluxe.blend,Previews/2124.png
+2125,ASUS P8Z77-V LX,ASUS,Motherboards,ATX · LGA1155,Motherboard,LGA1155,218,305,1.6,Reference study,Models/16 Motherboards/ASUS P8Z77-V LX.blend,Previews/2125.png
+2126,ASUS P8Z77-V LK,ASUS,Motherboards,ATX · LGA1155,Motherboard,LGA1155,224,305,1.6,Reference study,Models/16 Motherboards/ASUS P8Z77-V LK.blend,Previews/2126.png
+2127,ASUS P8Z77-M,ASUS,Motherboards,Micro ATX · LGA1155,Motherboard,LGA1155,244,244,1.6,Reference study,Models/16 Motherboards/ASUS P8Z77-M.blend,Previews/2127.png
+2128,ASUS P8B75-M,ASUS,Motherboards,Micro ATX · LGA1155,Motherboard,LGA1155,226,244,1.6,Reference study,Models/16 Motherboards/ASUS P8B75-M.blend,Previews/2128.png
+2129,ASUS P8B75-V,ASUS,Motherboards,ATX · LGA1155,Motherboard,LGA1155,219,305,1.6,Reference study,Models/16 Motherboards/ASUS P8B75-V.blend,Previews/2129.png
+2130,ASUS Sabertooth P67,ASUS,Motherboards,ATX · LGA1155,Motherboard,LGA1155,244,305,1.6,Reference study,Models/16 Motherboards/ASUS Sabertooth P67.blend,Previews/2130.png
+2131,ASUS Sabertooth Z77,ASUS,Motherboards,ATX · LGA1155,Motherboard,LGA1155,244,305,1.6,Reference study,Models/16 Motherboards/ASUS Sabertooth Z77.blend,Previews/2131.png
+2132,ASUS Maximus IV Extreme,ASUS,Motherboards,E-ATX · LGA1155,Motherboard,LGA1155,269,305,1.6,Reference study,Models/16 Motherboards/ASUS Maximus IV Extreme.blend,Previews/2132.png
+2133,ASUS Maximus IV Gene-Z,ASUS,Motherboards,Micro ATX · LGA1155,Motherboard,LGA1155,244,244,1.6,Reference study,Models/16 Motherboards/ASUS Maximus IV Gene-Z.blend,Previews/2133.png
+2134,ASUS Maximus V Extreme,ASUS,Motherboards,E-ATX · LGA1155,Motherboard,LGA1155,272,305,1.6,Reference study,Models/16 Motherboards/ASUS Maximus V Extreme.blend,Previews/2134.png
+2135,ASUS Maximus V Formula,ASUS,Motherboards,E-ATX · LGA1155,Motherboard,LGA1155,257,305,1.6,Reference study,Models/16 Motherboards/ASUS Maximus V Formula.blend,Previews/2135.png
+2136,ASUS Maximus V Gene,ASUS,Motherboards,Micro ATX · LGA1155,Motherboard,LGA1155,244,244,1.6,Reference study,Models/16 Motherboards/ASUS Maximus V Gene.blend,Previews/2136.png
+2137,Gigabyte GA-P67A-UD3,Gigabyte,Motherboards,ATX · LGA1155,Motherboard,LGA1155,215,305,1.6,Reference study,Models/16 Motherboards/Gigabyte GA-P67A-UD3.blend,Previews/2137.png
+2138,Gigabyte GA-P67A-UD4,Gigabyte,Motherboards,ATX · LGA1155,Motherboard,LGA1155,244,305,1.6,Reference study,Models/16 Motherboards/Gigabyte GA-P67A-UD4.blend,Previews/2138.png
+2139,Gigabyte GA-P67A-UD5,Gigabyte,Motherboards,ATX · LGA1155,Motherboard,LGA1155,244,305,1.6,Reference study,Models/16 Motherboards/Gigabyte GA-P67A-UD5.blend,Previews/2139.png
+2140,Gigabyte GA-P67A-UD7,Gigabyte,Motherboards,ATX · LGA1155,Motherboard,LGA1155,244,305,1.6,Reference study,Models/16 Motherboards/Gigabyte GA-P67A-UD7.blend,Previews/2140.png
+2141,Gigabyte GA-Z68X-UD3H-B3,Gigabyte,Motherboards,ATX · LGA1155,Motherboard,LGA1155,244,305,1.6,Reference study,Models/16 Motherboards/Gigabyte GA-Z68X-UD3H-B3.blend,Previews/2141.png
+2142,Gigabyte GA-Z68X-UD4-B3,Gigabyte,Motherboards,ATX · LGA1155,Motherboard,LGA1155,244,305,1.6,Reference study,Models/16 Motherboards/Gigabyte GA-Z68X-UD4-B3.blend,Previews/2142.png
+2143,Gigabyte GA-Z68X-UD7-B3,Gigabyte,Motherboards,ATX · LGA1155,Motherboard,LGA1155,244,305,1.6,Reference study,Models/16 Motherboards/Gigabyte GA-Z68X-UD7-B3.blend,Previews/2143.png
+2144,Gigabyte GA-Z77X-UD3H,Gigabyte,Motherboards,ATX · LGA1155,Motherboard,LGA1155,244,305,1.6,Reference study,Models/16 Motherboards/Gigabyte GA-Z77X-UD3H.blend,Previews/2144.png
+2145,Gigabyte GA-Z77X-UD5H,Gigabyte,Motherboards,ATX · LGA1155,Motherboard,LGA1155,244,305,1.6,Reference study,Models/16 Motherboards/Gigabyte GA-Z77X-UD5H.blend,Previews/2145.png
+2146,Gigabyte GA-Z77X-UP4 TH,Gigabyte,Motherboards,ATX · LGA1155,Motherboard,LGA1155,244,305,1.6,Reference study,Models/16 Motherboards/Gigabyte GA-Z77X-UP4 TH.blend,Previews/2146.png
+2147,Gigabyte GA-Z77X-UP5 TH,Gigabyte,Motherboards,ATX · LGA1155,Motherboard,LGA1155,244,305,1.6,Reference study,Models/16 Motherboards/Gigabyte GA-Z77X-UP5 TH.blend,Previews/2147.png
+2148,Gigabyte GA-Z77X-UP7,Gigabyte,Motherboards,E-ATX · LGA1155,Motherboard,LGA1155,264,305,1.6,Reference study,Models/16 Motherboards/Gigabyte GA-Z77X-UP7.blend,Previews/2148.png
+2149,Gigabyte GA-B75M-D3H,Gigabyte,Motherboards,Micro ATX · LGA1155,Motherboard,LGA1155,220,244,1.6,Reference study,Models/16 Motherboards/Gigabyte GA-B75M-D3H.blend,Previews/2149.png
+2150,Gigabyte GA-H61M-S2P,Gigabyte,Motherboards,Micro ATX · LGA1155,Motherboard,LGA1155,200,244,1.6,Reference study,Models/16 Motherboards/Gigabyte GA-H61M-S2P.blend,Previews/2150.png
+2151,Gigabyte G1.Sniper 3,Gigabyte,Motherboards,E-ATX · LGA1155,Motherboard,LGA1155,264,305,1.6,Reference study,Models/16 Motherboards/Gigabyte G1.Sniper 3.blend,Previews/2151.png
+2152,Gigabyte G1.Sniper M3,Gigabyte,Motherboards,Micro ATX · LGA1155,Motherboard,LGA1155,244,244,1.6,Reference study,Models/16 Motherboards/Gigabyte G1.Sniper M3.blend,Previews/2152.png
+2153,MSI P67A-GD55,MSI,Motherboards,ATX · LGA1155,Motherboard,LGA1155,245,305,1.6,Reference study,Models/16 Motherboards/MSI P67A-GD55.blend,Previews/2153.png
+2154,MSI P67A-GD65,MSI,Motherboards,ATX · LGA1155,Motherboard,LGA1155,245,305,1.6,Reference study,Models/16 Motherboards/MSI P67A-GD65.blend,Previews/2154.png
+2155,MSI P67A-GD80,MSI,Motherboards,ATX · LGA1155,Motherboard,LGA1155,244,305,1.6,Reference study,Models/16 Motherboards/MSI P67A-GD80.blend,Previews/2155.png
+2156,MSI Z68A-GD65,MSI,Motherboards,ATX · LGA1155,Motherboard,LGA1155,245,305,1.6,Reference study,Models/16 Motherboards/MSI Z68A-GD65.blend,Previews/2156.png
+2157,MSI Z77A-G41,MSI,Motherboards,ATX · LGA1155,Motherboard,LGA1155,216,305,1.6,Reference study,Models/16 Motherboards/MSI Z77A-G41.blend,Previews/2157.png
+2158,MSI Z77A-G43,MSI,Motherboards,ATX · LGA1155,Motherboard,LGA1155,245,305,1.6,Reference study,Models/16 Motherboards/MSI Z77A-G43.blend,Previews/2158.png
+2159,MSI Z77A-G45,MSI,Motherboards,ATX · LGA1155,Motherboard,LGA1155,245,305,1.6,Reference study,Models/16 Motherboards/MSI Z77A-G45.blend,Previews/2159.png
+2160,MSI Z77A-GD55,MSI,Motherboards,ATX · LGA1155,Motherboard,LGA1155,245,305,1.6,Reference study,Models/16 Motherboards/MSI Z77A-GD55.blend,Previews/2160.png
+2161,MSI Z77A-GD65,MSI,Motherboards,ATX · LGA1155,Motherboard,LGA1155,245,305,1.6,Reference study,Models/16 Motherboards/MSI Z77A-GD65.blend,Previews/2161.png
+2162,MSI Z77 MPOWER,MSI,Motherboards,ATX · LGA1155,Motherboard,LGA1155,245,305,1.6,Reference study,Models/16 Motherboards/MSI Z77 MPOWER.blend,Previews/2162.png
+2163,MSI B75MA-P45,MSI,Motherboards,Micro ATX · LGA1155,Motherboard,LGA1155,225,244,1.6,Reference study,Models/16 Motherboards/MSI B75MA-P45.blend,Previews/2163.png
+2164,MSI H61M-P31,MSI,Motherboards,Micro ATX · LGA1155,Motherboard,LGA1155,173,226,1.6,Reference study,Models/16 Motherboards/MSI H61M-P31.blend,Previews/2164.png

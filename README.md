@@ -4,7 +4,7 @@
 
 Cardroom 1.1.1 fixes rear connector clipping and other component overlaps across the 72 motherboards.
 
-All 72 motherboards are available as individual Blender downloads with previews. The editable library contains 1,167 models. [Browse the motherboard catalogue](catalogue/16.md).
+All 164 motherboards are available as individual Blender downloads with previews. The editable library contains 1,259 models. [Browse the motherboard catalogue](catalogue/16.md).
 
 | What you want | Download |
 | --- | --- |
