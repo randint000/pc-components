@@ -1,17 +1,18 @@
 # PC Components
 
-**[Download Cardroom 1.1.1 for Windows](https://github.com/randint000/pc-components/releases/download/v1.1.1/Cardroom-Windows.zip)** to inspect 1,167 components offline. The viewer includes 1,095 graphics models and 72 Intel LGA775 and LGA1156 motherboards. The RTX 5090 Founders Edition opens with three selectable detail levels.
+**[Download Cardroom 1.2.0 for Windows](https://github.com/randint000/pc-components/releases/download/v1.2.0/Cardroom-Windows.zip)** to inspect 1,299 components offline. The viewer includes 1,095 graphics models and 204 motherboards across five Intel sockets (LGA775, LGA1156, LGA1366, LGA1155 and LGA1150). The RTX 5090 Founders Edition opens with three selectable detail levels.
 
-Cardroom 1.1.1 fixes rear connector clipping and other component overlaps across the 72 motherboards.
+Cardroom 1.2.0 adds 132 motherboards to the viewer, including 39 LGA1366, 72 LGA1155 and 21 LGA1150 models. Press **C** to search by socket or board name. Switch between Full and Light detail on any board.
 
 All 204 motherboards are available as individual Blender downloads with previews. The editable library contains 1,299 models. [Browse the motherboard catalogue](catalogue/16.md).
 
 | What you want | Download |
 | --- | --- |
 | One component | [Browse the catalogue by family](catalogue/README.md) or [search the inventory](Inventory.csv) |
+| 40 newest motherboards, entries 165–204 | [Editable Blender scenes, previews and references](https://github.com/randint000/pc-components/releases/download/v1.2.0/Motherboards-165-204-Blender.zip) |
 | Blender library snapshot (1.0.0) | [PC-Components-Blender.zip](https://github.com/randint000/pc-components/releases/download/v1.0.0/PC-Components-Blender.zip) |
-| Cardroom 1.1.1 with all 1,167 components | [Cardroom-Windows.zip](https://github.com/randint000/pc-components/releases/download/v1.1.1/Cardroom-Windows.zip) |
-| Check a ZIP | [Viewer checksum](https://github.com/randint000/pc-components/releases/download/v1.1.1/SHA256SUMS.txt) · [Blender library checksum](https://github.com/randint000/pc-components/releases/download/v1.0.0/SHA256SUMS.txt) |
+| Cardroom 1.2.0 with all 1,299 components | [Cardroom-Windows.zip](https://github.com/randint000/pc-components/releases/download/v1.2.0/Cardroom-Windows.zip) |
+| Check a ZIP | [Viewer and 40-board ZIP checksums](https://github.com/randint000/pc-components/releases/download/v1.2.0/SHA256SUMS.txt) · [1.0.0 library checksum](https://github.com/randint000/pc-components/releases/download/v1.0.0/SHA256SUMS.txt) |
 
 ![An EVGA graphics card on the Cardroom desk](docs/desk.jpg)
 
@@ -32,7 +33,7 @@ All 204 motherboards are available as individual Blender downloads with previews
 
 ## Open a model in Blender
 
-Open any `.blend` directly in Blender. The collection was checked in Blender 5.3.1. The Blender ZIP contains individual scenes, previews, the inventory, a catalogue and [per-file SHA-256 checksums](Models/SHA256SUMS). The viewer ships its own converted meshes, so you can use either download independently.
+Open any `.blend` directly in Blender. The collection was checked in Blender 5.3.1. The 40-board ZIP includes a gallery, individual scenes, previews and a JSON index with dimensions and reference links. For individual downloads, check the [per-file SHA-256 checksums](Models/SHA256SUMS). The viewer ships its own converted meshes, so you can use either download independently.
 
 These are visual reconstructions. Some models share geometry, and some entries represent chips, mobile modules or compute assemblies. Check the reference column before relying on a particular detail. Dimensions and finishes are approximate. Motherboard dimensions describe the PCB. Use manufacturer drawings for fit or clearance decisions.
 
@@ -46,7 +47,7 @@ The library uses three tiers for components with dedicated detail variants.
 | LOD 1 | Detailed external geometry for close-up renders |
 | LOD 2 | Optimized geometry for games and real-time applications |
 
-Cardroom 1.1 includes the RTX 5090 Founders Edition at all three tiers. Every motherboard has full and light viewer meshes. Single-mesh models appear under Original. The Blender ZIP remains the 1.0.0 snapshot. Download the new 5090 files separately. [LOD standard and downloads](docs/LOD.md)
+Cardroom includes the RTX 5090 Founders Edition at all three tiers. Every motherboard has full and light viewer meshes. Single-mesh models appear under Original. The full-library ZIP is a 1.0.0 snapshot. The newer RTX 5090 files are available separately. [LOD standard and downloads](docs/LOD.md)
 
 ## Reuse and contribute
 
