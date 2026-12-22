@@ -1,13 +1,15 @@
 """Run in a clean background Blender 5.3 session to check collections and source paths."""
 from pathlib import Path
-import bpy, json, sys
+import csv
+import bpy
 root=Path(__file__).resolve().parent.parent
 bpy.ops.wm.read_factory_settings(use_empty=True)
-files=sorted((root/'Models').rglob('*.blend'))
-assert len(files)==1106, len(files)
+with (root/'Inventory.csv').open(encoding='utf-8-sig', newline='') as inventory:
+    models = {root / row['path']: row for row in csv.DictReader(inventory)}
+assert set((root / 'Models').rglob('*.blend')) == set(models) | set((root / 'Models/LOD').rglob('*.blend'))
 count=0
-for path in files:
-    board=path.parent.name=='16 Motherboards'
+for path, row in sorted(models.items()):
+    board = row['group'] == 'Motherboards'
     with bpy.data.libraries.load(str(path),link=False) as (src,dst):
         assert len(src.scenes)==1 and len(src.cameras)==(5 if board else 1),path
         assert set(src.images) <= ({"Render Result", "Viewer Node"} if board else set()),path
@@ -18,7 +20,9 @@ for path in files:
     if board:
         sc=dst.scenes[0]
         assert all(im.source=='VIEWER' and not im.filepath and not im.packed_file for im in bpy.data.images),path
-        assert len(sc.objects)>500 and "LGA775 formed gold spring contacts · 775" in sc.objects,path
+        socket = row['bus'].removeprefix('LGA')
+        contacts = f"LGA{socket} formed gold spring contacts · {socket}"
+        assert len(sc.objects) > 500 and contacts in sc.objects, path
         assert not any(t.use_module for t in bpy.data.texts)
         bpy.ops.wm.read_factory_settings(use_empty=True)
     else:

@@ -2,9 +2,9 @@
 
 **[Download Cardroom 1.1.1 for Windows](https://github.com/randint000/pc-components/releases/download/v1.1.1/Cardroom-Windows.zip)** to inspect 1,167 components offline. The viewer includes 1,095 graphics models and 72 Intel LGA775 and LGA1156 motherboards. The RTX 5090 Founders Edition opens with three selectable detail levels.
 
-Cardroom 1.1.1 fixes rear connector clipping and other component overlaps across the 72 motherboards. The 11 editable motherboard downloads and their previews also include the fixes.
+Cardroom 1.1.1 fixes rear connector clipping and other component overlaps across the 72 motherboards.
 
-The editable library contains 1,106 Blender models, including 11 of the motherboards. The other 61 boards are available in the viewer.
+All 72 motherboards are available as individual Blender downloads with previews. The editable library contains 1,167 models. [Browse the motherboard catalogue](catalogue/16.md).
 
 | What you want | Download |
 | --- | --- |
@@ -52,4 +52,4 @@ Cardroom 1.1 includes the RTX 5090 Founders Edition at all three tiers. Every mo
 
 - [MIT](LICENSE) covers the original viewer code, tools and documentation.
 - [CC BY 4.0](licenses/CC-BY-4.0.txt) covers original model geometry, previews and renders. See [credits, attribution and third-party rights](CREDITS.md) for the scope. Manufacturer trademarks and third-party reference images are excluded.
-- [Build the viewer and run checks](dev.md). A clean build uses the editable library. To retain the extra viewer meshes, extract the Cardroom 1.1.1 folder into `outputs/` before rebuilding. If you spot an inaccurate part, [open an issue](https://github.com/randint000/pc-components/issues) with the catalogue ID, the detail to change and a reference link.
+- [Build the viewer and run checks](dev.md). A clean build uses the editable library. If you spot an inaccurate part, [open an issue](https://github.com/randint000/pc-components/issues) with the catalogue ID, the detail to change and a reference link.
