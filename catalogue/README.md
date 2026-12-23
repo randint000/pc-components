@@ -1,6 +1,6 @@
 # PC Components catalogue
 
-Browse 1,388 Blender models by family. To search all families at once, open the [inventory](../Inventory.csv) or use the Cardroom viewer.
+Browse 1,553 Blender models by family. To search all families at once, open the [inventory](../Inventory.csv) or use the Cardroom viewer.
 
 Select **Preview** to see a still image or **Download .blend** to get an editable model from GitHub. Each model opens on its own.
 
@@ -21,4 +21,4 @@ Select **Preview** to see a still image or **Download .blend** to get an editabl
 | [Intel Mobile](13.md) | 10 |
 | [Other Makers](14.md) | 88 |
 | [Partner editions](15.md) | 85 |
-| [Motherboards](16.md) | 293 |
+| [Motherboards](16.md) | 458 |

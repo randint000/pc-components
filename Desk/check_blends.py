@@ -22,8 +22,9 @@ for path, row in sorted(models.items()):
         assert all(im.source=='VIEWER' and not im.filepath and not im.packed_file for im in bpy.data.images),path
         socket = row['bus'].removeprefix('LGA')
         contacts = f"LGA{socket} formed gold spring contacts · {socket}"
-        if socket in ("AM3", "AM3+"):
-            positions = 941 if socket == "AM3" else 942
+        amd = {"AM3": 941, "AM3+": 942, "FM1": 905, "FM2": 904, "FM2+": 906}
+        if socket in amd:
+            positions = amd[socket]
             contacts = f"{socket} recessed contacts · {positions}"
             assert len(sc.objects[contacts].data.vertices) == positions * 16, path
         assert len(sc.objects) > 500 and contacts in sc.objects, path

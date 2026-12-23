@@ -7,6 +7,22 @@ function decode(base64){
  for(let i=0;i<raw.length;i++)arr[i]=raw.charCodeAt(i)
  return arr
 }
+// Restore each independent 16-bit axis stream before constructing geometry.
+// Legacy files already contain interleaved positions.
+function restorePositions(header,data){
+ if(!header.deltaXYZ)return
+ const n=header.p[0][0]
+ if(header.deltaXYZ!==1||header.p.length!==1||28*n!==data.byteLength)throw Error('Invalid board mesh')
+ const positions=new Uint16Array(data,0,9*n)
+ const axes=positions.slice()
+ for(let axis=0;axis<3;axis++){
+  let value=0,src=axis*3*n
+  for(let dst=axis;dst<positions.length;dst+=3){
+   value=(value+axes[src++])&65535
+   positions[dst]=value
+  }
+ }
+}
 async function read(id,level){
  const {header,base64}=await new Promise((resolve,reject)=>{
   const s=document.createElement('script')
@@ -18,6 +34,7 @@ async function read(id,level){
  const stream=new Blob([decode(base64)]).stream().pipeThrough(new DecompressionStream('deflate'))
  const data=await new Response(stream).arrayBuffer()
  if(data.byteLength!==header.size)throw Error('Incomplete mesh')
+ restorePositions(header,data)
  return [header,data]
 }
 const shader=new T.MeshStandardMaterial({side:T.DoubleSide,vertexColors:true,roughness:1,metalness:1,envMapIntensity:1.0})

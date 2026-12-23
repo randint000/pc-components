@@ -1,5 +1,6 @@
 from pathlib import Path
 import zipfile,hashlib,argparse
+from compact import compact_boards
 from manifest import ROOM as src, release_files
 parser=argparse.ArgumentParser(description='Build and verify the offline Windows viewer archive.')
 parser.add_argument('--output',type=Path,default=src.parent/'Cardroom-Windows.zip')
@@ -10,6 +11,7 @@ import shutil
 for name in ['CREDITS.md','LICENSE','licenses/CC-BY-4.0.txt']:
  (src/name).parent.mkdir(exist_ok=True)
  shutil.copyfile(src.parents[1]/name,src/name)
+compact_boards()
 files=release_files()
 tmp=dst.with_suffix('.zip.partial')
 with zipfile.ZipFile(tmp,'w',compression=zipfile.ZIP_DEFLATED,compresslevel=3) as f:
